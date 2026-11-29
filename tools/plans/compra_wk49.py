@@ -20,7 +20,7 @@ G = [
   ('pollo', 'Pechuga de pollo', '<em>250 g</em>', 3.2, 'Filetes pechuga de pollo, bandeja de unos 350 g.' + A),
   ('pavo', 'Filetes de pechuga de pavo', '<em>130 g</em>', 2.5, 'Filetes de pechuga de pavo, bandeja pequeña.' + A),
   ('lomo', 'Lomo de cerdo en filetes', '<em>150 g</em>', 3.5, 'Filetes de lomo de cerdo, bandeja pequeña.' + A),
-  ('salmon', 'Salmón', '<em>160 g</em> · 1 lomo grande', 5.95, 'Lomos de salmón sin piel Hacendado congelados, 250 g (2 lomos)'),
+  ('salmon', 'Salmón', '<em>120 g</em> · 1 lomo', 5.95, 'Lomos de salmón sin piel Hacendado congelados, 250 g (2 lomos)'),
   ('lubina', 'Lubina', '<em>1 en lomos</em> · unos 120 g limpios', 5.5, 'Lubina limpia, 1 pieza.' + A),
   ('merluza', 'Merluza', '<em>150 g</em>', 4.5, 'Filetes de merluza Hacendado ultracongelados.' + A),
   ('dorada', 'Dorada', '<em>1 en lomos</em> · unos 140 g limpios', 4.5, 'Dorada limpia, 1 pieza (que te la abran en lomos).' + A),
