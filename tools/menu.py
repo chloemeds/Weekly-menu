@@ -32,6 +32,7 @@ DB = {
     'fuet':       ('Fuet', 1.5, 25, 38, 0, None),
     'solomillo':  ('Solomillo de cerdo', 0, 21, 3.5, 0, None),
     'ternera':    ('Ternera (filete magro)', 0, 21, 5, 0, None),
+    'burger_angus': ('Burger meat Angus Miguel Vergara', 2, 16, 19, 0, 160),  # etiqueta (Open Food Facts 8436548601331): 244 kcal, 19 G, 16 P por 100 g; 2 ud = 320 g
     'picada_ternera': ('Carne picada de ternera 5% grasa', 0, 21, 5, 0, None),
     'salmon':     ('Salmón', 0, 20, 13, 0, None),
     'rodaballo':  ('Rodaballo', 0, 16, 2, 0, None),
