@@ -40,7 +40,7 @@
      "meal": "Comida",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Salmón al horno con limón, arroz y brócoli (tomado)</p><ul><li><span>Salmón</span><span class=\"q\">150 g</span></li><li><span>Arroz redondo Nomen (vasito microondas)</span><span class=\"q\">1 vasito (125 g)</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li><li><span>Chocolate negro 72% (1 onza)</span><span class=\"q\">8 g</span></li></ul><div class=\"mac\"><span><b>68</b> HC netos</span><span><b>40</b> P</span><span><b>33</b> G</span><span><b>5</b> Fib</span><span><b>735</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Salmón al horno con limón, arroz y brócoli + stick de postre (tomado)</p><ul><li><span>Salmón</span><span class=\"q\">150 g</span></li><li><span>Arroz redondo Nomen (vasito microondas)</span><span class=\"q\">1 vasito (125 g)</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li><li><span>Barquillo relleno Antiu Xixona (postre)</span><span class=\"q\">1 stick (5,5 g)</span></li></ul><div class=\"mac\"><span><b>69</b> HC netos</span><span><b>39</b> P</span><span><b>30</b> G</span><span><b>5</b> Fib</span><span><b>714</b> kcal</span></div>",
      "src": [
       [
        "salmon",
@@ -65,8 +65,14 @@
        5
       ],
       [
-       "choco",
-       8
+       "custom",
+       [
+        3.5,
+        0.2,
+        1.1,
+        0.1
+       ],
+       "Barquillo relleno Antiu Xixona (postre)"
       ]
      ],
      "recipe": [
@@ -109,10 +115,10 @@
      "meal": "Cena",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Lubina a la plancha con calabacín</p><ul><li><span>Lubina</span><span class=\"q\">120 g</span></li><li><span>Calabacín</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>3</b> HC netos</span><span><b>25</b> P</span><span><b>11</b> G</span><span><b>2</b> Fib</span><span><b>217</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Pechuga de pollo a la plancha con calabacín</p><ul><li><span>Pechuga de pollo</span><span class=\"q\">120 g</span></li><li><span>Calabacín</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>3</b> HC netos</span><span><b>29</b> P</span><span><b>7</b> G</span><span><b>2</b> Fib</span><span><b>198</b> kcal</span></div>",
      "src": [
       [
-       "lubina",
+       "pollo",
        120
       ],
       [
@@ -126,12 +132,12 @@
      ],
      "recipe": [
       "Calabacín en rodajas en sartén con la cucharadita de aceite y sal, 5 min, y reserva.",
-      "Lubina en lomos con sal, primero por la piel a fuego medio-alto, 3 min, y 1–2 min por el otro lado.",
+      "Pechuga en filetes finos con sal y pimienta, en la misma sartén a fuego medio-alto, 3–4 min por cada lado.",
       "Sirve con el calabacín y unas gotas de limón."
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">128</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">98</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">49</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">12</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1367</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">129</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">103</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">42</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">11</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1328</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Martes",
