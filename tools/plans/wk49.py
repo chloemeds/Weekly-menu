@@ -21,12 +21,12 @@ BUN = ('custom', [28.5, 5, 3, 1.5], 'Pan de hamburguesa', '1 ud (60 g)')
 
 # ---------------- Lunes: regular
 day('Lunes', '30 nov', 'reg',
-    ('Desayuno', 'Tostada integral con pechuga de pavo + matcha latte',
-     [('pan_int', 45), ('pavo_l', 40), MATCHA_D]),
-    ('Comida', 'Salmón al horno con limón, patatas y brócoli',
-     [('salmon', 120), ('patata', 250), ('brocoli', 150), OIL, CH],
-     ['Patata en gajos con la cucharadita de aceite, sal y pimentón: airfryer a 200 °C, 15 min (remueve a mitad).',
-      'Horno a 200 °C. Salmón con sal, pimienta y rodajas de limón en una bandeja, 12–14 min.',
+    ('Desayuno', 'Tostada de pan payés con pechuga de pavo + matcha latte',
+     [('custom', [27.5, 5, 0.8, 1.4], 'Pan payés', '55 g'), ('pavo_l', 40), MATCHA_D]),
+    ('Comida', 'Salmón al horno con limón, arroz y brócoli',
+     [('salmon', 120), ('arroz', 60, '60 g en crudo'), ('brocoli', 150), OIL, CH],
+     ['Arroz en agua hirviendo con sal, 15–17 min, y escúrrelo.',
+      'Horno a 200 °C. Salmón con sal, pimienta, la cucharadita de aceite y rodajas de limón en una bandeja, 12–14 min.',
       'Brócoli en ramilletes al vapor en el microondas, bol tapado con 2 cdas de agua, 4–5 min.']),
     ('Merienda', 'Yogur griego light con plátano y granola',
      [('yog_light', 125, '1 ud (125 g)', 'Yogur griego light Mercadona'), ('platano', 100, '1 ud pequeña (100 g)'), ('granola', 15)]),
