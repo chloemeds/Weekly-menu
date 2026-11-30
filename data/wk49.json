@@ -40,7 +40,7 @@
      "meal": "Comida",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Salmón al horno con limón, arroz y brócoli</p><ul><li><span>Salmón</span><span class=\"q\">120 g</span></li><li><span>Arroz (crudo)</span><span class=\"q\">180 g cocido</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li><li><span>Chocolate negro 72% (1 onza)</span><span class=\"q\">8 g</span></li></ul><div class=\"mac\"><span><b>55</b> HC netos</span><span><b>33</b> P</span><span><b>25</b> G</span><span><b>6</b> Fib</span><span><b>590</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Salmón al horno con limón, arroz y brócoli</p><ul><li><span>Salmón</span><span class=\"q\">120 g</span></li><li><span>Arroz (crudo)</span><span class=\"q\">180 g cocido</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>53</b> HC netos</span><span><b>32</b> P</span><span><b>22</b> G</span><span><b>5</b> Fib</span><span><b>544</b> kcal</span></div>",
      "src": [
       [
        "salmon",
@@ -57,10 +57,6 @@
       [
        "aceite",
        5
-      ],
-      [
-       "choco",
-       8
       ]
      ],
      "recipe": [
@@ -93,7 +89,7 @@
      "meal": "Cena",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Lubina a la plancha con calabacín</p><ul><li><span>Lubina</span><span class=\"q\">120 g</span></li><li><span>Calabacín</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li><li><span>Chocolate negro 72% (1 onza)</span><span class=\"q\">8 g</span></li></ul><div class=\"mac\"><span><b>6</b> HC netos</span><span><b>25</b> P</span><span><b>15</b> G</span><span><b>2</b> Fib</span><span><b>263</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Lubina a la plancha con calabacín</p><ul><li><span>Lubina</span><span class=\"q\">120 g</span></li><li><span>Calabacín</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>3</b> HC netos</span><span><b>25</b> P</span><span><b>11</b> G</span><span><b>2</b> Fib</span><span><b>217</b> kcal</span></div>",
      "src": [
       [
        "lubina",
@@ -106,10 +102,6 @@
       [
        "aceite",
        5
-      ],
-      [
-       "choco",
-       8
       ]
      ],
      "recipe": [
@@ -119,7 +111,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">130</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">86</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">47</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">13</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1313</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">125</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">85</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">40</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">12</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1221</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Martes",
