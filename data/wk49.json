@@ -131,10 +131,10 @@
      "meal": "Cena",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Pechuga de pollo a la plancha con calabacín</p><ul><li><span>Pechuga de pollo</span><span class=\"q\">120 g</span></li><li><span>Calabacín</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>3</b> HC netos</span><span><b>29</b> P</span><span><b>7</b> G</span><span><b>2</b> Fib</span><span><b>198</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Pechuga de pavo a la plancha con calabacín (tomado)</p><ul><li><span>Filete de pavo</span><span class=\"q\">120 g</span></li><li><span>Calabacín</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>3</b> HC netos</span><span><b>28</b> P</span><span><b>7</b> G</span><span><b>2</b> Fib</span><span><b>188</b> kcal</span></div>",
      "src": [
       [
-       "pollo",
+       "pavo",
        120
       ],
       [
@@ -148,12 +148,12 @@
      ],
      "recipe": [
       "Calabacín en rodajas en sartén con la cucharadita de aceite y sal, 5 min, y reserva.",
-      "Pechuga en filetes finos con sal y pimienta, en la misma sartén a fuego medio-alto, 3–4 min por cada lado.",
+      "Pechuga de pavo en filetes finos con sal y pimienta, en la misma sartén a fuego medio-alto, 3–4 min por cada lado.",
       "Sirve con el calabacín y unas gotas de limón."
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">139</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">104</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">44</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">11</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1397</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">139</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">103</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">44</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">11</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1386</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Martes",

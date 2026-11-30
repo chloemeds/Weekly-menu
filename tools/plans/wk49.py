@@ -30,10 +30,10 @@ day('Lunes', '30 nov', 'reg',
       'Brócoli en ramilletes al vapor en el microondas, bol tapado con 2 cdas de agua, 4–5 min.']),
     ('Merienda', 'Fage 0% con kiwi, granola y miel + 2 sticks (tomado)',
      [('custom', [4.5, 15.45, 0, 0], 'Fage 0%', '150 g'), ('custom', [4.1, 0, 0, 0], 'Miel', '1 cucharadita pequeña (5 g)'), ('kiwi', 75, '1 ud'), ('granola', 15), ('custom', [6.9, 0.5, 2.2, 0.3], 'Barquillos rellenos Antiu Xixona', '2 sticks (11 g)')]),
-    ('Cena', 'Pechuga de pollo a la plancha con calabacín',
-     [('pollo', 120), ('calabacin', 150), OIL],
+    ('Cena', 'Pechuga de pavo a la plancha con calabacín (tomado)',
+     [('pavo', 120), ('calabacin', 150), OIL],
      ['Calabacín en rodajas en sartén con la cucharadita de aceite y sal, 5 min, y reserva.',
-      'Pechuga en filetes finos con sal y pimienta, en la misma sartén a fuego medio-alto, 3–4 min por cada lado.',
+      'Pechuga de pavo en filetes finos con sal y pimienta, en la misma sartén a fuego medio-alto, 3–4 min por cada lado.',
       'Sirve con el calabacín y unas gotas de limón.']),
     )
 
