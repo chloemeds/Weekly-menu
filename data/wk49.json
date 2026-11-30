@@ -40,15 +40,21 @@
      "meal": "Comida",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Salmón al horno con limón, arroz y brócoli</p><ul><li><span>Salmón</span><span class=\"q\">120 g</span></li><li><span>Arroz (crudo)</span><span class=\"q\">180 g cocido</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>53</b> HC netos</span><span><b>32</b> P</span><span><b>22</b> G</span><span><b>5</b> Fib</span><span><b>544</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Salmón al horno con limón, arroz y brócoli</p><ul><li><span>Salmón</span><span class=\"q\">120 g</span></li><li><span>Arroz redondo Nomen (vasito microondas)</span><span class=\"q\">1 vasito (125 g)</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>65</b> HC netos</span><span><b>33</b> P</span><span><b>25</b> G</span><span><b>4</b> Fib</span><span><b>630</b> kcal</span></div>",
      "src": [
       [
        "salmon",
        120
       ],
       [
-       "arroz",
-       60
+       "custom",
+       [
+        58.6,
+        4.6,
+        4.2,
+        0.6
+       ],
+       "Arroz redondo Nomen (vasito microondas)"
       ],
       [
        "brocoli",
@@ -60,7 +66,7 @@
       ]
      ],
      "recipe": [
-      "Arroz en agua hirviendo con sal, 15–17 min, y escúrrelo.",
+      "Vasito de arroz al microondas, 1 min (abre una esquina de la tapa).",
       "Horno a 200 °C. Salmón con sal, pimienta, la cucharadita de aceite y rodajas de limón en una bandeja, 12–14 min.",
       "Brócoli en ramilletes al vapor en el microondas, bol tapado con 2 cdas de agua, 4–5 min."
      ]
@@ -69,7 +75,7 @@
      "meal": "Merienda",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Yogur griego light con plátano y granola</p><ul><li><span>Yogur griego light Mercadona</span><span class=\"q\">1 ud (125 g)</span></li><li><span>Plátano</span><span class=\"q\">1 ud pequeña (100 g)</span></li><li><span>Granola sin azúcar</span><span class=\"q\">15 g</span></li></ul><div class=\"mac\"><span><b>34</b> HC netos</span><span><b>10</b> P</span><span><b>5</b> G</span><span><b>4</b> Fib</span><span><b>230</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Yogur griego light con plátano</p><ul><li><span>Yogur griego light Mercadona</span><span class=\"q\">1 ud (125 g)</span></li><li><span>Plátano</span><span class=\"q\">1 ud pequeña (100 g)</span></li></ul><div class=\"mac\"><span><b>26</b> HC netos</span><span><b>8</b> P</span><span><b>3</b> G</span><span><b>3</b> Fib</span><span><b>168</b> kcal</span></div>",
      "src": [
       [
        "yog_light",
@@ -78,10 +84,6 @@
       [
        "platano",
        100
-      ],
-      [
-       "granola",
-       15
       ]
      ]
     },
@@ -111,7 +113,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">125</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">85</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">40</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">12</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1221</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">130</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">83</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">41</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">10</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1245</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Martes",
