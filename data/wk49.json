@@ -40,11 +40,11 @@
      "meal": "Comida",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Salmón al horno con limón, arroz y brócoli</p><ul><li><span>Salmón</span><span class=\"q\">120 g</span></li><li><span>Arroz redondo Nomen (vasito microondas)</span><span class=\"q\">1 vasito (125 g)</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>65</b> HC netos</span><span><b>33</b> P</span><span><b>25</b> G</span><span><b>4</b> Fib</span><span><b>630</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Salmón al horno con limón, arroz y brócoli</p><ul><li><span>Salmón</span><span class=\"q\">150 g</span></li><li><span>Arroz redondo Nomen (vasito microondas)</span><span class=\"q\">1 vasito (125 g)</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>65</b> HC netos</span><span><b>39</b> P</span><span><b>29</b> G</span><span><b>4</b> Fib</span><span><b>689</b> kcal</span></div>",
      "src": [
       [
        "salmon",
-       120
+       150
       ],
       [
        "custom",
@@ -75,11 +75,21 @@
      "meal": "Merienda",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Yogur griego light con kiwi y granola</p><ul><li><span>Yogur griego light Mercadona</span><span class=\"q\">1 ud (125 g)</span></li><li><span>Kiwi</span><span class=\"q\">1 ud</span></li><li><span>Granola sin azúcar</span><span class=\"q\">15 g</span></li></ul><div class=\"mac\"><span><b>22</b> HC netos</span><span><b>10</b> P</span><span><b>5</b> G</span><span><b>4</b> Fib</span><span><b>183</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Skyr y Fage 0% con kiwi y granola</p><ul><li><span>Skyr Danone natural</span><span class=\"q\">1 ud (100 g)</span></li><li><span>Fage 0%</span><span class=\"q\">50 g</span></li><li><span>Kiwi</span><span class=\"q\">1 ud</span></li><li><span>Granola sin azúcar</span><span class=\"q\">15 g</span></li></ul><div class=\"mac\"><span><b>21</b> HC netos</span><span><b>16</b> P</span><span><b>3</b> G</span><span><b>4</b> Fib</span><span><b>185</b> kcal</span></div>",
      "src": [
       [
-       "yog_light",
-       125
+       "skyr",
+       100
+      ],
+      [
+       "custom",
+       [
+        1.5,
+        5.2,
+        0,
+        0
+       ],
+       "Fage 0%"
       ],
       [
        "kiwi",
@@ -117,7 +127,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">126</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">85</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">44</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">11</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1260</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">125</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">98</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">45</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">11</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1321</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Martes",
