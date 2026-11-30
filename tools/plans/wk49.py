@@ -21,10 +21,10 @@ BUN = ('custom', [28.5, 5, 3, 1.5], 'Pan de hamburguesa', '1 ud (60 g)')
 
 # ---------------- Lunes: regular
 day('Lunes', '30 nov', 'reg',
-    ('Desayuno', 'Tostada de pan payés con pechuga de pavo + matcha latte',
+    ('Desayuno', 'Tostada de pan payés con pechuga de pavo + matcha latte (tomado)',
      [('custom', [27.5, 5, 0.8, 1.4], 'Pan payés', '55 g'), ('pavo_l', 40), MATCHA_D]),
-    ('Comida', 'Salmón al horno con limón, arroz y brócoli',
-     [('salmon', 150), ('custom', [58.6, 4.6, 4.25, 0.6], 'Arroz redondo Nomen (vasito microondas)', '1 vasito (125 g)'), ('brocoli', 150), OIL],
+    ('Comida', 'Salmón al horno con limón, arroz y brócoli (tomado)',
+     [('salmon', 150), ('custom', [58.6, 4.6, 4.25, 0.6], 'Arroz redondo Nomen (vasito microondas)', '1 vasito (125 g)'), ('brocoli', 150), OIL, CH],
      ['Vasito de arroz al microondas, 1 min (abre una esquina de la tapa).',
       'Horno a 200 °C. Salmón con sal, pimienta, la cucharadita de aceite y rodajas de limón en una bandeja, 12–14 min.',
       'Brócoli en ramilletes al vapor en el microondas, bol tapado con 2 cdas de agua, 4–5 min.']),
