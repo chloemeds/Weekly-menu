@@ -205,7 +205,7 @@
      "meal": "Comida",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Hamburguesa Angus sin pan con judías verdes</p><ul><li><span>Burger meat Angus Miguel Vergara</span><span class=\"q\">1 ud (160 g)</span></li><li><span>Judías verdes</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li><li><span>Chocolate negro 72% (1 onza)</span><span class=\"q\">8 g</span></li></ul><div class=\"mac\"><span><b>12</b> HC netos</span><span><b>29</b> P</span><span><b>39</b> G</span><span><b>5</b> Fib</span><span><b>527</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Hamburguesa Angus sin pan con judías verdes + Lindor de postre (tomado)</p><ul><li><span>Burger meat Angus Miguel Vergara</span><span class=\"q\">1 ud (160 g)</span></li><li><span>Judías verdes</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li><li><span>Bombón Lindor rojo (postre)</span><span class=\"q\">1 bola (12,5 g)</span></li></ul><div class=\"mac\"><span><b>15</b> HC netos</span><span><b>29</b> P</span><span><b>42</b> G</span><span><b>4</b> Fib</span><span><b>560</b> kcal</span></div>",
      "src": [
       [
        "burger_angus",
@@ -220,8 +220,14 @@
        5
       ],
       [
-       "choco",
-       8
+       "custom",
+       [
+        5.6,
+        0.6,
+        5.9,
+        0.2
+       ],
+       "Bombón Lindor rojo (postre)"
       ]
      ],
      "recipe": [
@@ -286,7 +292,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">29</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">101</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">71</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">14</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1185</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">32</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">101</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">73</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">13</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1217</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Miércoles",
