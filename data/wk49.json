@@ -349,7 +349,7 @@
      "meal": "Comida",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Pasta con pesto, pollo y calabacín</p><ul><li><span>Pasta (cruda)</span><span class=\"q\">80 g</span></li><li><span>Pechuga de pollo</span><span class=\"q\">110 g</span></li><li><span>Calabacín</span><span class=\"q\">150 g</span></li><li><span>Pesto</span><span class=\"q\">1 cucharada (15 g)</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li><li><span>Chocolate negro 72% (1 onza)</span><span class=\"q\">8 g</span></li></ul><div class=\"mac\"><span><b>63</b> HC netos</span><span><b>39</b> P</span><span><b>18</b> G</span><span><b>5</b> Fib</span><span><b>583</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Pasta con pesto, pollo y calabacín</p><ul><li><span>Pasta (cruda)</span><span class=\"q\">80 g</span></li><li><span>Pechuga de pollo</span><span class=\"q\">100 g</span></li><li><span>Calabacín</span><span class=\"q\">150 g</span></li><li><span>Pesto</span><span class=\"q\">1 cucharada (15 g)</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li><li><span>Chocolate negro 72% (1 onza)</span><span class=\"q\">8 g</span></li></ul><div class=\"mac\"><span><b>63</b> HC netos</span><span><b>36</b> P</span><span><b>18</b> G</span><span><b>5</b> Fib</span><span><b>573</b> kcal</span></div>",
      "src": [
       [
        "pasta",
@@ -357,7 +357,7 @@
       ],
       [
        "pollo",
-       110
+       100
       ],
       [
        "calabacin",
@@ -387,11 +387,17 @@
      "meal": "Merienda",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Skyr con kiwi, granola y chía</p><ul><li><span>Skyr Danone natural</span><span class=\"q\">1,5 ud (150 g)</span></li><li><span>Kiwi</span><span class=\"q\">1 ud</span></li><li><span>Granola sin azúcar</span><span class=\"q\">15 g</span></li><li><span>Chía</span><span class=\"q\">10 g</span></li></ul><div class=\"mac\"><span><b>22</b> HC netos</span><span><b>18</b> P</span><span><b>6</b> G</span><span><b>7</b> Fib</span><span><b>228</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Fage 0% con kiwi, granola y chía</p><ul><li><span>Fage 0%</span><span class=\"q\">150 g</span></li><li><span>Kiwi</span><span class=\"q\">1 ud</span></li><li><span>Granola sin azúcar</span><span class=\"q\">15 g</span></li><li><span>Chía</span><span class=\"q\">10 g</span></li></ul><div class=\"mac\"><span><b>22</b> HC netos</span><span><b>19</b> P</span><span><b>6</b> G</span><span><b>7</b> Fib</span><span><b>232</b> kcal</span></div>",
      "src": [
       [
-       "skyr",
-       150
+       "custom",
+       [
+        4.5,
+        15.4,
+        0,
+        0
+       ],
+       "Fage 0%"
       ],
       [
        "kiwi",
@@ -437,7 +443,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">120</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">104</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">40</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">20</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1296</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">119</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">104</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">40</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">20</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1290</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Jueves",
