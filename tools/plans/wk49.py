@@ -40,7 +40,7 @@ day('Lunes', '30 nov', 'reg',
 # ---------------- Martes: carbs reducidos
 day('Martes', '1 dic', 'low',
     ('Desayuno', 'Huevo revuelto con queso light y fuet, dos nueces + matcha latte (tomado)',
-     [('huevo', 55, '1 ud'), ('queso_l', 12.5), ('fuet', 5), ('nueces', 8, '2 ud (8 g)'), ('leche_a', 175, '', 'Matcha con bebida de almendra')]),
+     [('huevo', 55, '1 ud'), ('queso_l', 12.5), ('fuet', 5), ('nueces', 8, '2 ud (8 g)'), MATCHA_A]),
     ('Comida', 'Hamburguesa Angus sin pan con judías verdes',
      [('burger_angus', 160, '1 ud (160 g)'), ('judias', 150), OIL, CH],
      ['Judías verdes al vapor en el microondas, bol tapado con 2 cdas de agua, 6 min.',
