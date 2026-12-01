@@ -276,15 +276,23 @@
      "meal": "Cena",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Pavo a la plancha con champiñones</p><ul><li><span>Filete de pavo</span><span class=\"q\">160 g</span></li><li><span>Champiñones</span><span class=\"q\">8 champiñones medianos</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li><li><span>Chocolate negro 72% (1 onza)</span><span class=\"q\">8 g</span></li></ul><div class=\"mac\"><span><b>6</b> HC netos</span><span><b>41</b> P</span><span><b>10</b> G</span><span><b>2</b> Fib</span><span><b>286</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Pavo a la plancha con champiñones, brócoli y fuet</p><ul><li><span>Filete de pavo</span><span class=\"q\">150 g</span></li><li><span>Champiñones</span><span class=\"q\">4 champiñones medianos</span></li><li><span>Brócoli</span><span class=\"q\">100 g</span></li><li><span>Fuet</span><span class=\"q\">10 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li><li><span>Chocolate negro 72% (1 onza)</span><span class=\"q\">8 g</span></li></ul><div class=\"mac\"><span><b>9</b> HC netos</span><span><b>42</b> P</span><span><b>14</b> G</span><span><b>4</b> Fib</span><span><b>340</b> kcal</span></div>",
      "src": [
       [
        "pavo",
-       160
+       150
       ],
       [
        "champis",
-       150
+       80
+      ],
+      [
+       "brocoli",
+       100
+      ],
+      [
+       "fuet",
+       10
       ],
       [
        "aceite",
@@ -296,13 +304,14 @@
       ]
      ],
      "recipe": [
-      "Champiñones laminados en sartén con la cucharadita de aceite y sal, 5 min, y reserva.",
+      "Brócoli en ramilletes al vapor en el microondas, bol tapado con 2 cdas de agua, 4 min.",
+      "Champiñones laminados en sartén con la cucharadita de aceite y sal, 4 min; añade el brócoli 1 min y reserva.",
       "Filetes de pavo con sal y pimienta en la misma sartén caliente, 3 min por lado.",
-      "Sirve con los champiñones, perejil y unas gotas de limón."
+      "Sirve con las verduras y el fuet en rodajas."
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">39</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">99</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">69</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">9</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1193</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">41</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">100</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">73</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">11</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1247</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Miércoles",

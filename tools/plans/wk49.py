@@ -48,11 +48,12 @@ day('Martes', '1 dic', 'low',
       'Hamburguesa con sal en la misma sartén muy caliente, 3–4 min por lado.']),
     ('Merienda', 'Fage 0% con arándanos, granola y miel (tomado)',
      [('custom', [4.5, 15.45, 0, 0], 'Fage 0%', '150 g'), ('arandanos', 40), ('granola', 5, '5 g', 'Granola sin azúcar'), ('custom', [4.1, 0, 0, 0], 'Miel', '1 cucharadita pequeña (5 g)')]),
-    ('Cena', 'Pavo a la plancha con champiñones',
-     [('pavo', 160), ('champis', 150, '8 champiñones medianos'), OIL, CH],
-     ['Champiñones laminados en sartén con la cucharadita de aceite y sal, 5 min, y reserva.',
+    ('Cena', 'Pavo a la plancha con champiñones, brócoli y fuet',
+     [('pavo', 150), ('champis', 80, '4 champiñones medianos'), ('brocoli', 100), ('fuet', 10), OIL, CH],
+     ['Brócoli en ramilletes al vapor en el microondas, bol tapado con 2 cdas de agua, 4 min.',
+      'Champiñones laminados en sartén con la cucharadita de aceite y sal, 4 min; añade el brócoli 1 min y reserva.',
       'Filetes de pavo con sal y pimienta en la misma sartén caliente, 3 min por lado.',
-      'Sirve con los champiñones, perejil y unas gotas de limón.']),
+      'Sirve con las verduras y el fuet en rodajas.']),
     )
 
 # ---------------- Miércoles: regular
