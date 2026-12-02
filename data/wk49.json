@@ -409,29 +409,33 @@
      "meal": "Merienda",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Fage 0% con kiwi, granola y chía</p><ul><li><span>Fage 0%</span><span class=\"q\">150 g</span></li><li><span>Kiwi</span><span class=\"q\">1 ud</span></li><li><span>Granola sin azúcar</span><span class=\"q\">20 g</span></li><li><span>Chía</span><span class=\"q\">5 g</span></li></ul><div class=\"mac\"><span><b>24</b> HC netos</span><span><b>19</b> P</span><span><b>5</b> G</span><span><b>6</b> Fib</span><span><b>230</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Yogur griego light y Fage 5% con kiwi, granada y crema de avellana (tomado)</p><ul><li><span>Yogur griego light Mercadona</span><span class=\"q\">1 ud (125 g)</span></li><li><span>Fage 5%</span><span class=\"q\">55 g</span></li><li><span>Kiwi</span><span class=\"q\">1 ud</span></li><li><span>Granada</span><span class=\"q\">15 g</span></li><li><span>Crema de avellana y cacao Ametller</span><span class=\"q\">7 g</span></li></ul><div class=\"mac\"><span><b>19</b> HC netos</span><span><b>14</b> P</span><span><b>8</b> G</span><span><b>6</b> Fib</span><span><b>217</b> kcal</span></div>",
      "src": [
+      [
+       "yog_light",
+       125
+      ],
       [
        "custom",
        [
-        4.5,
-        15.4,
-        0,
+        1.6,
+        5.0,
+        2.8,
         0
        ],
-       "Fage 0%"
+       "Fage 5%"
       ],
       [
        "kiwi",
        75
       ],
       [
-       "granola",
-       20
+       "granada",
+       15
       ],
       [
-       "chia",
-       5
+       "crema_ave",
+       7
       ]
      ]
     },
@@ -461,7 +465,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">119</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">103</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">46</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">23</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1350</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">114</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">98</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">49</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">23</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1336</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Jueves",
