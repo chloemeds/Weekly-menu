@@ -68,11 +68,11 @@ day('Miércoles', '2 dic', 'reg',
       'Sirve con el boniato y unas gotas de limón.']),
     ('Merienda', 'Yogur griego light y Fage 5% con kiwi, granada, crema de avellana y chía (tomado)',
      [('yog_light', 125, '1 ud (125 g)', 'Yogur griego light Mercadona'), ('custom', [1.65, 4.95, 2.75, 0], 'Fage 5%', '55 g'), ('kiwi', 75, '1 ud'), ('granada', 15), ('crema_ave', 7), ('chia', 5)]),
-    ('Cena', 'Merluza a la plancha con judías verdes',
-     [('merluza', 150), ('judias', 150), OIL],
-     ['Judías verdes al vapor en el microondas, bol tapado con 2 cdas de agua, 6 min.',
-      'Merluza en lomos con sal y pimienta en sartén con la cucharadita de aceite, 3–4 min por lado.',
-      'Sirve con perejil picado y limón.']),
+    ('Cena', 'Dorada con judías verdes y brócoli + Fage 5% con crema de avellana (tomado)',
+     [('dorada', 120), ('judias', 150), ('brocoli', 25), OIL, ('custom', [0.9, 2.7, 1.5, 0], 'Fage 5%', '30 g'), ('crema_ave', 6)],
+     ['Judías verdes y brócoli al vapor en el microondas, bol tapado con 2 cdas de agua, 6 min.',
+      'Dorada en lomos con sal, primero por la piel en sartén con la cucharadita de aceite, 3 min, y 1–2 min por el otro lado.',
+      'Sirve con limón.']),
     )
 
 # ---------------- Jueves: carbs reducidos

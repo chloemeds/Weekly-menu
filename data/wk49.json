@@ -447,29 +447,47 @@
      "meal": "Cena",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Merluza a la plancha con judías verdes</p><ul><li><span>Merluza</span><span class=\"q\">150 g</span></li><li><span>Judías verdes</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>6</b> HC netos</span><span><b>28</b> P</span><span><b>8</b> G</span><span><b>4</b> Fib</span><span><b>215</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Dorada con judías verdes y brócoli + Fage 5% con crema de avellana (tomado)</p><ul><li><span>Dorada</span><span class=\"q\">120 g</span></li><li><span>Judías verdes</span><span class=\"q\">150 g</span></li><li><span>Brócoli</span><span class=\"q\">25 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li><li><span>Fage 5%</span><span class=\"q\">30 g</span></li><li><span>Crema de avellana y cacao Ametller</span><span class=\"q\">6 g</span></li></ul><div class=\"mac\"><span><b>9</b> HC netos</span><span><b>29</b> P</span><span><b>15</b> G</span><span><b>7</b> Fib</span><span><b>302</b> kcal</span></div>",
      "src": [
       [
-       "merluza",
-       150
+       "dorada",
+       120
       ],
       [
        "judias",
        150
       ],
       [
+       "brocoli",
+       25
+      ],
+      [
        "aceite",
        5
+      ],
+      [
+       "custom",
+       [
+        0.9,
+        2.7,
+        1.5,
+        0
+       ],
+       "Fage 5%"
+      ],
+      [
+       "crema_ave",
+       6
       ]
      ],
      "recipe": [
-      "Judías verdes al vapor en el microondas, bol tapado con 2 cdas de agua, 6 min.",
-      "Merluza en lomos con sal y pimienta en sartén con la cucharadita de aceite, 3–4 min por lado.",
-      "Sirve con perejil picado y limón."
+      "Judías verdes y brócoli al vapor en el microondas, bol tapado con 2 cdas de agua, 6 min.",
+      "Dorada en lomos con sal, primero por la piel en sartén con la cucharadita de aceite, 3 min, y 1–2 min por el otro lado.",
+      "Sirve con limón."
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">114</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">99</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">51</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">25</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1359</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">116</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">100</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">58</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">28</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1446</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Jueves",
