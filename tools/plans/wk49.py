@@ -58,8 +58,8 @@ day('Martes', '1 dic', 'low',
 
 # ---------------- Miércoles: regular
 day('Miércoles', '2 dic', 'reg',
-    ('Desayuno', 'Tostada de pan payés con jamón york y queso light + matcha latte',
-     [('custom', [27.5, 5, 0.8, 1.4], 'Pan payés', '55 g'), ('york', 30), ('queso_l', 12.5), MATCHA_D]),
+    ('Desayuno', 'Tostada de pan payés con fuet y queso light + matcha latte',
+     [('custom', [27.5, 5, 0.8, 1.4], 'Pan payés', '55 g'), ('fuet', 12), ('queso_l', 12.5), MATCHA_D]),
     ('Comida', 'Pollo al pesto con boniato y calabacín',
      [('boniato', 200, '1 ud mediano (200 g)'), ('pollo', 130), ('calabacin', 150), ('pesto', 15, '1 cucharada (15 g)'), OIL, CH],
      ['Boniato pinchado con un tenedor al microondas, 7–8 min, y luego en dados a la airfryer a 200 °C, 5 min.',
