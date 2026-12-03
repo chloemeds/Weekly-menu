@@ -77,8 +77,8 @@ day('Miércoles', '2 dic', 'reg',
 
 # ---------------- Jueves: carbs reducidos
 day('Jueves', '3 dic', 'low',
-    ('Desayuno', 'Huevo revuelto con pavo + matcha latte',
-     [('huevo', 55, '1 ud'), ('pavo_l', 40), MATCHA_A]),
+    ('Desayuno', 'Huevo revuelto con pavo + matcha latte (tomado)',
+     [('huevo', 55, '1 ud'), ('pavo_l', 40), MATCHA_A, ('leche_d', 10, '10 ml', 'Leche desnatada (en el matcha)'), ('custom', [0.8, 0, 0, 0], 'Miel', '1 gota (1 g)')]),
     ('Comida', 'Lomo a la plancha con setas y aguacate',
      [('lomo', 150), ('setas', 150), ('aguacate', 70, '½ ud (70 g)'), OIL],
      ['Setas troceadas en sartén con la cucharadita de aceite y sal, 5–6 min, y reserva.',
