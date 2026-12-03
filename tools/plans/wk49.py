@@ -86,8 +86,8 @@ day('Jueves', '3 dic', 'low',
       'Sirve con las setas y el aguacate en láminas con sal y limón.']),
     ('Merienda', 'Fage 5% con crema de avellana, chía y arándanos + 2 sticks',
      [('custom', [4.5, 13.5, 7.5, 0], 'Fage 5%', '150 g'), ('crema_ave', 10), ('chia', 5), ('arandanos', 40), ('custom', [6.9, 0.5, 2.2, 0.3], 'Barquillos rellenos Antiu Xixona', '2 sticks (11 g)')]),
-    ('Cena', 'Lonchas de queso light y jamón york (tomado)',
-     [('queso_l', 50, '2 lonchas (50 g)'), ('york', 50)]),
+    ('Cena', 'Lonchas de queso light y jamón york + Fage 5% con crema de avellana (tomado)',
+     [('queso_l', 50, '2 lonchas (50 g)'), ('york', 50), ('custom', [0.9, 2.7, 1.5, 0], 'Fage 5% (postre)', '30 g'), ('crema_ave', 5)]),
     )
 
 # ---------------- Viernes: regular, solo hasta la comida (fin de semana fuera)

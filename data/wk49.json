@@ -624,7 +624,7 @@
      "meal": "Cena",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Lonchas de queso light y jamón york (tomado)</p><ul><li><span>Queso en lonchas light</span><span class=\"q\">2 lonchas (50 g)</span></li><li><span>Jamón york extra</span><span class=\"q\">50 g</span></li></ul><div class=\"mac\"><span><b>2</b> HC netos</span><span><b>22</b> P</span><span><b>10</b> G</span><span><b>0</b> Fib</span><span><b>184</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Lonchas de queso light y jamón york + Fage 5% con crema de avellana (tomado)</p><ul><li><span>Queso en lonchas light</span><span class=\"q\">2 lonchas (50 g)</span></li><li><span>Jamón york extra</span><span class=\"q\">50 g</span></li><li><span>Fage 5% (postre)</span><span class=\"q\">30 g</span></li><li><span>Crema de avellana y cacao Ametller</span><span class=\"q\">5 g</span></li></ul><div class=\"mac\"><span><b>3</b> HC netos</span><span><b>26</b> P</span><span><b>13</b> G</span><span><b>2</b> Fib</span><span><b>235</b> kcal</span></div>",
      "src": [
       [
        "queso_l",
@@ -633,11 +633,25 @@
       [
        "york",
        50
+      ],
+      [
+       "custom",
+       [
+        0.9,
+        2.7,
+        1.5,
+        0
+       ],
+       "Fage 5% (postre)"
+      ],
+      [
+       "crema_ave",
+       5
       ]
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">37</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">88</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">61</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">16</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1080</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">39</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">92</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">64</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">18</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1130</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Viernes",
