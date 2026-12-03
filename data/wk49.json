@@ -624,29 +624,20 @@
      "meal": "Cena",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Dorada al horno con brócoli</p><ul><li><span>Dorada</span><span class=\"q\">140 g</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>7</b> HC netos</span><span><b>31</b> P</span><span><b>13</b> G</span><span><b>4</b> Fib</span><span><b>271</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Loncha de queso light y jamón york (tomado)</p><ul><li><span>Queso en lonchas light</span><span class=\"q\">1 loncha (25 g)</span></li><li><span>Jamón york extra</span><span class=\"q\">30 g</span></li></ul><div class=\"mac\"><span><b>1</b> HC netos</span><span><b>12</b> P</span><span><b>5</b> G</span><span><b>0</b> Fib</span><span><b>97</b> kcal</span></div>",
      "src": [
       [
-       "dorada",
-       140
+       "queso_l",
+       25
       ],
       [
-       "brocoli",
-       150
-      ],
-      [
-       "aceite",
-       5
+       "york",
+       30
       ]
-     ],
-     "recipe": [
-      "Horno a 200 °C. Brócoli en ramilletes en la bandeja con la cucharadita de aceite y sal, 5 min.",
-      "Añade la dorada en lomos con sal, pimienta y limón.",
-      "Hornea 10–12 min más, hasta que el pescado se separe en láminas."
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">42</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">97</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">63</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">20</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1166</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">37</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">78</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">56</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">16</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">993</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Viernes",

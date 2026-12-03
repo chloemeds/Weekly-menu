@@ -86,11 +86,8 @@ day('Jueves', '3 dic', 'low',
       'Sirve con las setas y el aguacate en láminas con sal y limón.']),
     ('Merienda', 'Fage 5% con crema de avellana, chía y arándanos + 2 sticks',
      [('custom', [4.5, 13.5, 7.5, 0], 'Fage 5%', '150 g'), ('crema_ave', 10), ('chia', 5), ('arandanos', 40), ('custom', [6.9, 0.5, 2.2, 0.3], 'Barquillos rellenos Antiu Xixona', '2 sticks (11 g)')]),
-    ('Cena', 'Dorada al horno con brócoli',
-     [('dorada', 140), ('brocoli', 150), OIL],
-     ['Horno a 200 °C. Brócoli en ramilletes en la bandeja con la cucharadita de aceite y sal, 5 min.',
-      'Añade la dorada en lomos con sal, pimienta y limón.',
-      'Hornea 10–12 min más, hasta que el pescado se separe en láminas.']),
+    ('Cena', 'Loncha de queso light y jamón york (tomado)',
+     [('queso_l', 25, '1 loncha (25 g)'), ('york', 30)]),
     )
 
 # ---------------- Viernes: regular, solo hasta la comida (fin de semana fuera)
