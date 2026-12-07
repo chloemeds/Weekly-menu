@@ -34,7 +34,7 @@
      "meal": "Comida",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Pechuga de pollo a la plancha con arroz y judías verdes</p><ul><li><span>Pechuga de pollo</span><span class=\"q\">140 g</span></li><li><span>Arroz (crudo)</span><span class=\"q\">240 g cocido</span></li><li><span>Judías verdes</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>68</b> HC netos</span><span><b>41</b> P</span><span><b>8</b> G</span><span><b>5</b> Fib</span><span><b>515</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Pechuga de pollo a la plancha con arroz y judías verdes</p><ul><li><span>Pechuga de pollo</span><span class=\"q\">140 g</span></li><li><span>Arroz (cocido)</span><span class=\"q\">240 g cocido</span></li><li><span>Judías verdes</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>68</b> HC netos</span><span><b>41</b> P</span><span><b>8</b> G</span><span><b>5</b> Fib</span><span><b>515</b> kcal</span></div>",
      "src": [
       [
        "pollo",
@@ -589,7 +589,7 @@
      "meal": "Comida",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Bol de salmón con arroz, brócoli y aguacate</p><ul><li><span>Salmón</span><span class=\"q\">110 g</span></li><li><span>Arroz (crudo)</span><span class=\"q\">210 g cocido</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aguacate</span><span class=\"q\">30 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li><li><span>Salsa de soja</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>62</b> HC netos</span><span><b>32</b> P</span><span><b>25</b> G</span><span><b>7</b> Fib</span><span><b>612</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Bol de salmón con arroz, brócoli y aguacate</p><ul><li><span>Salmón</span><span class=\"q\">110 g</span></li><li><span>Arroz (cocido)</span><span class=\"q\">210 g cocido</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aguacate</span><span class=\"q\">30 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li><li><span>Salsa de soja</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>62</b> HC netos</span><span><b>32</b> P</span><span><b>25</b> G</span><span><b>7</b> Fib</span><span><b>612</b> kcal</span></div>",
      "src": [
       [
        "salmon",

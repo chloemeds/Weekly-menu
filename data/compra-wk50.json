@@ -280,7 +280,7 @@
         {
           "id": "arroz",
           "name": "Arroz blanco",
-          "qty": "<em>150 g</em>",
+          "qty": "<em>150 g en crudo</em> · 450 g cocido",
           "price": 1.2,
           "out": false,
           "buy": "Arroz largo Hacendado, 1 kg"

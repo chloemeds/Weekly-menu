@@ -41,7 +41,7 @@ G = [
  ]),
  ('Despensa', [
   ('pan', 'Pan integral', '<em>225 g</em> · 5 rebanadas', 0.9, 'Pan de molde 100% integral Hacendado, 460 g'),
-  ('arroz', 'Arroz blanco', '<em>150 g</em>', 1.2, 'Arroz largo Hacendado, 1 kg'),
+  ('arroz', 'Arroz blanco', '<em>150 g en crudo</em> · 450 g cocido', 1.2, 'Arroz largo Hacendado, 1 kg'),
   ('pasta', 'Pasta', '<em>80 g</em>', 0.9, 'Macarrones o espaguetis Hacendado, 500 g.' + A),
   ('lentejas', 'Lentejas de casa', '<em>1 plato</em>', 0, 'Las de la receta de casa'),
   ('granola', 'Granola sin azúcar', '<em>55 g</em>', 1.9, 'Muesli Crunchy Hacendado sin azúcares añadidos, 500 g'),
