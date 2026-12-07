@@ -142,18 +142,10 @@
         {
           "id": "salmon",
           "name": "Salmón",
-          "qty": "<em>260 g</em> · 2 lomos",
+          "qty": "<em>370 g</em> · 3 lomos",
           "price": 5.95,
           "out": false,
           "buy": "Lomos de salmón sin piel Hacendado congelados, 250 g (2 lomos)"
-        },
-        {
-          "id": "merluza",
-          "name": "Merluza",
-          "qty": "<em>160 g</em>",
-          "price": 4.5,
-          "out": false,
-          "buy": "Filetes de merluza Hacendado ultracongelados. Precio aproximado (no lo he comprobado en la web de Mercadona)"
         },
         {
           "id": "dorada",
