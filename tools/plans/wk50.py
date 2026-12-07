@@ -24,8 +24,8 @@ def cadi(g):
 
 # ---------------- Lunes: regular
 day('Lunes', '7 dic', 'reg',
-    ('Desayuno', 'Tostada integral con pechuga de pavo y queso light + matcha latte',
-     [('pan_int', 45), ('pavo_l', 40), ('queso_l', 25, '1 loncha'), MATCHA_D]),
+    ('Desayuno', 'Tostada integral con jamón york + matcha latte (tomado)',
+     [('pan_int', 45), ('york', 40), MATCHA_D]),
     ('Comida', 'Pechuga de pollo a la plancha con arroz y judías verdes',
      [('pollo', 140), ('arroz', 80, '240 g cocido'), ('judias', 150), OIL],
      ['Arroz en agua con sal 12 min (o según el paquete) y escurre.',
