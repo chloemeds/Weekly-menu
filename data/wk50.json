@@ -79,7 +79,7 @@
      "meal": "Merienda",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Yogur griego light con plátano y granola</p><ul><li><span>Yogur griego light Mercadona</span><span class=\"q\">1 ud (125 g)</span></li><li><span>Plátano</span><span class=\"q\">½ plátano (60 g)</span></li><li><span>Granola sin azúcar</span><span class=\"q\">15 g</span></li></ul><div class=\"mac\"><span><b>26</b> HC netos</span><span><b>9</b> P</span><span><b>5</b> G</span><span><b>3</b> Fib</span><span><b>192</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Yogur griego light con plátano, granola y crema de avellana</p><ul><li><span>Yogur griego light Mercadona</span><span class=\"q\">1 ud (125 g)</span></li><li><span>Plátano</span><span class=\"q\">½ plátano (60 g)</span></li><li><span>Granola sin azúcar</span><span class=\"q\">15 g</span></li><li><span>Crema de avellana y cacao Ametller</span><span class=\"q\">12 g</span></li></ul><div class=\"mac\"><span><b>27</b> HC netos</span><span><b>11</b> P</span><span><b>9</b> G</span><span><b>8</b> Fib</span><span><b>247</b> kcal</span></div>",
      "src": [
       [
        "yog_light",
@@ -92,6 +92,10 @@
       [
        "granola",
        15
+      ],
+      [
+       "crema_ave",
+       12
       ]
      ]
     },
@@ -121,7 +125,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">120</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">92</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">29</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">12</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1136</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">121</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">93</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">33</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">17</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1190</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Martes",
