@@ -73,7 +73,7 @@
         {
           "id": "arandano",
           "name": "Arándanos",
-          "qty": "<em>90 g</em>",
+          "qty": "<em>110 g</em>",
           "price": 2.2,
           "out": false,
           "buy": "Arándanos, tarrina de 125 g. Precio aproximado (no lo he comprobado en la web de Mercadona)"
@@ -81,8 +81,8 @@
         {
           "id": "platano",
           "name": "Plátano",
-          "qty": "<em>2 pequeños</em>",
-          "price": 0.6,
+          "qty": "<em>1 pequeño</em>",
+          "price": 0.3,
           "out": false,
           "buy": "Plátano de Canarias suelto. Precio aproximado (no lo he comprobado en la web de Mercadona)"
         },
@@ -126,7 +126,7 @@
         {
           "id": "pavo",
           "name": "Filetes de pechuga de pavo",
-          "qty": "<em>140 g</em>",
+          "qty": "<em>120 g</em>",
           "price": 2.5,
           "out": false,
           "buy": "Filetes de pechuga de pavo, bandeja pequeña. Precio aproximado (no lo he comprobado en la web de Mercadona)"
@@ -241,14 +241,6 @@
           "buy": "Ya lo tienes en casa"
         },
         {
-          "id": "ylight",
-          "name": "Yogur griego light Mercadona",
-          "qty": "<em>3</em>",
-          "price": 1.2,
-          "out": false,
-          "buy": "Yogur griego light Hacendado, pack de 4. Precio aproximado (no lo he comprobado en la web de Mercadona)"
-        },
-        {
           "id": "leched",
           "name": "Leche desnatada",
           "qty": "<em>750 ml</em> · para el matcha",
@@ -342,6 +334,14 @@
           "id": "kouk10",
           "name": "Yogur griego Koukakis",
           "qty": "<em>2</em>",
+          "price": 1.98,
+          "out": true,
+          "buy": "Precio aproximado"
+        },
+        {
+          "id": "kouk0",
+          "name": "Yogur griego Koukakis 0%",
+          "qty": "<em>2</em> · viernes y domingo",
           "price": 1.98,
           "out": true,
           "buy": "Precio aproximado"
