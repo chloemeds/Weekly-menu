@@ -1,0 +1,804 @@
+{
+ "week": "WK50",
+ "title": "Menú WK50 · 7 al 13 de diciembre",
+ "days": [
+  {
+   "name": "Lunes",
+   "date": "7 dic",
+   "chip": {
+    "cls": "reg",
+    "text": "Macros regulares"
+   },
+   "meals": [
+    {
+     "meal": "Desayuno",
+     "span": 1,
+     "cls": [],
+     "html": "<p class=\"dish\">Tostada integral con pechuga de pavo y queso light + matcha latte</p><ul><li><span>Pan integral</span><span class=\"q\">45 g</span></li><li><span>Pechuga de pavo en lonchas</span><span class=\"q\">40 g</span></li><li><span>Queso en lonchas light</span><span class=\"q\">1 loncha</span></li><li><span>Matcha con leche desnatada</span><span class=\"q\">150 ml</span></li></ul><div class=\"mac\"><span><b>25</b> HC netos</span><span><b>24</b> P</span><span><b>7</b> G</span><span><b>3</b> Fib</span><span><b>266</b> kcal</span></div>",
+     "src": [
+      [
+       "pan_int",
+       45
+      ],
+      [
+       "pavo_l",
+       40
+      ],
+      [
+       "queso_l",
+       25
+      ],
+      [
+       "leche_d",
+       150
+      ]
+     ]
+    },
+    {
+     "meal": "Comida",
+     "span": 1,
+     "cls": [],
+     "html": "<p class=\"dish\">Pechuga de pollo a la plancha con arroz y judías verdes</p><ul><li><span>Pechuga de pollo</span><span class=\"q\">140 g</span></li><li><span>Arroz (crudo)</span><span class=\"q\">240 g cocido</span></li><li><span>Judías verdes</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>68</b> HC netos</span><span><b>41</b> P</span><span><b>8</b> G</span><span><b>5</b> Fib</span><span><b>515</b> kcal</span></div>",
+     "src": [
+      [
+       "pollo",
+       140
+      ],
+      [
+       "arroz",
+       80
+      ],
+      [
+       "judias",
+       150
+      ],
+      [
+       "aceite",
+       5
+      ]
+     ],
+     "recipe": [
+      "Arroz en agua con sal 12 min (o según el paquete) y escurre.",
+      "Judías verdes al vapor en el microondas, bol tapado con 2 cdas de agua, 6 min.",
+      "Pechuga en filetes con sal y pimienta en sartén caliente con la cucharadita de aceite, 3–4 min por lado."
+     ]
+    },
+    {
+     "meal": "Merienda",
+     "span": 1,
+     "cls": [],
+     "html": "<p class=\"dish\">Yogur griego light con plátano y granola</p><ul><li><span>Yogur griego light Mercadona</span><span class=\"q\">1 ud (125 g)</span></li><li><span>Plátano</span><span class=\"q\">½ plátano (60 g)</span></li><li><span>Granola sin azúcar</span><span class=\"q\">15 g</span></li></ul><div class=\"mac\"><span><b>26</b> HC netos</span><span><b>9</b> P</span><span><b>5</b> G</span><span><b>3</b> Fib</span><span><b>192</b> kcal</span></div>",
+     "src": [
+      [
+       "yog_light",
+       125
+      ],
+      [
+       "platano",
+       60
+      ],
+      [
+       "granola",
+       15
+      ]
+     ]
+    },
+    {
+     "meal": "Cena",
+     "span": 1,
+     "cls": [],
+     "html": "<p class=\"dish\">Merluza a la plancha con calabacín</p><ul><li><span>Merluza</span><span class=\"q\">160 g</span></li><li><span>Calabacín</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>3</b> HC netos</span><span><b>29</b> P</span><span><b>8</b> G</span><span><b>2</b> Fib</span><span><b>202</b> kcal</span></div>",
+     "src": [
+      [
+       "merluza",
+       160
+      ],
+      [
+       "calabacin",
+       150
+      ],
+      [
+       "aceite",
+       5
+      ]
+     ],
+     "recipe": [
+      "Calabacín en rodajas en sartén con la cucharadita de aceite y sal, 5 min, y reserva.",
+      "Merluza con sal en la misma sartén, 3 min por lado.",
+      "Sirve con unas gotas de limón."
+     ]
+    }
+   ],
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">122</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">103</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">28</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">13</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1176</span><span class=\"tg\">kcal</span></div>"
+  },
+  {
+   "name": "Martes",
+   "date": "8 dic",
+   "chip": {
+    "cls": "low",
+    "text": "Carbs reducidos"
+   },
+   "meals": [
+    {
+     "meal": "Desayuno",
+     "span": 1,
+     "cls": [],
+     "html": "<p class=\"dish\">Jamón serrano con queso Cadí + matcha latte</p><ul><li><span>Jamón serrano</span><span class=\"q\">30 g</span></li><li><span>Queso Cadí</span><span class=\"q\">20 g (un trocito)</span></li><li><span>Matcha con bebida de almendra</span><span class=\"q\">150 ml</span></li></ul><div class=\"mac\"><span><b>0</b> HC netos</span><span><b>15</b> P</span><span><b>12</b> G</span><span><b>0</b> Fib</span><span><b>167</b> kcal</span></div>",
+     "src": [
+      [
+       "serrano",
+       30
+      ],
+      [
+       "custom",
+       [
+        0,
+        5.0,
+        6.6,
+        0
+       ],
+       "Queso Cadí"
+      ],
+      [
+       "leche_a",
+       150
+      ]
+     ]
+    },
+    {
+     "meal": "Comida",
+     "span": 1,
+     "cls": [],
+     "html": "<p class=\"dish\">Salmón al horno con limón, brócoli y aguacate</p><ul><li><span>Salmón</span><span class=\"q\">150 g</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aguacate</span><span class=\"q\">70 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>8</b> HC netos</span><span><b>36</b> P</span><span><b>36</b> G</span><span><b>9</b> Fib</span><span><b>511</b> kcal</span></div>",
+     "src": [
+      [
+       "salmon",
+       150
+      ],
+      [
+       "brocoli",
+       150
+      ],
+      [
+       "aguacate",
+       70
+      ],
+      [
+       "aceite",
+       5
+      ]
+     ],
+     "recipe": [
+      "Horno a 200 °C. Salmón con sal, pimienta, la cucharadita de aceite y rodajas de limón, 12–14 min.",
+      "Brócoli en ramilletes al vapor en el microondas, bol tapado con 2 cdas de agua, 4–5 min.",
+      "Sirve con el aguacate en láminas, sal y limón."
+     ]
+    },
+    {
+     "meal": "Merienda",
+     "span": 1,
+     "cls": [],
+     "html": "<p class=\"dish\">Koukakis con arándanos y nueces</p><ul><li><span>Yogur griego Koukakis</span><span class=\"q\">1 ud (150 g)</span></li><li><span>Arándanos</span><span class=\"q\">30 g</span></li><li><span>Nueces</span><span class=\"q\">1 ud (5 g)</span></li></ul><div class=\"mac\"><span><b>10</b> HC netos</span><span><b>10</b> P</span><span><b>18</b> G</span><span><b>1</b> Fib</span><span><b>247</b> kcal</span></div>",
+     "src": [
+      [
+       "koukakis",
+       150
+      ],
+      [
+       "arandanos",
+       30
+      ],
+      [
+       "nueces",
+       5
+      ]
+     ]
+    },
+    {
+     "meal": "Cena",
+     "span": 1,
+     "cls": [],
+     "html": "<p class=\"dish\">Revuelto de setas y gambas</p><ul><li><span>Huevos</span><span class=\"q\">2 ud</span></li><li><span>Gambas o langostinos pelados</span><span class=\"q\">80 g</span></li><li><span>Setas</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>6</b> HC netos</span><span><b>35</b> P</span><span><b>18</b> G</span><span><b>3</b> Fib</span><span><b>330</b> kcal</span></div>",
+     "src": [
+      [
+       "huevo",
+       110
+      ],
+      [
+       "gambas",
+       80
+      ],
+      [
+       "setas",
+       150
+      ],
+      [
+       "aceite",
+       5
+      ]
+     ],
+     "recipe": [
+      "Setas troceadas en sartén con la cucharadita de aceite y sal, 5 min.",
+      "Añade las gambas peladas, 2 min.",
+      "Echa los huevos batidos con sal y remueve a fuego bajo hasta que cuajen, 1–2 min."
+     ]
+    }
+   ],
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">24</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">95</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">83</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">14</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1254</span><span class=\"tg\">kcal</span></div>"
+  },
+  {
+   "name": "Miércoles",
+   "date": "9 dic",
+   "chip": {
+    "cls": "reg",
+    "text": "Macros regulares"
+   },
+   "meals": [
+    {
+     "meal": "Desayuno",
+     "span": 1,
+     "cls": [],
+     "html": "<p class=\"dish\">Tostada integral con jamón york y queso light + matcha latte</p><ul><li><span>Pan integral</span><span class=\"q\">45 g</span></li><li><span>Jamón york extra</span><span class=\"q\">30 g</span></li><li><span>Queso en lonchas light</span><span class=\"q\">1 loncha</span></li><li><span>Matcha con leche desnatada</span><span class=\"q\">150 ml</span></li></ul><div class=\"mac\"><span><b>25</b> HC netos</span><span><b>22</b> P</span><span><b>7</b> G</span><span><b>3</b> Fib</span><span><b>258</b> kcal</span></div>",
+     "src": [
+      [
+       "pan_int",
+       45
+      ],
+      [
+       "york",
+       30
+      ],
+      [
+       "queso_l",
+       25
+      ],
+      [
+       "leche_d",
+       150
+      ]
+     ]
+    },
+    {
+     "meal": "Comida",
+     "span": 1,
+     "cls": [],
+     "html": "<p class=\"dish\">Lomo a la plancha con boniato y judías verdes</p><ul><li><span>Lomo de cerdo</span><span class=\"q\">140 g</span></li><li><span>Boniato</span><span class=\"q\">220 g</span></li><li><span>Judías verdes</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>45</b> HC netos</span><span><b>36</b> P</span><span><b>14</b> G</span><span><b>11</b> Fib</span><span><b>472</b> kcal</span></div>",
+     "src": [
+      [
+       "lomo",
+       140
+      ],
+      [
+       "boniato",
+       220
+      ],
+      [
+       "judias",
+       150
+      ],
+      [
+       "aceite",
+       5
+      ]
+     ],
+     "recipe": [
+      "Boniato pinchado al microondas, 7–8 min; luego en dados a la airfryer a 200 °C, 5 min.",
+      "Judías verdes al vapor en el microondas, bol tapado con 2 cdas de agua, 6 min.",
+      "Lomo con sal y pimienta en sartén caliente con la cucharadita de aceite, 2–3 min por lado."
+     ]
+    },
+    {
+     "meal": "Merienda",
+     "span": 1,
+     "cls": [],
+     "html": "<p class=\"dish\">Skyr con kiwi y granola</p><ul><li><span>Skyr Danone natural</span><span class=\"q\">1½ ud (150 g)</span></li><li><span>Kiwi</span><span class=\"q\">1 ud</span></li><li><span>Granola sin azúcar</span><span class=\"q\">15 g</span></li></ul><div class=\"mac\"><span><b>22</b> HC netos</span><span><b>16</b> P</span><span><b>3</b> G</span><span><b>4</b> Fib</span><span><b>184</b> kcal</span></div>",
+     "src": [
+      [
+       "skyr",
+       150
+      ],
+      [
+       "kiwi",
+       75
+      ],
+      [
+       "granola",
+       15
+      ]
+     ]
+    },
+    {
+     "meal": "Cena",
+     "span": 1,
+     "cls": [],
+     "html": "<p class=\"dish\">Dorada al horno con calabacín</p><ul><li><span>Dorada</span><span class=\"q\">140 g</span></li><li><span>Calabacín</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>3</b> HC netos</span><span><b>28</b> P</span><span><b>12</b> G</span><span><b>2</b> Fib</span><span><b>241</b> kcal</span></div>",
+     "src": [
+      [
+       "dorada",
+       140
+      ],
+      [
+       "calabacin",
+       150
+      ],
+      [
+       "aceite",
+       5
+      ]
+     ],
+     "recipe": [
+      "Horno a 200 °C. Calabacín en rodajas con sal y la cucharadita de aceite en la bandeja, 8 min.",
+      "Añade los lomos de dorada con sal y limón, 10 min más.",
+      "Sirve con unas gotas de limón."
+     ]
+    }
+   ],
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">95</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">103</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">36</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">19</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1154</span><span class=\"tg\">kcal</span></div>"
+  },
+  {
+   "name": "Jueves",
+   "date": "10 dic",
+   "chip": {
+    "cls": "low",
+    "text": "Carbs reducidos"
+   },
+   "meals": [
+    {
+     "meal": "Desayuno",
+     "span": 1,
+     "cls": [],
+     "html": "<p class=\"dish\">Huevo revuelto con pechuga de pavo + matcha latte</p><ul><li><span>Huevos</span><span class=\"q\">1 ud</span></li><li><span>Pechuga de pavo en lonchas</span><span class=\"q\">30 g</span></li><li><span>Matcha con bebida de almendra</span><span class=\"q\">150 ml</span></li></ul><div class=\"mac\"><span><b>1</b> HC netos</span><span><b>13</b> P</span><span><b>8</b> G</span><span><b>0</b> Fib</span><span><b>126</b> kcal</span></div>",
+     "src": [
+      [
+       "huevo",
+       55
+      ],
+      [
+       "pavo_l",
+       30
+      ],
+      [
+       "leche_a",
+       150
+      ]
+     ]
+    },
+    {
+     "meal": "Comida",
+     "span": 1,
+     "cls": [],
+     "html": "<p class=\"dish\">Hamburguesa Angus sin pan con champiñones</p><ul><li><span>Burger meat Angus Miguel Vergara</span><span class=\"q\">1 ud (160 g)</span></li><li><span>Champiñones</span><span class=\"q\">8 champiñones medianos</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>7</b> HC netos</span><span><b>31</b> P</span><span><b>36</b> G</span><span><b>2</b> Fib</span><span><b>476</b> kcal</span></div>",
+     "src": [
+      [
+       "burger_angus",
+       160
+      ],
+      [
+       "champis",
+       160
+      ],
+      [
+       "aceite",
+       5
+      ]
+     ],
+     "recipe": [
+      "Champiñones laminados en sartén con la cucharadita de aceite y sal, 5 min, y reserva.",
+      "Hamburguesa con sal en la misma sartén muy caliente, 3–4 min por lado.",
+      "Sirve con los champiñones por encima."
+     ]
+    },
+    {
+     "meal": "Merienda",
+     "span": 1,
+     "cls": [],
+     "html": "<p class=\"dish\">Koukakis con crema de avellana y arándanos</p><ul><li><span>Yogur griego Koukakis</span><span class=\"q\">1 ud (150 g)</span></li><li><span>Crema de avellana y cacao Ametller</span><span class=\"q\">10 g</span></li><li><span>Arándanos</span><span class=\"q\">20 g</span></li></ul><div class=\"mac\"><span><b>9</b> HC netos</span><span><b>10</b> P</span><span><b>18</b> G</span><span><b>5</b> Fib</span><span><b>252</b> kcal</span></div>",
+     "src": [
+      [
+       "koukakis",
+       150
+      ],
+      [
+       "crema_ave",
+       10
+      ],
+      [
+       "arandanos",
+       20
+      ]
+     ]
+    },
+    {
+     "meal": "Cena",
+     "span": 1,
+     "cls": [],
+     "html": "<p class=\"dish\">Pollo al limón con brócoli</p><ul><li><span>Pechuga de pollo</span><span class=\"q\">160 g</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>7</b> HC netos</span><span><b>41</b> P</span><span><b>8</b> G</span><span><b>4</b> Fib</span><span><b>270</b> kcal</span></div>",
+     "src": [
+      [
+       "pollo",
+       160
+      ],
+      [
+       "brocoli",
+       150
+      ],
+      [
+       "aceite",
+       5
+      ]
+     ],
+     "recipe": [
+      "Brócoli en ramilletes al vapor en el microondas, bol tapado con 2 cdas de agua, 4–5 min.",
+      "Pechuga en tiras con sal y pimienta en sartén con la cucharadita de aceite, 5–6 min.",
+      "Añade el zumo de medio limón y un poco de ralladura, 1 min, y sirve con el brócoli."
+     ]
+    }
+   ],
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">23</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">95</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">70</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">11</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1124</span><span class=\"tg\">kcal</span></div>"
+  },
+  {
+   "name": "Viernes",
+   "date": "11 dic",
+   "chip": {
+    "cls": "reg",
+    "text": "Macros regulares"
+   },
+   "meals": [
+    {
+     "meal": "Desayuno",
+     "span": 1,
+     "cls": [],
+     "html": "<p class=\"dish\">Tostada integral con jamón serrano y queso Cadí + matcha latte</p><ul><li><span>Pan integral</span><span class=\"q\">45 g</span></li><li><span>Jamón serrano</span><span class=\"q\">25 g</span></li><li><span>Queso Cadí</span><span class=\"q\">16 g (un trocito)</span></li><li><span>Matcha con leche desnatada</span><span class=\"q\">150 ml</span></li></ul><div class=\"mac\"><span><b>24</b> HC netos</span><span><b>22</b> P</span><span><b>10</b> G</span><span><b>3</b> Fib</span><span><b>281</b> kcal</span></div>",
+     "src": [
+      [
+       "pan_int",
+       45
+      ],
+      [
+       "serrano",
+       25
+      ],
+      [
+       "custom",
+       [
+        0,
+        4.0,
+        5.3,
+        0
+       ],
+       "Queso Cadí"
+      ],
+      [
+       "leche_d",
+       150
+      ]
+     ]
+    },
+    {
+     "meal": "Comida",
+     "span": 1,
+     "cls": [],
+     "html": "<p class=\"dish\">Pasta con gambas y calabacín</p><ul><li><span>Pasta (cruda)</span><span class=\"q\">80 g</span></li><li><span>Gambas o langostinos pelados</span><span class=\"q\">150 g</span></li><li><span>Calabacín</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>60</b> HC netos</span><span><b>42</b> P</span><span><b>8</b> G</span><span><b>4</b> Fib</span><span><b>491</b> kcal</span></div>",
+     "src": [
+      [
+       "pasta",
+       80
+      ],
+      [
+       "gambas",
+       150
+      ],
+      [
+       "calabacin",
+       150
+      ],
+      [
+       "aceite",
+       5
+      ]
+     ],
+     "recipe": [
+      "Pasta en agua con sal según el paquete (9–10 min) y escurre.",
+      "Calabacín en dados en sartén con la cucharadita de aceite y sal, 4 min.",
+      "Añade las gambas, 2–3 min, y mezcla con la pasta y pimienta."
+     ]
+    },
+    {
+     "meal": "Merienda",
+     "span": 1,
+     "cls": [],
+     "html": "<p class=\"dish\">Yogur griego light con arándanos y granola</p><ul><li><span>Yogur griego light Mercadona</span><span class=\"q\">1 ud (125 g)</span></li><li><span>Arándanos</span><span class=\"q\">40 g</span></li><li><span>Granola sin azúcar</span><span class=\"q\">15 g</span></li></ul><div class=\"mac\"><span><b>18</b> HC netos</span><span><b>9</b> P</span><span><b>5</b> G</span><span><b>2</b> Fib</span><span><b>160</b> kcal</span></div>",
+     "src": [
+      [
+       "yog_light",
+       125
+      ],
+      [
+       "arandanos",
+       40
+      ],
+      [
+       "granola",
+       15
+      ]
+     ]
+    },
+    {
+     "meal": "Cena",
+     "span": 1,
+     "cls": [],
+     "html": "<p class=\"dish\">Lubina a la plancha con judías verdes</p><ul><li><span>Lubina</span><span class=\"q\">130 g</span></li><li><span>Judías verdes</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>6</b> HC netos</span><span><b>27</b> P</span><span><b>12</b> G</span><span><b>4</b> Fib</span><span><b>250</b> kcal</span></div>",
+     "src": [
+      [
+       "lubina",
+       130
+      ],
+      [
+       "judias",
+       150
+      ],
+      [
+       "aceite",
+       5
+      ]
+     ],
+     "recipe": [
+      "Judías verdes al vapor en el microondas, bol tapado con 2 cdas de agua, 6 min.",
+      "Lubina en lomos con sal, primero por la piel en sartén con la cucharadita de aceite, 3 min, y 1–2 min por el otro lado.",
+      "Sirve con limón."
+     ]
+    }
+   ],
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">109</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">100</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">35</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">13</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1181</span><span class=\"tg\">kcal</span></div>"
+  },
+  {
+   "name": "Sábado",
+   "date": "12 dic",
+   "chip": {
+    "cls": "reg",
+    "text": "Macros regulares"
+   },
+   "meals": [
+    {
+     "meal": "Desayuno",
+     "span": 1,
+     "cls": [],
+     "html": "<p class=\"dish\">Tostada integral con jamón york y queso Cadí + matcha latte</p><ul><li><span>Pan integral</span><span class=\"q\">45 g</span></li><li><span>Jamón york extra</span><span class=\"q\">30 g</span></li><li><span>Queso Cadí</span><span class=\"q\">16 g (un trocito)</span></li><li><span>Matcha con leche desnatada</span><span class=\"q\">150 ml</span></li></ul><div class=\"mac\"><span><b>25</b> HC netos</span><span><b>19</b> P</span><span><b>8</b> G</span><span><b>3</b> Fib</span><span><b>254</b> kcal</span></div>",
+     "src": [
+      [
+       "pan_int",
+       45
+      ],
+      [
+       "york",
+       30
+      ],
+      [
+       "custom",
+       [
+        0,
+        4.0,
+        5.3,
+        0
+       ],
+       "Queso Cadí"
+      ],
+      [
+       "leche_d",
+       150
+      ]
+     ]
+    },
+    {
+     "meal": "Comida",
+     "span": 1,
+     "cls": [],
+     "html": "<p class=\"dish\">Bol de salmón con arroz, brócoli y aguacate</p><ul><li><span>Salmón</span><span class=\"q\">110 g</span></li><li><span>Arroz (crudo)</span><span class=\"q\">210 g cocido</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aguacate</span><span class=\"q\">30 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li><li><span>Salsa de soja</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>62</b> HC netos</span><span><b>32</b> P</span><span><b>25</b> G</span><span><b>7</b> Fib</span><span><b>612</b> kcal</span></div>",
+     "src": [
+      [
+       "salmon",
+       110
+      ],
+      [
+       "arroz",
+       70
+      ],
+      [
+       "brocoli",
+       150
+      ],
+      [
+       "aguacate",
+       30
+      ],
+      [
+       "aceite",
+       5
+      ],
+      [
+       "custom",
+       [
+        0.5,
+        0.5,
+        0,
+        0
+       ],
+       "Salsa de soja"
+      ]
+     ],
+     "recipe": [
+      "Arroz en agua con sal 12 min (o según el paquete) y escurre.",
+      "Salmón en dados con sal en sartén con la cucharadita de aceite, 4–5 min, y un chorrito de soja al final.",
+      "Brócoli al vapor en el microondas, bol tapado con 2 cdas de agua, 4–5 min.",
+      "Monta el bol: arroz, salmón, brócoli y aguacate en láminas."
+     ]
+    },
+    {
+     "meal": "Merienda",
+     "span": 1,
+     "cls": [],
+     "html": "<p class=\"dish\">Skyr con kiwi y nueces</p><ul><li><span>Skyr Danone natural</span><span class=\"q\">1½ ud (150 g)</span></li><li><span>Kiwi</span><span class=\"q\">1 ud</span></li><li><span>Nueces</span><span class=\"q\">2 ud (8 g)</span></li></ul><div class=\"mac\"><span><b>14</b> HC netos</span><span><b>16</b> P</span><span><b>6</b> G</span><span><b>3</b> Fib</span><span><b>177</b> kcal</span></div>",
+     "src": [
+      [
+       "skyr",
+       150
+      ],
+      [
+       "kiwi",
+       75
+      ],
+      [
+       "nueces",
+       8
+      ]
+     ]
+    },
+    {
+     "meal": "Cena",
+     "span": 1,
+     "cls": [],
+     "html": "<p class=\"dish\">Calamares a la plancha con alcachofas</p><ul><li><span>Calamar</span><span class=\"q\">160 g</span></li><li><span>Alcachofas (corazones)</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>9</b> HC netos</span><span><b>31</b> P</span><span><b>8</b> G</span><span><b>8</b> Fib</span><span><b>243</b> kcal</span></div>",
+     "src": [
+      [
+       "calamar",
+       160
+      ],
+      [
+       "alcachofa",
+       150
+      ],
+      [
+       "aceite",
+       5
+      ]
+     ],
+     "recipe": [
+      "Corazones de alcachofa escurridos y partidos en dos, en sartén con la cucharadita de aceite, 5 min hasta dorar, y reserva.",
+      "Calamar en anillas o tiras con sal en la misma sartén muy caliente, 2–3 min.",
+      "Sirve con perejil y limón."
+     ]
+    }
+   ],
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">110</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">98</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">46</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">21</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1286</span><span class=\"tg\">kcal</span></div>"
+  },
+  {
+   "name": "Domingo",
+   "date": "13 dic",
+   "chip": {
+    "cls": "reg",
+    "text": "Macros regulares"
+   },
+   "meals": [
+    {
+     "meal": "Desayuno",
+     "span": 1,
+     "cls": [],
+     "html": "<p class=\"dish\">Tostada integral con pechuga de pavo y queso light + matcha latte</p><ul><li><span>Pan integral</span><span class=\"q\">45 g</span></li><li><span>Pechuga de pavo en lonchas</span><span class=\"q\">30 g</span></li><li><span>Queso en lonchas light</span><span class=\"q\">1 loncha</span></li><li><span>Matcha con leche desnatada</span><span class=\"q\">150 ml</span></li></ul><div class=\"mac\"><span><b>25</b> HC netos</span><span><b>22</b> P</span><span><b>7</b> G</span><span><b>3</b> Fib</span><span><b>256</b> kcal</span></div>",
+     "src": [
+      [
+       "pan_int",
+       45
+      ],
+      [
+       "pavo_l",
+       30
+      ],
+      [
+       "queso_l",
+       25
+      ],
+      [
+       "leche_d",
+       150
+      ]
+     ]
+    },
+    {
+     "meal": "Comida",
+     "span": 1,
+     "cls": [],
+     "html": "<p class=\"dish\">Lentejas de casa con chorizo + pechuga de pollo a la plancha</p><ul><li><span>Lentejas (plato normal)</span><span class=\"q\">~250 g de guiso (71 g en crudo)</span></li><li><span>Chorizo y sofrito del guiso</span><span class=\"q\">2 trocitos de chorizo</span></li><li><span>Pechuga de pollo</span><span class=\"q\">90 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>36</b> HC netos</span><span><b>41</b> P</span><span><b>14</b> G</span><span><b>8</b> Fib</span><span><b>449</b> kcal</span></div>",
+     "src": [
+      [
+       "lentejas",
+       71
+      ],
+      [
+       "custom",
+       [
+        1.2,
+        3,
+        6.5,
+        0.6
+       ],
+       "Chorizo y sofrito del guiso"
+      ],
+      [
+       "pollo",
+       90
+      ],
+      [
+       "aceite",
+       5
+      ]
+     ],
+     "recipe": [
+      "Calienta un plato normal de lentejas (unos 250 g), con solo 2 trocitos de chorizo.",
+      "Pechuga en filetes con sal y pimienta en sartén con la cucharadita de aceite, 3 min por lado.",
+      "Primero las lentejas y de segundo el pollo."
+     ]
+    },
+    {
+     "meal": "Merienda",
+     "span": 1,
+     "cls": [],
+     "html": "<p class=\"dish\">Yogur griego light con plátano, crema de avellana y granola</p><ul><li><span>Yogur griego light Mercadona</span><span class=\"q\">1 ud (125 g)</span></li><li><span>Plátano</span><span class=\"q\">½ plátano (60 g)</span></li><li><span>Crema de avellana y cacao Ametller</span><span class=\"q\">10 g</span></li><li><span>Granola sin azúcar</span><span class=\"q\">10 g</span></li></ul><div class=\"mac\"><span><b>24</b> HC netos</span><span><b>10</b> P</span><span><b>8</b> G</span><span><b>7</b> Fib</span><span><b>217</b> kcal</span></div>",
+     "src": [
+      [
+       "yog_light",
+       125
+      ],
+      [
+       "platano",
+       60
+      ],
+      [
+       "crema_ave",
+       10
+      ],
+      [
+       "granola",
+       10
+      ]
+     ]
+    },
+    {
+     "meal": "Cena",
+     "span": 1,
+     "cls": [],
+     "html": "<p class=\"dish\">Pechuga de pavo a la plancha con calabacín</p><ul><li><span>Filete de pavo</span><span class=\"q\">140 g</span></li><li><span>Calabacín</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>3</b> HC netos</span><span><b>33</b> P</span><span><b>7</b> G</span><span><b>2</b> Fib</span><span><b>208</b> kcal</span></div>",
+     "src": [
+      [
+       "pavo",
+       140
+      ],
+      [
+       "calabacin",
+       150
+      ],
+      [
+       "aceite",
+       5
+      ]
+     ],
+     "recipe": [
+      "Calabacín en rodajas en sartén con la cucharadita de aceite y sal, 5 min, y reserva.",
+      "Pavo en filetes finos con sal y pimienta en la misma sartén, 3–4 min por lado.",
+      "Sirve con unas gotas de limón."
+     ]
+    }
+   ],
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">88</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">106</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">35</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">20</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1130</span><span class=\"tg\">kcal</span></div>"
+  }
+ ]
+}

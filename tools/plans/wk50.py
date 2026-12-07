@@ -1,0 +1,156 @@
+"""Menú WK50 (7 a 13 dic 2026). python3 tools/plans/wk50.py -> data/wk50.json
+Martes y jueves carbs reducidos. Diciembre: sin onzas (calendario de adviento Lindt, ella apunta lo que come)."""
+import os
+import sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+from menu import build_day, write_week  # noqa: E402
+
+OIL = ('aceite', 5)
+DAYS = []
+
+
+def day(name, date, tipo, *meals):
+    DAYS.append(build_day(name, date, tipo, [dict(zip(('meal', 'dish', 'items', 'recipe'), m)) for m in meals]))
+
+
+MATCHA_D = ('leche_d', 150, '', 'Matcha con leche desnatada')
+MATCHA_A = ('leche_a', 150, '', 'Matcha con bebida de almendra')
+
+
+def cadi(g):
+    return ('custom', [0, 0.25 * g, 0.33 * g, 0], 'Queso Cadí', '%d g (un trocito)' % g)
+
+
+# ---------------- Lunes: regular
+day('Lunes', '7 dic', 'reg',
+    ('Desayuno', 'Tostada integral con pechuga de pavo y queso light + matcha latte',
+     [('pan_int', 45), ('pavo_l', 40), ('queso_l', 25, '1 loncha'), MATCHA_D]),
+    ('Comida', 'Pechuga de pollo a la plancha con arroz y judías verdes',
+     [('pollo', 140), ('arroz', 80, '240 g cocido'), ('judias', 150), OIL],
+     ['Arroz en agua con sal 12 min (o según el paquete) y escurre.',
+      'Judías verdes al vapor en el microondas, bol tapado con 2 cdas de agua, 6 min.',
+      'Pechuga en filetes con sal y pimienta en sartén caliente con la cucharadita de aceite, 3–4 min por lado.']),
+    ('Merienda', 'Yogur griego light con plátano y granola',
+     [('yog_light', 125, '1 ud (125 g)', 'Yogur griego light Mercadona'), ('platano', 60, '½ plátano (60 g)'), ('granola', 15)]),
+    ('Cena', 'Merluza a la plancha con calabacín',
+     [('merluza', 160), ('calabacin', 150), OIL],
+     ['Calabacín en rodajas en sartén con la cucharadita de aceite y sal, 5 min, y reserva.',
+      'Merluza con sal en la misma sartén, 3 min por lado.',
+      'Sirve con unas gotas de limón.']),
+    )
+
+# ---------------- Martes: carbs reducidos
+day('Martes', '8 dic', 'low',
+    ('Desayuno', 'Jamón serrano con queso Cadí + matcha latte',
+     [('serrano', 30), cadi(20), MATCHA_A]),
+    ('Comida', 'Salmón al horno con limón, brócoli y aguacate',
+     [('salmon', 150), ('brocoli', 150), ('aguacate', 70), OIL],
+     ['Horno a 200 °C. Salmón con sal, pimienta, la cucharadita de aceite y rodajas de limón, 12–14 min.',
+      'Brócoli en ramilletes al vapor en el microondas, bol tapado con 2 cdas de agua, 4–5 min.',
+      'Sirve con el aguacate en láminas, sal y limón.']),
+    ('Merienda', 'Koukakis con arándanos y nueces',
+     [('koukakis', 150, '1 ud (150 g)'), ('arandanos', 30), ('nueces', 5, '1 ud (5 g)')]),
+    ('Cena', 'Revuelto de setas y gambas',
+     [('huevo', 110, '2 ud'), ('gambas', 80), ('setas', 150), OIL],
+     ['Setas troceadas en sartén con la cucharadita de aceite y sal, 5 min.',
+      'Añade las gambas peladas, 2 min.',
+      'Echa los huevos batidos con sal y remueve a fuego bajo hasta que cuajen, 1–2 min.']),
+    )
+
+# ---------------- Miércoles: regular
+day('Miércoles', '9 dic', 'reg',
+    ('Desayuno', 'Tostada integral con jamón york y queso light + matcha latte',
+     [('pan_int', 45), ('york', 30), ('queso_l', 25, '1 loncha'), MATCHA_D]),
+    ('Comida', 'Lomo a la plancha con boniato y judías verdes',
+     [('lomo', 140), ('boniato', 220), ('judias', 150), OIL],
+     ['Boniato pinchado al microondas, 7–8 min; luego en dados a la airfryer a 200 °C, 5 min.',
+      'Judías verdes al vapor en el microondas, bol tapado con 2 cdas de agua, 6 min.',
+      'Lomo con sal y pimienta en sartén caliente con la cucharadita de aceite, 2–3 min por lado.']),
+    ('Merienda', 'Skyr con kiwi y granola',
+     [('skyr', 150, '1½ ud (150 g)'), ('kiwi', 75, '1 ud'), ('granola', 15)]),
+    ('Cena', 'Dorada al horno con calabacín',
+     [('dorada', 140), ('calabacin', 150), OIL],
+     ['Horno a 200 °C. Calabacín en rodajas con sal y la cucharadita de aceite en la bandeja, 8 min.',
+      'Añade los lomos de dorada con sal y limón, 10 min más.',
+      'Sirve con unas gotas de limón.']),
+    )
+
+# ---------------- Jueves: carbs reducidos
+day('Jueves', '10 dic', 'low',
+    ('Desayuno', 'Huevo revuelto con pechuga de pavo + matcha latte',
+     [('huevo', 55, '1 ud'), ('pavo_l', 30), MATCHA_A]),
+    ('Comida', 'Hamburguesa Angus sin pan con champiñones',
+     [('burger_angus', 160, '1 ud (160 g)'), ('champis', 160, '8 champiñones medianos'), OIL],
+     ['Champiñones laminados en sartén con la cucharadita de aceite y sal, 5 min, y reserva.',
+      'Hamburguesa con sal en la misma sartén muy caliente, 3–4 min por lado.',
+      'Sirve con los champiñones por encima.']),
+    ('Merienda', 'Koukakis con crema de avellana y arándanos',
+     [('koukakis', 150, '1 ud (150 g)'), ('crema_ave', 10), ('arandanos', 20)]),
+    ('Cena', 'Pollo al limón con brócoli',
+     [('pollo', 160), ('brocoli', 150), OIL],
+     ['Brócoli en ramilletes al vapor en el microondas, bol tapado con 2 cdas de agua, 4–5 min.',
+      'Pechuga en tiras con sal y pimienta en sartén con la cucharadita de aceite, 5–6 min.',
+      'Añade el zumo de medio limón y un poco de ralladura, 1 min, y sirve con el brócoli.']),
+    )
+
+# ---------------- Viernes: regular
+day('Viernes', '11 dic', 'reg',
+    ('Desayuno', 'Tostada integral con jamón serrano y queso Cadí + matcha latte',
+     [('pan_int', 45), ('serrano', 25), cadi(16), MATCHA_D]),
+    ('Comida', 'Pasta con gambas y calabacín',
+     [('pasta', 80), ('gambas', 150), ('calabacin', 150), OIL],
+     ['Pasta en agua con sal según el paquete (9–10 min) y escurre.',
+      'Calabacín en dados en sartén con la cucharadita de aceite y sal, 4 min.',
+      'Añade las gambas, 2–3 min, y mezcla con la pasta y pimienta.']),
+    ('Merienda', 'Yogur griego light con arándanos y granola',
+     [('yog_light', 125, '1 ud (125 g)', 'Yogur griego light Mercadona'), ('arandanos', 40), ('granola', 15)]),
+    ('Cena', 'Lubina a la plancha con judías verdes',
+     [('lubina', 130), ('judias', 150), OIL],
+     ['Judías verdes al vapor en el microondas, bol tapado con 2 cdas de agua, 6 min.',
+      'Lubina en lomos con sal, primero por la piel en sartén con la cucharadita de aceite, 3 min, y 1–2 min por el otro lado.',
+      'Sirve con limón.']),
+    )
+
+# ---------------- Sábado: regular
+day('Sábado', '12 dic', 'reg',
+    ('Desayuno', 'Tostada integral con jamón york y queso Cadí + matcha latte',
+     [('pan_int', 45), ('york', 30), cadi(16), MATCHA_D]),
+    ('Comida', 'Bol de salmón con arroz, brócoli y aguacate',
+     [('salmon', 110), ('arroz', 70, '210 g cocido'), ('brocoli', 150), ('aguacate', 30), OIL, ('custom', [0.5, 0.5, 0, 0], 'Salsa de soja', '1 cucharadita')],
+     ['Arroz en agua con sal 12 min (o según el paquete) y escurre.',
+      'Salmón en dados con sal en sartén con la cucharadita de aceite, 4–5 min, y un chorrito de soja al final.',
+      'Brócoli al vapor en el microondas, bol tapado con 2 cdas de agua, 4–5 min.',
+      'Monta el bol: arroz, salmón, brócoli y aguacate en láminas.']),
+    ('Merienda', 'Skyr con kiwi y nueces',
+     [('skyr', 150, '1½ ud (150 g)'), ('kiwi', 75, '1 ud'), ('nueces', 8, '2 ud (8 g)')]),
+    ('Cena', 'Calamares a la plancha con alcachofas',
+     [('calamar', 160), ('alcachofa', 150), OIL],
+     ['Corazones de alcachofa escurridos y partidos en dos, en sartén con la cucharadita de aceite, 5 min hasta dorar, y reserva.',
+      'Calamar en anillas o tiras con sal en la misma sartén muy caliente, 2–3 min.',
+      'Sirve con perejil y limón.']),
+    )
+
+# ---------------- Domingo: regular
+day('Domingo', '13 dic', 'reg',
+    ('Desayuno', 'Tostada integral con pechuga de pavo y queso light + matcha latte',
+     [('pan_int', 45), ('pavo_l', 30), ('queso_l', 25, '1 loncha'), MATCHA_D]),
+    ('Comida', 'Lentejas de casa con chorizo + pechuga de pollo a la plancha',
+     [('lentejas', 71, '~250 g de guiso (71 g en crudo)', 'Lentejas (plato normal)'),
+      ('custom', [1.2, 3, 6.5, 0.6], 'Chorizo y sofrito del guiso', '2 trocitos de chorizo'),
+      ('pollo', 90), OIL],
+     ['Calienta un plato normal de lentejas (unos 250 g), con solo 2 trocitos de chorizo.',
+      'Pechuga en filetes con sal y pimienta en sartén con la cucharadita de aceite, 3 min por lado.',
+      'Primero las lentejas y de segundo el pollo.']),
+    ('Merienda', 'Yogur griego light con plátano, crema de avellana y granola',
+     [('yog_light', 125, '1 ud (125 g)', 'Yogur griego light Mercadona'), ('platano', 60, '½ plátano (60 g)'), ('crema_ave', 10), ('granola', 10)]),
+    ('Cena', 'Pechuga de pavo a la plancha con calabacín',
+     [('pavo', 140), ('calabacin', 150), OIL],
+     ['Calabacín en rodajas en sartén con la cucharadita de aceite y sal, 5 min, y reserva.',
+      'Pavo en filetes finos con sal y pimienta en la misma sartén, 3–4 min por lado.',
+      'Sirve con unas gotas de limón.']),
+    )
+
+if __name__ == '__main__':
+    root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
+    write_week(os.path.join(root, 'data', 'wk50.json'), 'WK50', 'Menú WK50 · 7 al 13 de diciembre', DAYS)
