@@ -79,7 +79,7 @@
      "meal": "Merienda",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Yogur griego light con plátano, granola y crema de avellana</p><ul><li><span>Yogur griego light Mercadona</span><span class=\"q\">1 ud (125 g)</span></li><li><span>Plátano</span><span class=\"q\">½ plátano (60 g)</span></li><li><span>Granola sin azúcar</span><span class=\"q\">15 g</span></li><li><span>Crema de avellana y cacao Ametller</span><span class=\"q\">12 g</span></li></ul><div class=\"mac\"><span><b>27</b> HC netos</span><span><b>11</b> P</span><span><b>9</b> G</span><span><b>8</b> Fib</span><span><b>247</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Yogur griego light con plátano, granola y crema de avellana + matcha latte</p><ul><li><span>Yogur griego light Mercadona</span><span class=\"q\">1 ud (125 g)</span></li><li><span>Plátano</span><span class=\"q\">½ plátano (60 g)</span></li><li><span>Granola sin azúcar</span><span class=\"q\">15 g</span></li><li><span>Crema de avellana y cacao Ametller</span><span class=\"q\">12 g</span></li><li><span>Matcha con leche desnatada</span><span class=\"q\">150 ml</span></li></ul><div class=\"mac\"><span><b>34</b> HC netos</span><span><b>16</b> P</span><span><b>9</b> G</span><span><b>8</b> Fib</span><span><b>299</b> kcal</span></div>",
      "src": [
       [
        "yog_light",
@@ -96,6 +96,10 @@
       [
        "crema_ave",
        12
+      ],
+      [
+       "leche_d",
+       150
       ]
      ]
     },
@@ -125,7 +129,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">121</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">93</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">33</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">17</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1190</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">128</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">98</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">34</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">17</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1242</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Martes",
