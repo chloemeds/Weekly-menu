@@ -33,10 +33,10 @@ day('Lunes', '7 dic', 'reg',
       'Pechuga en filetes con sal y pimienta en sartén caliente con la cucharadita de aceite, 3–4 min por lado.']),
     ('Merienda', 'Yogur griego light con arándanos, granola y crema de avellana + matcha latte (tomado)',
      [('yog_light', 125, '1 ud (125 g)', 'Yogur griego light Mercadona'), ('granola', 14), ('arandanos', 30), ('crema_ave', 10), MATCHA_D]),
-    ('Cena', 'Salmón a la plancha con limón y calabacín',
-     [('salmon', 110), ('calabacin', 150), OIL],
+    ('Cena', 'Rodaballo a la plancha con calabacín + bombón Lindt de postre (tomado)',
+     [('rodaballo', 100), ('calabacin', 100), OIL, ('custom', [5.6, 0.6, 5.9, 0.2], 'Bombón Lindor avellana (postre, calendario)', '1 ud (12,5 g)')],
      ['Calabacín en rodajas en sartén con la cucharadita de aceite y sal, 5 min, y reserva.',
-      'Salmón con sal en la misma sartén, primero por la piel, 4 min, y 2–3 min por el otro lado.',
+      'Rodaballo con sal en la misma sartén, 3 min por cada lado.',
       'Sirve con unas gotas de limón.']),
     )
 
