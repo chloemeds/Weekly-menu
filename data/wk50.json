@@ -34,15 +34,21 @@
      "meal": "Comida",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Pechuga de pollo a la plancha con arroz y judías verdes</p><ul><li><span>Pechuga de pollo</span><span class=\"q\">140 g</span></li><li><span>Arroz (cocido)</span><span class=\"q\">240 g cocido</span></li><li><span>Judías verdes</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>68</b> HC netos</span><span><b>41</b> P</span><span><b>8</b> G</span><span><b>5</b> Fib</span><span><b>515</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Pechuga de pollo a la plancha con arroz y judías verdes</p><ul><li><span>Pechuga de pollo</span><span class=\"q\">140 g</span></li><li><span>Arroz redondo Nomen (vasito microondas)</span><span class=\"q\">1 vasito (125 g)</span></li><li><span>Judías verdes</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>65</b> HC netos</span><span><b>40</b> P</span><span><b>12</b> G</span><span><b>5</b> Fib</span><span><b>532</b> kcal</span></div>",
      "src": [
       [
        "pollo",
        140
       ],
       [
-       "arroz",
-       80
+       "custom",
+       [
+        58.6,
+        4.6,
+        4.2,
+        0.6
+       ],
+       "Arroz redondo Nomen (vasito microondas)"
       ],
       [
        "judias",
@@ -54,7 +60,7 @@
       ]
      ],
      "recipe": [
-      "Arroz en agua con sal 12 min (o según el paquete) y escurre.",
+      "Vasito de arroz al microondas, 1 min (abre una esquina de la tapa).",
       "Judías verdes al vapor en el microondas, bol tapado con 2 cdas de agua, 6 min.",
       "Pechuga en filetes con sal y pimienta en sartén caliente con la cucharadita de aceite, 3–4 min por lado."
      ]
@@ -105,7 +111,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">122</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">96</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">24</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">13</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1111</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">119</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">95</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">27</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">12</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1128</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Martes",
