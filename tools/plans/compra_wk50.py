@@ -3,17 +3,17 @@ import json, os
 A = ' Precio aproximado (no lo he comprobado en la web de Mercadona)'
 G = [
  ('Fruta y verdura', [
-  ('brocoli', 'Brócoli', '<em>450 g</em> · 2 pequeños', 1.05, 'Brócoli a granel, 2,30 €/kg'),
-  ('judias', 'Judías verdes', '<em>450 g</em>', 1.3, 'Judía verde redonda Hacendado ultracongelada, bolsa de 1 kg'),
-  ('calabacin', 'Calabacín', '<em>600 g</em> · unos 3–4', 0.84, 'Calabacín verde a granel, 1,40 €/kg'),
+  ('brocoli', 'Brócoli', '<em>600 g</em> · 2–3 pequeños', 1.4, 'Brócoli a granel, 2,30 €/kg'),
+  ('judias', 'Judías verdes', '<em>600 g</em>', 1.3, 'Judía verde redonda Hacendado ultracongelada, bolsa de 1 kg'),
+  ('calabacin', 'Calabacín', '<em>250 g</em> · unos 2', 0.35, 'Calabacín verde a granel, 1,40 €/kg'),
   ('champi', 'Champiñones', '<em>8 champiñones</em> (160 g)', 1.56, 'Champiñones blancos, bandeja de 300 g'),
   ('setas', 'Setas', '<em>150 g</em>', 2.2, 'Setas de cardo u ostra, bandeja.' + A),
   ('alcachofa', 'Corazones de alcachofa', '<em>150 g</em>', 2.4, 'Corazones de alcachofa Hacendado ultracongelados o en tarro.' + A),
   ('boniato', 'Boniato', '<em>1 mediano</em> (220 g)', 0.55, 'Boniato a granel.' + A),
-  ('aguacate', 'Aguacate', '<em>1</em>', 1.0, 'Aguacate suelto.' + A),
+  ('aguacate', 'Aguacate', '<em>1</em> · medio el martes y medio el jueves', 1.0, 'Aguacate suelto.' + A),
   ('arandano', 'Arándanos', '<em>90 g</em>', 2.2, 'Arándanos, tarrina de 125 g.' + A),
   ('platano', 'Plátano', '<em>1 pequeño</em>', 0.3, 'Plátano de Canarias suelto.' + A),
-  ('kiwi', 'Kiwi', '<em>2</em>', 0.7, '2 kiwis verdes sueltos'),
+  ('kiwi', 'Kiwi', '<em>4</em>', 1.4, '4 kiwis verdes sueltos'),
   ('limon', 'Limón', '<em>2</em>', 0.72, '2 limones'),
  ]),
  ('Carne y pescado', [
@@ -24,7 +24,7 @@ G = [
   ('salmon', 'Salmón', '<em>370 g</em> · 3 lomos', 5.95, 'Lomos de salmón sin piel Hacendado congelados, 250 g (2 lomos)'),
   ('dorada', 'Dorada', '<em>1 en lomos</em> · unos 140 g limpios', 4.5, 'Dorada limpia, 1 pieza (que te la abran en lomos).' + A),
   ('lubina', 'Lubina', '<em>1 en lomos</em> · unos 130 g limpios', 5.5, 'Lubina limpia, 1 pieza.' + A),
-  ('gambas', 'Gambas peladas', '<em>230 g</em>', 4.5, 'Gamba pelada Hacendado ultracongelada.' + A),
+  ('gambas', 'Gambas peladas', '<em>210 g</em>', 4.5, 'Gamba pelada Hacendado ultracongelada.' + A),
   ('calamar', 'Calamar', '<em>160 g</em>', 3.5, 'Calamar limpio en anillas o tiras, fresco o ultracongelado.' + A),
  ]),
  ('Huevos, charcutería y lácteos', [
@@ -42,14 +42,13 @@ G = [
   ('arroz', 'Arroz blanco', '<em>70 g en crudo</em> · 210 g cocido (el lunes, tu vasito Nomen)', 1.2, 'Arroz largo Hacendado, 1 kg'),
   ('pasta', 'Pasta', '<em>80 g</em>', 0.9, 'Macarrones o espaguetis Hacendado, 500 g.' + A),
   ('lentejas', 'Lentejas de casa', '<em>1 plato</em>', 0, 'Las de la receta de casa'),
-  ('granola', 'Granola sin azúcar', '<em>55 g</em>', 1.9, 'Muesli Crunchy Hacendado sin azúcares añadidos, 500 g'),
-  ('nueces', 'Nueces', '<em>3 ud</em> (13 g)', 1.7, 'Nuez troceada pelada Hacendado, 150 g'),
+  ('granola', 'Granola sin azúcar', '<em>14 g</em> · ya la tienes', 0, 'Muesli Crunchy Hacendado sin azúcares añadidos, 500 g'),
+  ('chia', 'Chía', '<em>50 g</em> · la que tienes', 0, 'Semillas de chía; si no te queda, Hacendado 250 g.' + A),
   ('cremaave', 'Crema de avellana y cacao Ametller', '<em>20 g</em> · la que tienes', 0, 'Ya la tienes en casa'),
   ('soja', 'Salsa de soja', '<em>1 cucharadita</em> · la que tienes', 0, 'Ya la tienes en casa'),
  ]),
  ('Yogures', [
-  ('fage5', 'Fage 5%', '<em>4 de 150 g</em> · mar, mié, jue y sáb', 0, 'Ya los tienes en casa'),
-  ('danonegr', 'Danone griego natural', '<em>2 de 150 g</em> · vie y dom', 0, 'Ya los tienes en casa'),
+  ('fage5', 'Fage 5%', '<em>6 de 150 g</em> · de martes a domingo', 0, 'Tienes 4 en casa: compra 2 más.' + A),
  ]),
 ]
 out = {'week': 'WK50', 'title': 'Lista de la compra · WK50 · 7 al 13 dic',
