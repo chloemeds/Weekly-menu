@@ -11,7 +11,7 @@ G = [
   ('alcachofa', 'Corazones de alcachofa', '<em>150 g</em>', 2.4, 'Corazones de alcachofa Hacendado ultracongelados o en tarro.' + A),
   ('boniato', 'Boniato', '<em>1 mediano</em> (220 g)', 0.55, 'Boniato a granel.' + A),
   ('aguacate', 'Aguacate', '<em>1</em>', 1.0, 'Aguacate suelto.' + A),
-  ('arandano', 'Arándanos', '<em>110 g</em>', 2.2, 'Arándanos, tarrina de 125 g.' + A),
+  ('arandano', 'Arándanos', '<em>90 g</em>', 2.2, 'Arándanos, tarrina de 125 g.' + A),
   ('platano', 'Plátano', '<em>1 pequeño</em>', 0.3, 'Plátano de Canarias suelto.' + A),
   ('kiwi', 'Kiwi', '<em>2</em>', 0.7, '2 kiwis verdes sueltos'),
   ('limon', 'Limón', '<em>2</em>', 0.72, '2 limones'),
@@ -48,10 +48,9 @@ G = [
   ('cremaave', 'Crema de avellana y cacao Ametller', '<em>20 g</em> · la que tienes', 0, 'Ya la tienes en casa'),
   ('soja', 'Salsa de soja', '<em>1 cucharadita</em> · la que tienes', 0, 'Ya la tienes en casa'),
  ]),
- ('Fuera de Mercadona', [
-  ('kouk10', 'Yogur griego Koukakis', '<em>2</em>', 1.98, 'Precio aproximado', True),
-  ('kouk0', 'Yogur griego Koukakis 0%', '<em>2</em> · viernes y domingo', 1.98, 'Precio aproximado', True),
-  ('skyr', 'Skyr natural Danone', '<em>3</em> · 1,5 el miércoles y 1,5 el sábado', 2.1, 'Precio aproximado', True),
+ ('Yogures', [
+  ('fage5', 'Fage 5%', '<em>4 de 150 g</em> · mar, mié, jue y sáb', 0, 'Ya los tienes en casa'),
+  ('danonegr', 'Danone griego natural', '<em>2 de 150 g</em> · vie y dom', 0, 'Ya los tienes en casa'),
  ]),
 ]
 out = {'week': 'WK50', 'title': 'Lista de la compra · WK50 · 7 al 13 dic',

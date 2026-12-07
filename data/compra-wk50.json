@@ -73,7 +73,7 @@
         {
           "id": "arandano",
           "name": "Arándanos",
-          "qty": "<em>110 g</em>",
+          "qty": "<em>90 g</em>",
           "price": 2.2,
           "out": false,
           "buy": "Arándanos, tarrina de 125 g. Precio aproximado (no lo he comprobado en la web de Mercadona)"
@@ -328,31 +328,23 @@
       ]
     },
     {
-      "name": "Fuera de Mercadona",
+      "name": "Yogures",
       "items": [
         {
-          "id": "kouk10",
-          "name": "Yogur griego Koukakis",
-          "qty": "<em>2</em>",
-          "price": 1.98,
-          "out": true,
-          "buy": "Precio aproximado"
+          "id": "fage5",
+          "name": "Fage 5%",
+          "qty": "<em>4 de 150 g</em> · mar, mié, jue y sáb",
+          "price": 0,
+          "out": false,
+          "buy": "Ya los tienes en casa"
         },
         {
-          "id": "kouk0",
-          "name": "Yogur griego Koukakis 0%",
-          "qty": "<em>2</em> · viernes y domingo",
-          "price": 1.98,
-          "out": true,
-          "buy": "Precio aproximado"
-        },
-        {
-          "id": "skyr",
-          "name": "Skyr natural Danone",
-          "qty": "<em>3</em> · 1,5 el miércoles y 1,5 el sábado",
-          "price": 2.1,
-          "out": true,
-          "buy": "Precio aproximado"
+          "id": "danonegr",
+          "name": "Danone griego natural",
+          "qty": "<em>2 de 150 g</em> · vie y dom",
+          "price": 0,
+          "out": false,
+          "buy": "Ya los tienes en casa"
         }
       ]
     }

@@ -198,11 +198,17 @@
      "meal": "Merienda",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Koukakis con arándanos y nueces</p><ul><li><span>Yogur griego Koukakis</span><span class=\"q\">1 ud (150 g)</span></li><li><span>Arándanos</span><span class=\"q\">30 g</span></li><li><span>Nueces</span><span class=\"q\">1 ud (5 g)</span></li></ul><div class=\"mac\"><span><b>10</b> HC netos</span><span><b>10</b> P</span><span><b>18</b> G</span><span><b>1</b> Fib</span><span><b>247</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Fage 5% con arándanos y nueces</p><ul><li><span>Fage 5%</span><span class=\"q\">150 g</span></li><li><span>Arándanos</span><span class=\"q\">30 g</span></li><li><span>Nueces</span><span class=\"q\">2–3 ud (10 g)</span></li></ul><div class=\"mac\"><span><b>9</b> HC netos</span><span><b>15</b> P</span><span><b>14</b> G</span><span><b>1</b> Fib</span><span><b>226</b> kcal</span></div>",
      "src": [
       [
-       "koukakis",
-       150
+       "custom",
+       [
+        4.5,
+        13.5,
+        7.5,
+        0
+       ],
+       "Fage 5%"
       ],
       [
        "arandanos",
@@ -210,7 +216,7 @@
       ],
       [
        "nueces",
-       5
+       10
       ]
      ]
     },
@@ -244,7 +250,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">24</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">95</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">83</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">14</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1254</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">23</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">100</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">79</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">14</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1233</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Miércoles",
@@ -311,11 +317,17 @@
      "meal": "Merienda",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Skyr con kiwi y granola</p><ul><li><span>Skyr Danone natural</span><span class=\"q\">1½ ud (150 g)</span></li><li><span>Kiwi</span><span class=\"q\">1 ud</span></li><li><span>Granola sin azúcar</span><span class=\"q\">15 g</span></li></ul><div class=\"mac\"><span><b>22</b> HC netos</span><span><b>16</b> P</span><span><b>3</b> G</span><span><b>4</b> Fib</span><span><b>184</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Fage 5% con kiwi y granola</p><ul><li><span>Fage 5%</span><span class=\"q\">150 g</span></li><li><span>Kiwi</span><span class=\"q\">1 ud</span></li><li><span>Granola sin azúcar</span><span class=\"q\">15 g</span></li></ul><div class=\"mac\"><span><b>21</b> HC netos</span><span><b>16</b> P</span><span><b>10</b> G</span><span><b>4</b> Fib</span><span><b>247</b> kcal</span></div>",
      "src": [
       [
-       "skyr",
-       150
+       "custom",
+       [
+        4.5,
+        13.5,
+        7.5,
+        0
+       ],
+       "Fage 5%"
       ],
       [
        "kiwi",
@@ -353,7 +365,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">95</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">103</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">36</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">19</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1154</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">94</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">103</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">44</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">19</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1218</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Jueves",
@@ -412,11 +424,17 @@
      "meal": "Merienda",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Koukakis con crema de avellana y arándanos</p><ul><li><span>Yogur griego Koukakis</span><span class=\"q\">1 ud (150 g)</span></li><li><span>Crema de avellana y cacao Ametller</span><span class=\"q\">10 g</span></li><li><span>Arándanos</span><span class=\"q\">20 g</span></li></ul><div class=\"mac\"><span><b>9</b> HC netos</span><span><b>10</b> P</span><span><b>18</b> G</span><span><b>5</b> Fib</span><span><b>252</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Fage 5% con crema de avellana y arándanos</p><ul><li><span>Fage 5%</span><span class=\"q\">150 g</span></li><li><span>Crema de avellana y cacao Ametller</span><span class=\"q\">10 g</span></li><li><span>Arándanos</span><span class=\"q\">30 g</span></li></ul><div class=\"mac\"><span><b>9</b> HC netos</span><span><b>15</b> P</span><span><b>11</b> G</span><span><b>5</b> Fib</span><span><b>202</b> kcal</span></div>",
      "src": [
       [
-       "koukakis",
-       150
+       "custom",
+       [
+        4.5,
+        13.5,
+        7.5,
+        0
+       ],
+       "Fage 5%"
       ],
       [
        "crema_ave",
@@ -424,7 +442,7 @@
       ],
       [
        "arandanos",
-       20
+       30
       ]
      ]
     },
@@ -454,7 +472,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">23</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">95</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">70</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">11</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1124</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">23</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">100</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">62</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">11</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1074</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Viernes",
@@ -527,19 +545,25 @@
      "meal": "Merienda",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Koukakis 0% con arándanos y granola</p><ul><li><span>Yogur griego Koukakis 0%</span><span class=\"q\">1 ud (150 g)</span></li><li><span>Arándanos</span><span class=\"q\">40 g</span></li><li><span>Granola sin azúcar</span><span class=\"q\">15 g</span></li></ul><div class=\"mac\"><span><b>19</b> HC netos</span><span><b>14</b> P</span><span><b>3</b> G</span><span><b>2</b> Fib</span><span><b>156</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Danone griego natural con arándanos y granola</p><ul><li><span>Danone griego natural</span><span class=\"q\">150 g</span></li><li><span>Arándanos</span><span class=\"q\">30 g</span></li><li><span>Granola sin azúcar</span><span class=\"q\">10 g</span></li></ul><div class=\"mac\"><span><b>15</b> HC netos</span><span><b>6</b> P</span><span><b>12</b> G</span><span><b>2</b> Fib</span><span><b>200</b> kcal</span></div>",
      "src": [
       [
-       "koukakis0",
-       150
+       "custom",
+       [
+        6.6,
+        5.1,
+        10.5,
+        0
+       ],
+       "Danone griego natural"
       ],
       [
        "arandanos",
-       40
+       30
       ],
       [
        "granola",
-       15
+       10
       ]
      ]
     },
@@ -569,7 +593,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">109</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">104</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">33</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">13</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1178</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">106</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">97</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">43</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">13</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1221</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Sábado",
@@ -613,7 +637,7 @@
      "meal": "Comida",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Bol de salmón con arroz, brócoli y aguacate</p><ul><li><span>Salmón</span><span class=\"q\">110 g</span></li><li><span>Arroz (cocido)</span><span class=\"q\">210 g cocido</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aguacate</span><span class=\"q\">30 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li><li><span>Salsa de soja</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>62</b> HC netos</span><span><b>32</b> P</span><span><b>25</b> G</span><span><b>7</b> Fib</span><span><b>612</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Bol de salmón con arroz y brócoli</p><ul><li><span>Salmón</span><span class=\"q\">110 g</span></li><li><span>Arroz (cocido)</span><span class=\"q\">210 g cocido</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li><li><span>Salsa de soja</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>61</b> HC netos</span><span><b>32</b> P</span><span><b>20</b> G</span><span><b>5</b> Fib</span><span><b>563</b> kcal</span></div>",
      "src": [
       [
        "salmon",
@@ -626,10 +650,6 @@
       [
        "brocoli",
        150
-      ],
-      [
-       "aguacate",
-       30
       ],
       [
        "aceite",
@@ -650,26 +670,32 @@
       "Arroz en agua con sal 12 min (o según el paquete) y escurre.",
       "Salmón en dados con sal en sartén con la cucharadita de aceite, 4–5 min, y un chorrito de soja al final.",
       "Brócoli al vapor en el microondas, bol tapado con 2 cdas de agua, 4–5 min.",
-      "Monta el bol: arroz, salmón, brócoli y aguacate en láminas."
+      "Monta el bol: arroz, salmón y brócoli."
      ]
     },
     {
      "meal": "Merienda",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Skyr con kiwi y nueces</p><ul><li><span>Skyr Danone natural</span><span class=\"q\">1½ ud (150 g)</span></li><li><span>Kiwi</span><span class=\"q\">1 ud</span></li><li><span>Nueces</span><span class=\"q\">2 ud (8 g)</span></li></ul><div class=\"mac\"><span><b>14</b> HC netos</span><span><b>16</b> P</span><span><b>6</b> G</span><span><b>3</b> Fib</span><span><b>177</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Fage 5% con kiwi y granola</p><ul><li><span>Fage 5%</span><span class=\"q\">150 g</span></li><li><span>Kiwi</span><span class=\"q\">1 ud</span></li><li><span>Granola sin azúcar</span><span class=\"q\">10 g</span></li></ul><div class=\"mac\"><span><b>18</b> HC netos</span><span><b>15</b> P</span><span><b>9</b> G</span><span><b>3</b> Fib</span><span><b>227</b> kcal</span></div>",
      "src": [
       [
-       "skyr",
-       150
+       "custom",
+       [
+        4.5,
+        13.5,
+        7.5,
+        0
+       ],
+       "Fage 5%"
       ],
       [
        "kiwi",
        75
       ],
       [
-       "nueces",
-       8
+       "granola",
+       10
       ]
      ]
     },
@@ -699,7 +725,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">110</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">98</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">46</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">21</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1286</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">113</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">97</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">45</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">19</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1287</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Domingo",
@@ -772,19 +798,21 @@
      "meal": "Merienda",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Koukakis 0% con plátano, crema de avellana y granola</p><ul><li><span>Yogur griego Koukakis 0%</span><span class=\"q\">1 ud (150 g)</span></li><li><span>Plátano</span><span class=\"q\">½ plátano (60 g)</span></li><li><span>Crema de avellana y cacao Ametller</span><span class=\"q\">10 g</span></li><li><span>Granola sin azúcar</span><span class=\"q\">10 g</span></li></ul><div class=\"mac\"><span><b>24</b> HC netos</span><span><b>14</b> P</span><span><b>5</b> G</span><span><b>7</b> Fib</span><span><b>214</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Danone griego natural con plátano y granola</p><ul><li><span>Danone griego natural</span><span class=\"q\">150 g</span></li><li><span>Plátano</span><span class=\"q\">½ plátano (60 g)</span></li><li><span>Granola sin azúcar</span><span class=\"q\">10 g</span></li></ul><div class=\"mac\"><span><b>24</b> HC netos</span><span><b>7</b> P</span><span><b>12</b> G</span><span><b>2</b> Fib</span><span><b>238</b> kcal</span></div>",
      "src": [
       [
-       "koukakis0",
-       150
+       "custom",
+       [
+        6.6,
+        5.1,
+        10.5,
+        0
+       ],
+       "Danone griego natural"
       ],
       [
        "platano",
        60
-      ],
-      [
-       "crema_ave",
-       10
       ],
       [
        "granola",
@@ -818,7 +846,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">88</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">106</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">32</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">20</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1107</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">88</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">98</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">39</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">16</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1131</span><span class=\"tg\">kcal</span></div>"
   }
  ]
 }
