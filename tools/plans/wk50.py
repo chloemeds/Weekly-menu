@@ -42,8 +42,8 @@ day('Lunes', '7 dic', 'reg',
 
 # ---------------- Martes: carbs reducidos
 day('Martes', '8 dic', 'low',
-    ('Desayuno', 'Tostada integral con jamón serrano y queso Cadí + matcha latte (tomado)',
-     [('pan_int', 25, '1 rebanada fina (25 g)'), ('serrano', 30), cadi(20), MATCHA_A]),
+    ('Desayuno', 'Tostada integral con paletilla y havarti light + matcha latte (tomado)',
+     [('pan_int', 25, '1 rebanada fina (25 g)'), ('serrano', 20, '20 g', 'Paletilla de jamón'), ('queso_l', 12.5, '½ loncha', 'Queso havarti light'), MATCHA_A]),
     ('Comida', 'Hamburguesa de ternera Ametller con brócoli y aguacate',
      [('custom', [1.9, 22.3, 11.2, 0], 'Hamburguesa de ternera ecológica Ametller Origen', '1 ud (120 g)'), ('brocoli', 150), ('aguacate', 70), OIL],
      ['Brócoli en ramilletes al vapor en el microondas, bol tapado con 2 cdas de agua, 4–5 min.',
