@@ -21,7 +21,7 @@ G = [
   ('pollo', 'Pechuga de pollo', '<em>390 g</em>', 4.5, 'Filetes pechuga de pollo, bandeja de unos 400 g.' + A),
   ('pavo', 'Filetes de pechuga de pavo', '<em>120 g</em>', 2.5, 'Filetes de pechuga de pavo, bandeja pequeña.' + A),
   ('lomo', 'Lomo de cerdo en filetes', '<em>140 g</em>', 3.5, 'Filetes de lomo de cerdo, bandeja pequeña.' + A),
-  ('salmon', 'Salmón', '<em>370 g</em> · 3 lomos', 5.95, 'Lomos de salmón sin piel Hacendado congelados, 250 g (2 lomos)'),
+  ('salmon', 'Salmón', '<em>210 g</em> · 2 lomos', 5.95, 'Lomos de salmón sin piel Hacendado congelados, 250 g (2 lomos)'),
   ('dorada', 'Dorada', '<em>1 en lomos</em> · unos 140 g limpios', 4.5, 'Dorada limpia, 1 pieza (que te la abran en lomos).' + A),
   ('lubina', 'Lubina', '<em>1 en lomos</em> · unos 130 g limpios', 5.5, 'Lubina limpia, 1 pieza.' + A),
   ('gambas', 'Gambas peladas', '<em>210 g</em>', 4.5, 'Gamba pelada Hacendado ultracongelada.' + A),
@@ -38,7 +38,7 @@ G = [
   ('almendra', 'Bebida de almendra sin azúcar', '<em>300 ml</em> · para el matcha', 1.1, 'Bebida de almendras 0% azúcar Hacendado, brick de 1 L'),
  ]),
  ('Despensa', [
-  ('pan', 'Pan integral', '<em>225 g</em> · 5 rebanadas', 0.9, 'Pan de molde 100% integral Hacendado, 460 g'),
+  ('pan', 'Pan integral', '<em>255 g</em> · 6 rebanadas', 0.9, 'Pan de molde 100% integral Hacendado, 460 g'),
   ('arroz', 'Arroz blanco', '<em>70 g en crudo</em> · 210 g cocido (el lunes, tu vasito Nomen)', 1.2, 'Arroz largo Hacendado, 1 kg'),
   ('pasta', 'Pasta', '<em>80 g</em>', 0.9, 'Macarrones o espaguetis Hacendado, 500 g.' + A),
   ('lentejas', 'Lentejas de casa', '<em>1 plato</em>', 0, 'Las de la receta de casa'),

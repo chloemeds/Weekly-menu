@@ -142,7 +142,7 @@
         {
           "id": "salmon",
           "name": "Salmón",
-          "qty": "<em>370 g</em> · 3 lomos",
+          "qty": "<em>210 g</em> · 2 lomos",
           "price": 5.95,
           "out": false,
           "buy": "Lomos de salmón sin piel Hacendado congelados, 250 g (2 lomos)"
@@ -256,7 +256,7 @@
         {
           "id": "pan",
           "name": "Pan integral",
-          "qty": "<em>225 g</em> · 5 rebanadas",
+          "qty": "<em>255 g</em> · 6 rebanadas",
           "price": 0.9,
           "out": false,
           "buy": "Pan de molde 100% integral Hacendado, 460 g"
