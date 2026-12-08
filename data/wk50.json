@@ -306,7 +306,7 @@
      "meal": "Cena",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Revuelto de setas y gambas</p><ul><li><span>Huevos</span><span class=\"q\">2 ud</span></li><li><span>Gambas o langostinos pelados</span><span class=\"q\">80 g</span></li><li><span>Setas</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>6</b> HC netos</span><span><b>35</b> P</span><span><b>18</b> G</span><span><b>3</b> Fib</span><span><b>330</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Revuelto de setas y gambas (tomado)</p><ul><li><span>Huevos</span><span class=\"q\">2 ud</span></li><li><span>Gambas o langostinos pelados</span><span class=\"q\">60 g congeladas (~30 g escurridas)</span></li><li><span>Setas</span><span class=\"q\">140 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>6</b> HC netos</span><span><b>24</b> P</span><span><b>17</b> G</span><span><b>3</b> Fib</span><span><b>281</b> kcal</span></div>",
      "src": [
       [
        "huevo",
@@ -314,11 +314,11 @@
       ],
       [
        "gambas",
-       80
+       30
       ],
       [
        "setas",
-       150
+       140
       ],
       [
        "aceite",
@@ -332,7 +332,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">47</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">94</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">80</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">23</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1326</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">46</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">84</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">79</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">23</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1277</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Miércoles",
