@@ -201,7 +201,7 @@
      "meal": "Comida",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Hamburguesa de ternera Ametller con brócoli y aguacate + corazón Lindt de postre (tomado)</p><ul><li><span>Hamburguesa de ternera ecológica Ametller Origen</span><span class=\"q\">1 ud (120 g)</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aguacate</span><span class=\"q\">70 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li><li><span>Corazón Lindt con leche y praliné (postre, calendario)</span><span class=\"q\">1 ud (~10 g)</span></li></ul><div class=\"mac\"><span><b>15</b> HC netos</span><span><b>28</b> P</span><span><b>31</b> G</span><span><b>9</b> Fib</span><span><b>469</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Hamburguesa de ternera Ametller con brócoli y aguacate + jamón ibérico, corazón Lindt y stick de postre (tomado)</p><ul><li><span>Hamburguesa de ternera ecológica Ametller Origen</span><span class=\"q\">1 ud (120 g)</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aguacate</span><span class=\"q\">70 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li><li><span>Corazón Lindt con leche y praliné (postre, calendario)</span><span class=\"q\">1 ud (~10 g)</span></li><li><span>Jamón ibérico de Jabugo</span><span class=\"q\">10 g</span></li><li><span>Barquillo relleno Antiu Xixona (postre)</span><span class=\"q\">1 stick (5,5 g)</span></li></ul><div class=\"mac\"><span><b>19</b> HC netos</span><span><b>32</b> P</span><span><b>35</b> G</span><span><b>9</b> Fib</span><span><b>530</b> kcal</span></div>",
      "src": [
       [
        "custom",
@@ -234,6 +234,26 @@
         0
        ],
        "Corazón Lindt con leche y praliné (postre, calendario)"
+      ],
+      [
+       "custom",
+       [
+        0,
+        3.1,
+        2.7,
+        0
+       ],
+       "Jamón ibérico de Jabugo"
+      ],
+      [
+       "custom",
+       [
+        3.5,
+        0.2,
+        1.1,
+        0.1
+       ],
+       "Barquillo relleno Antiu Xixona (postre)"
       ]
      ],
      "recipe": [
@@ -302,7 +322,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">43</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">94</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">75</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">23</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1264</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">46</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">97</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">79</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">23</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1326</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Miércoles",
