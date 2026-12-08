@@ -306,7 +306,7 @@
      "meal": "Cena",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Revuelto de setas y gambas (tomado)</p><ul><li><span>Huevos</span><span class=\"q\">2 ud</span></li><li><span>Gambas o langostinos pelados</span><span class=\"q\">60 g</span></li><li><span>Setas</span><span class=\"q\">140 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>6</b> HC netos</span><span><b>30</b> P</span><span><b>17</b> G</span><span><b>3</b> Fib</span><span><b>308</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Revuelto de setas y gambas + yogur griego light con crema de avellana de postre (tomado)</p><ul><li><span>Huevos</span><span class=\"q\">2 ud</span></li><li><span>Gambas o langostinos pelados</span><span class=\"q\">60 g</span></li><li><span>Setas</span><span class=\"q\">140 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li><li><span>Yogur griego light Mercadona (postre)</span><span class=\"q\">1 ud (125 g)</span></li><li><span>Crema de avellana y cacao Ametller</span><span class=\"q\">5 g</span></li></ul><div class=\"mac\"><span><b>12</b> HC netos</span><span><b>38</b> P</span><span><b>21</b> G</span><span><b>5</b> Fib</span><span><b>406</b> kcal</span></div>",
      "src": [
       [
        "huevo",
@@ -323,6 +323,14 @@
       [
        "aceite",
        5
+      ],
+      [
+       "yog_light",
+       125
+      ],
+      [
+       "crema_ave",
+       5
       ]
      ],
      "recipe": [
@@ -332,7 +340,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">46</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">90</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">79</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">23</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1305</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">53</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">98</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">83</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">25</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1402</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Miércoles",
