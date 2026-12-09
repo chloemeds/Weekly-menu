@@ -467,11 +467,11 @@
      "meal": "Cena",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Lomo de cerdo a la plancha con brócoli</p><ul><li><span>Lomo de cerdo</span><span class=\"q\">2 filetes (110 g)</span></li><li><span>Brócoli</span><span class=\"q\">135 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>6</b> HC netos</span><span><b>27</b> P</span><span><b>12</b> G</span><span><b>4</b> Fib</span><span><b>250</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Lomo de cerdo a la plancha con brócoli + jamón ibérico (tomado)</p><ul><li><span>Lomo de cerdo</span><span class=\"q\">90 g</span></li><li><span>Brócoli</span><span class=\"q\">135 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li><li><span>Jamón ibérico de Jabugo</span><span class=\"q\">15 g</span></li></ul><div class=\"mac\"><span><b>6</b> HC netos</span><span><b>28</b> P</span><span><b>15</b> G</span><span><b>4</b> Fib</span><span><b>277</b> kcal</span></div>",
      "src": [
       [
        "lomo",
-       110
+       90
       ],
       [
        "brocoli",
@@ -480,6 +480,16 @@
       [
        "aceite",
        5
+      ],
+      [
+       "custom",
+       [
+        0,
+        4.7,
+        4.1,
+        0
+       ],
+       "Jamón ibérico de Jabugo"
       ]
      ],
      "recipe": [
@@ -489,7 +499,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">116</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">107</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">48</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">24</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1373</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">116</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">107</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">51</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">24</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1401</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Jueves",
