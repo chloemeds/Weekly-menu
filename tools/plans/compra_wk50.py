@@ -3,8 +3,8 @@ import json, os
 A = ' Precio aproximado (no lo he comprobado en la web de Mercadona)'
 G = [
  ('Fruta y verdura', [
-  ('brocoli', 'Brócoli', '<em>450 g</em> · 2 pequeños', 1.4, 'Brócoli a granel, 2,30 €/kg'),
-  ('judias', 'Judías verdes', '<em>600 g</em>', 1.3, 'Judía verde redonda Hacendado ultracongelada, bolsa de 1 kg'),
+  ('brocoli', 'Brócoli', '<em>600 g</em> · 2–3 pequeños', 1.4, 'Brócoli a granel, 2,30 €/kg'),
+  ('judias', 'Judías verdes', '<em>450 g</em>', 1.3, 'Judía verde redonda Hacendado ultracongelada, bolsa de 1 kg'),
   ('calabacin', 'Calabacín', '<em>250 g</em> · unos 2', 0.35, 'Calabacín verde a granel, 1,40 €/kg'),
   ('champi', 'Champiñones', '<em>8 champiñones</em> (160 g)', 1.56, 'Champiñones blancos, bandeja de 300 g'),
   ('setas', 'Setas', '<em>150 g</em>', 2.2, 'Setas de cardo u ostra, bandeja.' + A),

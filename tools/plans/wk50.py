@@ -71,11 +71,11 @@ day('Miércoles', '9 dic', 'reg',
       'Primero las lentejas y de segundo el pollo.']),
     ('Merienda', 'Koukakis 0% con kiwi y granola + galleta (tomado)',
      [('custom', [6.0, 11.85, 0, 0], 'Koukakis 0%', '1 tarrina (150 g)'), ('kiwi', 75, '1 ud'), ('granola', 25), ('custom', [8.5, 1.1, 3.0, 1.6], 'Galleta Gullón Zero Digestive Avena Choco', '1 ud (14,2 g)')]),
-    ('Cena', 'Dorada al horno con judías verdes',
-     [('dorada', 120), ('judias', 150), OIL],
-     ['Judías verdes al vapor en el microondas, bol tapado con 2 cdas de agua, 5–6 min.',
-      'Horno a 200 °C. Lomos de dorada con sal, limón y la cucharadita de aceite, 10–12 min.',
-      'Sirve con unas gotas de limón.']),
+    ('Cena', 'Lomo de cerdo a la plancha con brócoli',
+     [('lomo', 110, '2 filetes (110 g)'), ('brocoli', 135), OIL],
+     ['Brócoli en ramilletes al vapor en el microondas, bol tapado con 2 cdas de agua, 4–5 min.',
+      'Filetes de lomo con sal y pimienta en sartén con la cucharadita de aceite, 2–3 min por lado.',
+      'Sirve el lomo con el brócoli y unas gotas de limón.']),
     )
 
 # ---------------- Jueves: carbs reducidos
