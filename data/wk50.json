@@ -378,7 +378,7 @@
      "meal": "Comida",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Lentejas de casa con chorizo + pechuga de pollo a la plancha + kiwi de postre (tomado)</p><ul><li><span>Lentejas (plato normal)</span><span class=\"q\">240 g de guiso (~69 g en crudo)</span></li><li><span>Chorizo y sofrito del guiso</span><span class=\"q\">2 trocitos de chorizo</span></li><li><span>Pechuga de pollo</span><span class=\"q\">85 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li><li><span>Kiwi (postre)</span><span class=\"q\">1 ud</span></li></ul><div class=\"mac\"><span><b>44</b> HC netos</span><span><b>40</b> P</span><span><b>14</b> G</span><span><b>10</b> Fib</span><span><b>483</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Lentejas de casa con chorizo + pechuga de pollo a la plancha + kiwi y Lindt de postre (tomado)</p><ul><li><span>Lentejas (plato normal)</span><span class=\"q\">240 g de guiso (~69 g en crudo)</span></li><li><span>Chorizo y sofrito del guiso</span><span class=\"q\">2 trocitos de chorizo</span></li><li><span>Pechuga de pollo</span><span class=\"q\">85 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li><li><span>Kiwi (postre)</span><span class=\"q\">1 ud</span></li><li><span>Lindt Les Pyrénéens negro (postre, calendario)</span><span class=\"q\">1 ud (7,3 g)</span></li></ul><div class=\"mac\"><span><b>46</b> HC netos</span><span><b>40</b> P</span><span><b>18</b> G</span><span><b>10</b> Fib</span><span><b>531</b> kcal</span></div>",
      "src": [
       [
        "lentejas",
@@ -405,6 +405,16 @@
       [
        "kiwi",
        75
+      ],
+      [
+       "custom",
+       [
+        2.3,
+        0.2,
+        4.2,
+        0
+       ],
+       "Lindt Les Pyrénéens negro (postre, calendario)"
       ]
      ],
      "recipe": [
@@ -465,7 +475,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">91</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">103</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">36</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">24</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1151</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">93</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">103</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">41</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">24</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1198</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Jueves",
