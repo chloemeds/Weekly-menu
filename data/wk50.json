@@ -378,19 +378,25 @@
      "meal": "Comida",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Lomo a la plancha con boniato y judías verdes</p><ul><li><span>Lomo de cerdo</span><span class=\"q\">130 g</span></li><li><span>Boniato</span><span class=\"q\">220 g</span></li><li><span>Judías verdes</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>45</b> HC netos</span><span><b>34</b> P</span><span><b>13</b> G</span><span><b>11</b> Fib</span><span><b>458</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Lentejas de casa con chorizo + pechuga de pollo a la plancha</p><ul><li><span>Lentejas (plato normal)</span><span class=\"q\">~260 g de guiso (75 g en crudo)</span></li><li><span>Chorizo y sofrito del guiso</span><span class=\"q\">2 trocitos de chorizo</span></li><li><span>Pechuga de pollo</span><span class=\"q\">70 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>38</b> HC netos</span><span><b>37</b> P</span><span><b>14</b> G</span><span><b>9</b> Fib</span><span><b>441</b> kcal</span></div>",
      "src": [
       [
-       "lomo",
-       130
+       "lentejas",
+       75
       ],
       [
-       "boniato",
-       220
+       "custom",
+       [
+        1.2,
+        3,
+        6.5,
+        0.6
+       ],
+       "Chorizo y sofrito del guiso"
       ],
       [
-       "judias",
-       150
+       "pollo",
+       70
       ],
       [
        "aceite",
@@ -398,9 +404,9 @@
       ]
      ],
      "recipe": [
-      "Boniato pinchado al microondas, 7–8 min; luego en dados a la airfryer a 200 °C, 5 min.",
-      "Judías verdes al vapor en el microondas, bol tapado con 2 cdas de agua, 6 min.",
-      "Lomo con sal y pimienta en sartén caliente con la cucharadita de aceite, 2–3 min por lado."
+      "Calienta un plato normal de lentejas (unos 260 g), con solo 2 trocitos de chorizo.",
+      "Pechuga en filetes con sal y pimienta en sartén con la cucharadita de aceite, 3 min por lado.",
+      "Primero las lentejas y de segundo el pollo."
      ]
     },
     {
@@ -429,11 +435,11 @@
      "meal": "Cena",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Dorada al horno con brócoli</p><ul><li><span>Dorada</span><span class=\"q\">140 g</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>7</b> HC netos</span><span><b>31</b> P</span><span><b>13</b> G</span><span><b>4</b> Fib</span><span><b>271</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Dorada al horno con brócoli</p><ul><li><span>Dorada</span><span class=\"q\">120 g</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>7</b> HC netos</span><span><b>27</b> P</span><span><b>12</b> G</span><span><b>4</b> Fib</span><span><b>247</b> kcal</span></div>",
      "src": [
       [
        "dorada",
-       140
+       120
       ],
       [
        "brocoli",
@@ -451,7 +457,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">99</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">102</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">41</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">22</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1218</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">92</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">101</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">40</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">20</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1177</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Jueves",
