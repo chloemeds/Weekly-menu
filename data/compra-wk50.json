@@ -112,8 +112,8 @@
           "name": "Burger Angus Miguel Vergara",
           "qty": "<em>1</em>",
           "price": 0,
-          "out": false,
-          "buy": "La que te queda en casa"
+          "out": true,
+          "buy": "Ya no te queda: el jueves comes pollo"
         },
         {
           "id": "pollo",
@@ -142,7 +142,7 @@
         {
           "id": "salmon",
           "name": "Salmón",
-          "qty": "<em>210 g</em> · 2 lomos",
+          "qty": "<em>2 lomos</em> · jueves y sábado",
           "price": 5.95,
           "out": false,
           "buy": "Lomos de salmón sin piel Hacendado congelados, 250 g (2 lomos)"

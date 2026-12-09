@@ -17,11 +17,11 @@ G = [
   ('limon', 'Limón', '<em>2</em>', 0.72, '2 limones'),
  ]),
  ('Carne y pescado', [
-  ('burger', 'Burger Angus Miguel Vergara', '<em>1</em>', 0, 'La que te queda en casa'),
+  ('burger', 'Burger Angus Miguel Vergara', '<em>1</em>', 0, 'Ya no te queda: el jueves comes pollo', True),
   ('pollo', 'Pechuga de pollo', '<em>300 g</em>', 4.5, 'Filetes pechuga de pollo, bandeja de unos 400 g.' + A),
   ('pavo', 'Filetes de pechuga de pavo', '<em>120 g</em>', 2.5, 'Filetes de pechuga de pavo, bandeja pequeña.' + A),
   ('lomo', 'Lomo de cerdo en filetes', '<em>140 g</em>', 3.5, 'Filetes de lomo de cerdo, bandeja pequeña.' + A, True),
-  ('salmon', 'Salmón', '<em>210 g</em> · 2 lomos', 5.95, 'Lomos de salmón sin piel Hacendado congelados, 250 g (2 lomos)'),
+  ('salmon', 'Salmón', '<em>2 lomos</em> · jueves y sábado', 5.95, 'Lomos de salmón sin piel Hacendado congelados, 250 g (2 lomos)'),
   ('dorada', 'Dorada', '<em>1 en lomos</em> · unos 120 g limpios', 4.5, 'Dorada limpia, 1 pieza (que te la abran en lomos).' + A),
   ('lubina', 'Lubina', '<em>1 en lomos</em> · unos 130 g limpios', 5.5, 'Lubina limpia, 1 pieza.' + A),
   ('gambas', 'Gambas peladas', '<em>210 g</em>', 4.5, 'Gamba pelada Hacendado ultracongelada.' + A),
