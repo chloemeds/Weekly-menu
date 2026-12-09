@@ -339,12 +339,12 @@
           "buy": "Koukakis griego 0%, tarrina de 150 g. Precio aproximado (no lo he comprobado en la web de Mercadona)"
         },
         {
-          "id": "kouk10",
-          "name": "Koukakis griego 10%",
-          "qty": "<em>1 de 150 g</em> · el jueves",
+          "id": "danonegr",
+          "name": "Danone griego natural",
+          "qty": "<em>150 g</em> · el jueves",
           "price": 0,
           "out": false,
-          "buy": "Koukakis griego natural, tarrina de 150 g. Precio aproximado (no lo he comprobado en la web de Mercadona)"
+          "buy": "Ya lo tienes en casa"
         }
       ]
     }

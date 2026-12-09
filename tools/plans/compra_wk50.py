@@ -50,7 +50,7 @@ G = [
  ('Yogures', [
   ('fage5', 'Fage 5%', '<em>1 de 150 g</em> · el martes', 0, 'Ya no te queda', True),
   ('kouk0', 'Koukakis 0%', '<em>4 de 150 g</em> · mié, vie, sáb y dom', 0, 'Koukakis griego 0%, tarrina de 150 g.' + A),
-  ('kouk10', 'Koukakis griego 10%', '<em>1 de 150 g</em> · el jueves', 0, 'Koukakis griego natural, tarrina de 150 g.' + A),
+  ('danonegr', 'Danone griego natural', '<em>150 g</em> · el jueves', 0, 'Ya lo tienes en casa'),
  ]),
 ]
 out = {'week': 'WK50', 'title': 'Lista de la compra · WK50 · 7 al 13 dic',
