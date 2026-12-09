@@ -413,17 +413,17 @@
      "meal": "Merienda",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Fage 5% con 2 kiwis</p><ul><li><span>Fage 5%</span><span class=\"q\">150 g</span></li><li><span>Kiwi</span><span class=\"q\">2 ud</span></li></ul><div class=\"mac\"><span><b>22</b> HC netos</span><span><b>15</b> P</span><span><b>8</b> G</span><span><b>4</b> Fib</span><span><b>232</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Koukakis 0% con 2 kiwis</p><ul><li><span>Koukakis 0%</span><span class=\"q\">1 tarrina (150 g)</span></li><li><span>Kiwi</span><span class=\"q\">2 ud</span></li></ul><div class=\"mac\"><span><b>24</b> HC netos</span><span><b>14</b> P</span><span><b>1</b> G</span><span><b>4</b> Fib</span><span><b>164</b> kcal</span></div>",
      "src": [
       [
        "custom",
        [
-        4.5,
-        13.5,
-        7.5,
+        6.0,
+        11.8,
+        0,
         0
        ],
-       "Fage 5%"
+       "Koukakis 0%"
       ],
       [
        "kiwi",
@@ -457,7 +457,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">92</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">101</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">40</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">20</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1177</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">93</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">100</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">33</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">20</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1109</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Jueves",
@@ -520,17 +520,17 @@
      "meal": "Merienda",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Fage 5% con crema de avellana, chía y arándanos</p><ul><li><span>Fage 5%</span><span class=\"q\">150 g</span></li><li><span>Crema de avellana y cacao Ametller</span><span class=\"q\">10 g</span></li><li><span>Chía</span><span class=\"q\">10 g</span></li><li><span>Arándanos</span><span class=\"q\">40 g</span></li></ul><div class=\"mac\"><span><b>11</b> HC netos</span><span><b>16</b> P</span><span><b>14</b> G</span><span><b>9</b> Fib</span><span><b>253</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Koukakis 0% con crema de avellana, chía y arándanos</p><ul><li><span>Koukakis 0%</span><span class=\"q\">1 tarrina (150 g)</span></li><li><span>Crema de avellana y cacao Ametller</span><span class=\"q\">10 g</span></li><li><span>Chía</span><span class=\"q\">10 g</span></li><li><span>Arándanos</span><span class=\"q\">40 g</span></li></ul><div class=\"mac\"><span><b>12</b> HC netos</span><span><b>15</b> P</span><span><b>7</b> G</span><span><b>9</b> Fib</span><span><b>185</b> kcal</span></div>",
      "src": [
       [
        "custom",
        [
-        4.5,
-        13.5,
-        7.5,
+        6.0,
+        11.8,
+        0,
         0
        ],
-       "Fage 5%"
+       "Koukakis 0%"
       ],
       [
        "crema_ave",
@@ -572,7 +572,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">26</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">103</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">76</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">19</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1239</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">28</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">101</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">69</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">19</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1171</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Viernes",
@@ -645,17 +645,17 @@
      "meal": "Merienda",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Fage 5% con kiwi y chía</p><ul><li><span>Fage 5%</span><span class=\"q\">150 g</span></li><li><span>Kiwi</span><span class=\"q\">1 ud</span></li><li><span>Chía</span><span class=\"q\">10 g</span></li></ul><div class=\"mac\"><span><b>14</b> HC netos</span><span><b>16</b> P</span><span><b>11</b> G</span><span><b>6</b> Fib</span><span><b>230</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Koukakis 0% con kiwi y chía</p><ul><li><span>Koukakis 0%</span><span class=\"q\">1 tarrina (150 g)</span></li><li><span>Kiwi</span><span class=\"q\">1 ud</span></li><li><span>Chía</span><span class=\"q\">10 g</span></li></ul><div class=\"mac\"><span><b>16</b> HC netos</span><span><b>14</b> P</span><span><b>3</b> G</span><span><b>6</b> Fib</span><span><b>162</b> kcal</span></div>",
      "src": [
       [
        "custom",
        [
-        4.5,
-        13.5,
-        7.5,
+        6.0,
+        11.8,
+        0,
         0
        ],
-       "Fage 5%"
+       "Koukakis 0%"
       ],
       [
        "kiwi",
@@ -693,7 +693,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">105</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">103</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">41</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">17</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1234</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">106</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">101</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">34</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">17</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1166</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Sábado",
@@ -777,17 +777,17 @@
      "meal": "Merienda",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Fage 5% con kiwi y chía</p><ul><li><span>Fage 5%</span><span class=\"q\">150 g</span></li><li><span>Kiwi</span><span class=\"q\">1 ud</span></li><li><span>Chía</span><span class=\"q\">10 g</span></li></ul><div class=\"mac\"><span><b>14</b> HC netos</span><span><b>16</b> P</span><span><b>11</b> G</span><span><b>6</b> Fib</span><span><b>230</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Koukakis 0% con kiwi y chía</p><ul><li><span>Koukakis 0%</span><span class=\"q\">1 tarrina (150 g)</span></li><li><span>Kiwi</span><span class=\"q\">1 ud</span></li><li><span>Chía</span><span class=\"q\">10 g</span></li></ul><div class=\"mac\"><span><b>16</b> HC netos</span><span><b>14</b> P</span><span><b>3</b> G</span><span><b>6</b> Fib</span><span><b>162</b> kcal</span></div>",
      "src": [
       [
        "custom",
        [
-        4.5,
-        13.5,
-        7.5,
+        6.0,
+        11.8,
+        0,
         0
        ],
-       "Fage 5%"
+       "Koukakis 0%"
       ],
       [
        "kiwi",
@@ -825,7 +825,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">109</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">96</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">45</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">22</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1271</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">111</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">94</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">38</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">22</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1203</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Domingo",
@@ -898,17 +898,17 @@
      "meal": "Merienda",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Fage 5% con plátano y chía</p><ul><li><span>Fage 5%</span><span class=\"q\">150 g</span></li><li><span>Plátano</span><span class=\"q\">½ plátano (60 g)</span></li><li><span>Chía</span><span class=\"q\">10 g</span></li></ul><div class=\"mac\"><span><b>17</b> HC netos</span><span><b>16</b> P</span><span><b>11</b> G</span><span><b>5</b> Fib</span><span><b>240</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Koukakis 0% con plátano y chía</p><ul><li><span>Koukakis 0%</span><span class=\"q\">1 tarrina (150 g)</span></li><li><span>Plátano</span><span class=\"q\">½ plátano (60 g)</span></li><li><span>Chía</span><span class=\"q\">10 g</span></li></ul><div class=\"mac\"><span><b>19</b> HC netos</span><span><b>14</b> P</span><span><b>3</b> G</span><span><b>5</b> Fib</span><span><b>172</b> kcal</span></div>",
      "src": [
       [
        "custom",
        [
-        4.5,
-        13.5,
-        7.5,
+        6.0,
+        11.8,
+        0,
         0
        ],
-       "Fage 5%"
+       "Koukakis 0%"
       ],
       [
        "platano",
@@ -946,7 +946,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">85</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">104</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">37</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">21</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1133</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">86</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">102</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">30</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">21</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1065</span><span class=\"tg\">kcal</span></div>"
   }
  ]
 }

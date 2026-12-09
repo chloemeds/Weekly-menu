@@ -325,10 +325,18 @@
         {
           "id": "fage5",
           "name": "Fage 5%",
-          "qty": "<em>6 de 150 g</em> · de martes a domingo",
+          "qty": "<em>1 de 150 g</em> · el martes",
+          "price": 0,
+          "out": true,
+          "buy": "Ya no te queda"
+        },
+        {
+          "id": "kouk0",
+          "name": "Koukakis 0%",
+          "qty": "<em>5 de 150 g</em> · de miércoles a domingo",
           "price": 0,
           "out": false,
-          "buy": "Tienes 4 en casa: compra 2 más. Precio aproximado (no lo he comprobado en la web de Mercadona)"
+          "buy": "Koukakis griego 0%, tarrina de 150 g. Precio aproximado (no lo he comprobado en la web de Mercadona)"
         }
       ]
     }

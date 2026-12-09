@@ -48,7 +48,8 @@ G = [
   ('soja', 'Salsa de soja', '<em>1 cucharadita</em> · la que tienes', 0, 'Ya la tienes en casa'),
  ]),
  ('Yogures', [
-  ('fage5', 'Fage 5%', '<em>6 de 150 g</em> · de martes a domingo', 0, 'Tienes 4 en casa: compra 2 más.' + A),
+  ('fage5', 'Fage 5%', '<em>1 de 150 g</em> · el martes', 0, 'Ya no te queda', True),
+  ('kouk0', 'Koukakis 0%', '<em>5 de 150 g</em> · de miércoles a domingo', 0, 'Koukakis griego 0%, tarrina de 150 g.' + A),
  ]),
 ]
 out = {'week': 'WK50', 'title': 'Lista de la compra · WK50 · 7 al 13 dic',
