@@ -80,10 +80,10 @@ day('Miércoles', '9 dic', 'reg',
 
 # ---------------- Jueves: carbs reducidos
 day('Jueves', '10 dic', 'low',
-    ('Desayuno', 'Huevo revuelto con pechuga de pavo + matcha latte',
-     [('huevo', 55, '1 ud'), ('pavo_l', 30), MATCHA_A]),
+    ('Desayuno', 'Huevo revuelto con jamón ibérico + matcha latte',
+     [('huevo', 55, '1 ud'), ('custom', [0, 7.8, 6.8, 0], 'Jamón ibérico de Jabugo', '25 g'), MATCHA_A]),
     ('Comida', 'Pollo al limón con brócoli y aguacate',
-     [('pollo', 160), ('brocoli', 150), ('aguacate', 120, '½ aguacate grande (120 g)'), OIL],
+     [('pollo', 160), ('brocoli', 150), ('aguacate', 100, '½ ud (100 g)'), OIL],
      ['Brócoli en ramilletes al vapor en el microondas, bol tapado con 2 cdas de agua, 4–5 min.',
       'Pechuga en tiras con sal y pimienta en sartén con la cucharadita de aceite, 5–6 min.',
       'Añade el zumo de medio limón y un poco de ralladura, 1 min.',

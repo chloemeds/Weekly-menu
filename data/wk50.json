@@ -513,15 +513,21 @@
      "meal": "Desayuno",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Huevo revuelto con pechuga de pavo + matcha latte</p><ul><li><span>Huevos</span><span class=\"q\">1 ud</span></li><li><span>Pechuga de pavo en lonchas</span><span class=\"q\">30 g</span></li><li><span>Matcha con bebida de almendra</span><span class=\"q\">150 ml</span></li></ul><div class=\"mac\"><span><b>1</b> HC netos</span><span><b>13</b> P</span><span><b>8</b> G</span><span><b>0</b> Fib</span><span><b>126</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Huevo revuelto con jamón ibérico + matcha latte</p><ul><li><span>Huevos</span><span class=\"q\">1 ud</span></li><li><span>Jamón ibérico de Jabugo</span><span class=\"q\">25 g</span></li><li><span>Matcha con bebida de almendra</span><span class=\"q\">150 ml</span></li></ul><div class=\"mac\"><span><b>0</b> HC netos</span><span><b>15</b> P</span><span><b>14</b> G</span><span><b>0</b> Fib</span><span><b>190</b> kcal</span></div>",
      "src": [
       [
        "huevo",
        55
       ],
       [
-       "pavo_l",
-       30
+       "custom",
+       [
+        0,
+        7.8,
+        6.8,
+        0
+       ],
+       "Jamón ibérico de Jabugo"
       ],
       [
        "leche_a",
@@ -533,7 +539,7 @@
      "meal": "Comida",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Pollo al limón con brócoli y aguacate</p><ul><li><span>Pechuga de pollo</span><span class=\"q\">160 g</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aguacate</span><span class=\"q\">½ aguacate grande (120 g)</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>9</b> HC netos</span><span><b>43</b> P</span><span><b>26</b> G</span><span><b>12</b> Fib</span><span><b>467</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Pollo al limón con brócoli y aguacate</p><ul><li><span>Pechuga de pollo</span><span class=\"q\">160 g</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aguacate</span><span class=\"q\">½ ud (100 g)</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>8</b> HC netos</span><span><b>43</b> P</span><span><b>23</b> G</span><span><b>11</b> Fib</span><span><b>434</b> kcal</span></div>",
      "src": [
       [
        "pollo",
@@ -545,7 +551,7 @@
       ],
       [
        "aguacate",
-       120
+       100
       ],
       [
        "aceite",
@@ -615,7 +621,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">27</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">101</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">79</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">26</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1275</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">26</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">103</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">82</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">25</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1306</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Viernes",
