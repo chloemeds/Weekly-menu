@@ -80,8 +80,8 @@ day('Miércoles', '9 dic', 'reg',
 
 # ---------------- Jueves: carbs reducidos
 day('Jueves', '10 dic', 'low',
-    ('Desayuno', 'Huevo revuelto con jamón ibérico + matcha latte',
-     [('huevo', 55, '1 ud'), ('custom', [0, 6.2, 5.4, 0], 'Jamón ibérico de Jabugo', '20 g'), MATCHA_A]),
+    ('Desayuno', 'Huevo revuelto con jamón ibérico + 2 nueces + matcha latte (tomado)',
+     [('huevo', 55, '1 ud'), ('custom', [0, 6.2, 5.4, 0], 'Jamón ibérico de Jabugo', '20 g'), ('nueces', 8, '2 ud (8 g)'), MATCHA_A]),
     ('Comida', 'Salmón y lomo a la plancha con judías verdes (tomado)',
      [('salmon', 115), ('lomo', 30), ('judias', 150), OIL],
      ['Judías verdes al vapor en el microondas, bol tapado con 2 cdas de agua, 5–6 min.',
