@@ -31,7 +31,7 @@ G = [
   ('huevos', 'Huevos', '<em>3</em>', 1.8, 'Huevos grandes L, media docena'),
   ('york', 'Jamón york', '<em>60 g</em>', 2.0, 'Jamón cocido extra Hacendado finas lonchas, 200 g'),
   ('pavol', 'Pechuga de pavo en lonchas', '<em>100 g</em>', 1.9, 'Pechuga de pavo en finas lonchas Hacendado.' + A),
-  ('serrano', 'Jamón serrano', '<em>55 g</em>', 2.5, 'Jamón serrano en lonchas, sobre pequeño.' + A),
+  ('serrano', 'Jamón serrano', '<em>50 g</em>', 2.5, 'Jamón serrano en lonchas, sobre pequeño.' + A),
   ('queso', 'Queso en lonchas cremoso light Hacendado', '<em>3 lonchas</em>', 2.9, 'Queso lonchas cremoso light Hacendado, 300 g (12 lonchas)'),
   ('cadi', 'Queso Cadí', '<em>unos 50 g</em> · el que tienes', 0, 'Ya lo tienes en casa'),
   ('leched', 'Leche desnatada', '<em>750 ml</em> · para el matcha', 0.81, 'Leche desnatada Hacendado, brick de 1 L'),
