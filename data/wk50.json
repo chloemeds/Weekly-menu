@@ -549,15 +549,15 @@
      "meal": "Comida",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Salmón y lomo a la plancha con judías verdes y aguacate</p><ul><li><span>Salmón</span><span class=\"q\">100 g</span></li><li><span>Lomo de cerdo</span><span class=\"q\">80 g</span></li><li><span>Judías verdes</span><span class=\"q\">150 g</span></li><li><span>Aguacate</span><span class=\"q\">½ ud (100 g)</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>8</b> HC netos</span><span><b>42</b> P</span><span><b>38</b> G</span><span><b>11</b> Fib</span><span><b>565</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Salmón y lomo a la plancha con judías verdes y aguacate</p><ul><li><span>Salmón</span><span class=\"q\">115 g</span></li><li><span>Lomo de cerdo</span><span class=\"q\">65 g</span></li><li><span>Judías verdes</span><span class=\"q\">150 g</span></li><li><span>Aguacate</span><span class=\"q\">½ ud (100 g)</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>8</b> HC netos</span><span><b>42</b> P</span><span><b>39</b> G</span><span><b>11</b> Fib</span><span><b>574</b> kcal</span></div>",
      "src": [
       [
        "salmon",
-       100
+       115
       ],
       [
        "lomo",
-       80
+       65
       ],
       [
        "judias",
@@ -635,7 +635,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">29</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">97</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">78</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">27</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1263</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">29</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">97</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">79</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">27</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1272</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Viernes",
