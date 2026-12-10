@@ -553,7 +553,7 @@
      "meal": "Comida",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Salmón y lomo a la plancha con judías verdes + osito Lindt de postre (tomado)</p><ul><li><span>Salmón</span><span class=\"q\">115 g</span></li><li><span>Lomo de cerdo</span><span class=\"q\">30 g</span></li><li><span>Judías verdes</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li><li><span>Osito Lindt Teddy de chocolate con leche (postre, calendario)</span><span class=\"q\">1 ud (10 g)</span></li></ul><div class=\"mac\"><span><b>12</b> HC netos</span><span><b>33</b> P</span><span><b>26</b> G</span><span><b>4</b> Fib</span><span><b>417</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Salmón y lomo a la plancha con judías verdes + osito Lindt y stick de postre (tomado)</p><ul><li><span>Salmón</span><span class=\"q\">115 g</span></li><li><span>Lomo de cerdo</span><span class=\"q\">30 g</span></li><li><span>Judías verdes</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li><li><span>Osito Lindt Teddy de chocolate con leche (postre, calendario)</span><span class=\"q\">1 ud (10 g)</span></li><li><span>Stick de chocolate (postre)</span><span class=\"q\">1 ud</span></li></ul><div class=\"mac\"><span><b>15</b> HC netos</span><span><b>33</b> P</span><span><b>27</b> G</span><span><b>4</b> Fib</span><span><b>442</b> kcal</span></div>",
      "src": [
       [
        "salmon",
@@ -580,6 +580,16 @@
         0
        ],
        "Osito Lindt Teddy de chocolate con leche (postre, calendario)"
+      ],
+      [
+       "custom",
+       [
+        3.5,
+        0.2,
+        1.1,
+        0.1
+       ],
+       "Stick de chocolate (postre)"
       ]
      ],
      "recipe": [
@@ -645,7 +655,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">33</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">96</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">72</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">21</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1202</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">36</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">96</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">73</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">21</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1227</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Viernes",
