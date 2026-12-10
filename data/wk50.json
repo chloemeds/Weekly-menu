@@ -549,14 +549,18 @@
      "meal": "Comida",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Pollo al limón con brócoli y aguacate</p><ul><li><span>Pechuga de pollo</span><span class=\"q\">160 g</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aguacate</span><span class=\"q\">½ ud (100 g)</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>8</b> HC netos</span><span><b>43</b> P</span><span><b>23</b> G</span><span><b>11</b> Fib</span><span><b>434</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Salmón y lomo a la plancha con judías verdes y aguacate</p><ul><li><span>Salmón</span><span class=\"q\">100 g</span></li><li><span>Lomo de cerdo</span><span class=\"q\">80 g</span></li><li><span>Judías verdes</span><span class=\"q\">150 g</span></li><li><span>Aguacate</span><span class=\"q\">½ ud (100 g)</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>8</b> HC netos</span><span><b>42</b> P</span><span><b>38</b> G</span><span><b>11</b> Fib</span><span><b>565</b> kcal</span></div>",
      "src": [
       [
-       "pollo",
-       160
+       "salmon",
+       100
       ],
       [
-       "brocoli",
+       "lomo",
+       80
+      ],
+      [
+       "judias",
        150
       ],
       [
@@ -569,10 +573,10 @@
       ]
      ],
      "recipe": [
-      "Brócoli en ramilletes al vapor en el microondas, bol tapado con 2 cdas de agua, 4–5 min.",
-      "Pechuga en tiras con sal y pimienta en sartén con la cucharadita de aceite, 5–6 min.",
-      "Añade el zumo de medio limón y un poco de ralladura, 1 min.",
-      "Sirve con el brócoli y el aguacate en láminas con sal."
+      "Judías verdes al vapor en el microondas, bol tapado con 2 cdas de agua, 5–6 min.",
+      "Salmón con sal en sartén con la cucharadita de aceite, 3–4 min por lado, con un chorro de limón.",
+      "En la misma sartén, el lomo con sal y pimienta, 2–3 min por lado.",
+      "Sirve con las judías y el aguacate en láminas con sal."
      ]
     },
     {
@@ -609,15 +613,15 @@
      "meal": "Cena",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Salmón a la plancha con limón y champiñones</p><ul><li><span>Salmón</span><span class=\"q\">150 g</span></li><li><span>Champiñones</span><span class=\"q\">8 champiñones medianos</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>4</b> HC netos</span><span><b>35</b> P</span><span><b>25</b> G</span><span><b>2</b> Fib</span><span><b>383</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Pollo al limón con brócoli</p><ul><li><span>Pechuga de pollo</span><span class=\"q\">120 g</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>7</b> HC netos</span><span><b>32</b> P</span><span><b>7</b> G</span><span><b>4</b> Fib</span><span><b>228</b> kcal</span></div>",
      "src": [
       [
-       "salmon",
-       150
+       "pollo",
+       120
       ],
       [
-       "champis",
-       160
+       "brocoli",
+       150
       ],
       [
        "aceite",
@@ -625,13 +629,13 @@
       ]
      ],
      "recipe": [
-      "Champiñones laminados en sartén con la cucharadita de aceite y sal, 5 min, y reserva.",
-      "Salmón con sal en la misma sartén, 3–4 min por lado (o airfryer 200 °C, 10 min).",
-      "Sirve con los champiñones y un buen chorro de limón."
+      "Brócoli en ramilletes al vapor en el microondas, bol tapado con 2 cdas de agua, 4–5 min.",
+      "Pechuga en tiras con sal y pimienta en sartén con la cucharadita de aceite, 5–6 min.",
+      "Añade el zumo de medio limón y un poco de ralladura, 1 min, y sirve con el brócoli."
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">26</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">101</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">81</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">25</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1287</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">29</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">97</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">78</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">27</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1263</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Viernes",
