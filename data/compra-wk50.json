@@ -25,8 +25,8 @@
         {
           "id": "calabacin",
           "name": "Calabacín",
-          "qty": "<em>600 g</em> · unos 3–4",
-          "price": 0.84,
+          "qty": "<em>300 g</em> · unos 2",
+          "price": 0.42,
           "out": false,
           "buy": "Calabacín verde a granel, 1,40 €/kg"
         },
@@ -37,6 +37,14 @@
           "price": 1.56,
           "out": false,
           "buy": "Champiñones blancos, bandeja de 300 g"
+        },
+        {
+          "id": "alcachofa",
+          "name": "Corazones de alcachofa",
+          "qty": "<em>300 g</em> · martes y sábado",
+          "price": 3.2,
+          "out": false,
+          "buy": "Corazones de alcachofa Hacendado ultracongelados o en tarro. Precio aproximado (no lo he comprobado en la web de Mercadona)"
         },
         {
           "id": "patata",
@@ -57,15 +65,15 @@
         {
           "id": "aguacate",
           "name": "Aguacate",
-          "qty": "<em>1</em> · medio el martes y medio el jueves",
-          "price": 1.0,
+          "qty": "<em>2</em> · mar, mié, jue y dom",
+          "price": 2.0,
           "out": false,
           "buy": "Aguacate suelto. Precio aproximado (no lo he comprobado en la web de Mercadona)"
         },
         {
           "id": "arandano",
           "name": "Arándanos",
-          "qty": "<em>100 g</em>",
+          "qty": "<em>90 g</em>",
           "price": 2.2,
           "out": false,
           "buy": "Arándanos, tarrina de 125 g. Precio aproximado (no lo he comprobado en la web de Mercadona)"
@@ -73,7 +81,7 @@
         {
           "id": "platano",
           "name": "Plátano",
-          "qty": "<em>1 pequeño</em>",
+          "qty": "<em>1</em> · medio el miércoles y medio el domingo",
           "price": 0.3,
           "out": false,
           "buy": "Plátano de Canarias suelto. Precio aproximado (no lo he comprobado en la web de Mercadona)"
@@ -166,7 +174,7 @@
         {
           "id": "merluza",
           "name": "Merluza",
-          "qty": "<em>150 g</em>",
+          "qty": "<em>120 g</em>",
           "price": 4.5,
           "out": false,
           "buy": "Filetes de merluza Hacendado ultracongelados. Precio aproximado (no lo he comprobado en la web de Mercadona)"
@@ -256,7 +264,7 @@
         {
           "id": "pan",
           "name": "Pan integral",
-          "qty": "<em>180 g</em> · 4 rebanadas",
+          "qty": "<em>325 g</em> · unas 7 rebanadas",
           "price": 0.9,
           "out": false,
           "buy": "Pan de molde 100% integral Hacendado, 460 g"
@@ -272,7 +280,7 @@
         {
           "id": "pasta",
           "name": "Pasta",
-          "qty": "<em>80 g</em>",
+          "qty": "<em>90 g</em>",
           "price": 0.9,
           "out": false,
           "buy": "Macarrones o espaguetis Hacendado, 500 g. Precio aproximado (no lo he comprobado en la web de Mercadona)"
@@ -280,7 +288,7 @@
         {
           "id": "tortillas",
           "name": "Tortillas de trigo integrales",
-          "qty": "<em>2</em> · para las quesadillas",
+          "qty": "<em>3</em> · para las quesadillas",
           "price": 1.6,
           "out": false,
           "buy": "Tortillas de trigo integrales Hacendado, paquete de 8. Precio aproximado (no lo he comprobado en la web de Mercadona)"
@@ -288,7 +296,7 @@
         {
           "id": "granola",
           "name": "Granola sin azúcar",
-          "qty": "<em>40 g</em>",
+          "qty": "<em>25 g</em>",
           "price": 1.9,
           "out": false,
           "buy": "Muesli Crunchy Hacendado sin azúcares añadidos, 500 g"
@@ -296,7 +304,7 @@
         {
           "id": "nueces",
           "name": "Nueces",
-          "qty": "<em>2 ud</em> (8 g)",
+          "qty": "<em>2 ud</em> (8 g) · el jueves",
           "price": 0,
           "out": false,
           "buy": "Las que tienes"
@@ -304,15 +312,15 @@
         {
           "id": "chia",
           "name": "Chía",
-          "qty": "<em>10 g</em> · la que tienes",
-          "price": 0,
+          "qty": "<em>70 g</em>",
+          "price": 1.5,
           "out": false,
-          "buy": "Ya la tienes en casa"
+          "buy": "Semillas de chía Hacendado, 250 g; si te queda, no hace falta"
         },
         {
           "id": "cremaave",
           "name": "Crema de avellana y cacao Ametller",
-          "qty": "<em>20 g</em> · la que tienes",
+          "qty": "<em>30 g</em> · la que tienes",
           "price": 0,
           "out": false,
           "buy": "Ya la tienes en casa"
