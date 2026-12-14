@@ -25,7 +25,7 @@
         {
           "id": "calabacin",
           "name": "Calabacín",
-          "qty": "<em>300 g</em> · unos 2",
+          "qty": "<em>300 g</em> · unos 2 (martes y miércoles)",
           "price": 0.42,
           "out": false,
           "buy": "Calabacín verde a granel, 1,40 €/kg"
@@ -41,7 +41,7 @@
         {
           "id": "alcachofa",
           "name": "Corazones de alcachofa",
-          "qty": "<em>300 g</em> · martes y sábado",
+          "qty": "<em>150 g</em> · el sábado",
           "price": 3.2,
           "out": false,
           "buy": "Corazones de alcachofa Hacendado ultracongelados o en tarro. Precio aproximado (no lo he comprobado en la web de Mercadona)"

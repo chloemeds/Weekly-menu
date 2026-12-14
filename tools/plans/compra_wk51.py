@@ -5,9 +5,9 @@ G = [
  ('Fruta y verdura', [
   ('brocoli', 'Brócoli', '<em>450 g</em> · 2 pequeños', 1.05, 'Brócoli a granel, 2,30 €/kg'),
   ('judias', 'Judías verdes', '<em>600 g</em>', 1.3, 'Judía verde redonda Hacendado ultracongelada, bolsa de 1 kg'),
-  ('calabacin', 'Calabacín', '<em>300 g</em> · unos 2', 0.42, 'Calabacín verde a granel, 1,40 €/kg'),
+  ('calabacin', 'Calabacín', '<em>300 g</em> · unos 2 (martes y miércoles)', 0.42, 'Calabacín verde a granel, 1,40 €/kg'),
   ('champi', 'Champiñones', '<em>14 champiñones</em> (280 g)', 1.56, 'Champiñones blancos, bandeja de 300 g'),
-  ('alcachofa', 'Corazones de alcachofa', '<em>300 g</em> · martes y sábado', 3.2, 'Corazones de alcachofa Hacendado ultracongelados o en tarro.' + A),
+  ('alcachofa', 'Corazones de alcachofa', '<em>150 g</em> · el sábado', 3.2, 'Corazones de alcachofa Hacendado ultracongelados o en tarro.' + A),
   ('patata', 'Patata', '<em>250 g</em> · 2 medianas', 0.48, 'Patata a granel, 1,90 €/kg'),
   ('boniato', 'Boniato', '<em>1 mediano</em> (180 g)', 0.55, 'Boniato a granel.' + A),
   ('aguacate', 'Aguacate', '<em>2</em> · mar, mié, jue y dom', 2.0, 'Aguacate suelto.' + A),
