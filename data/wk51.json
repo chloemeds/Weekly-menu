@@ -355,23 +355,27 @@
      "meal": "Merienda",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Porridge de avena con plátano, canela y crema de avellana</p><ul><li><span>Copos de avena</span><span class=\"q\">25 g (2½ cucharadas)</span></li><li><span>Leche desnatada</span><span class=\"q\">100 ml</span></li><li><span>Plátano</span><span class=\"q\">½ plátano pequeño (50 g)</span></li><li><span>Crema de avellana y cacao Ametller</span><span class=\"q\">8 g</span></li><li><span>Canela</span><span class=\"q\">una pizca</span></li></ul><div class=\"mac\"><span><b>30</b> HC netos</span><span><b>8</b> P</span><span><b>5</b> G</span><span><b>7</b> Fib</span><span><b>210</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Overnight oats con arándanos, chía y crema de avellana</p><ul><li><span>Copos de avena</span><span class=\"q\">30 g (3 cucharadas)</span></li><li><span>Leche de almendras Ametller</span><span class=\"q\">100 ml</span></li><li><span>Chía</span><span class=\"q\">10 g</span></li><li><span>Arándanos</span><span class=\"q\">40 g</span></li><li><span>Crema de avellana y cacao Ametller</span><span class=\"q\">10 g</span></li><li><span>Canela</span><span class=\"q\">una pizca</span></li></ul><div class=\"mac\"><span><b>24</b> HC netos</span><span><b>7</b> P</span><span><b>10</b> G</span><span><b>12</b> Fib</span><span><b>236</b> kcal</span></div>",
      "src": [
       [
        "avena",
-       25
+       30
       ],
       [
-       "leche_d",
+       "leche_a",
        100
       ],
       [
-       "platano",
-       50
+       "chia",
+       10
+      ],
+      [
+       "arandanos",
+       40
       ],
       [
        "crema_ave",
-       8
+       10
       ],
       [
        "custom",
@@ -385,10 +389,9 @@
       ]
      ],
      "recipe": [
-      "Mezcla la avena y la leche en un bol hondo (que no se salga al hervir).",
-      "Microondas 1 min, remueve y 30–60 s más hasta que espese.",
-      "Machaca la mitad del plátano dentro y pon el resto en rodajas por encima.",
-      "Termina con la crema de avellana y la canela."
+      "La noche antes, mezcla en un tarro la avena, la leche de almendras, la chía y la canela.",
+      "Tápalo y déjalo en la nevera toda la noche (mínimo 4 h).",
+      "Por la tarde, remueve y pon por encima los arándanos y la crema de avellana."
      ]
     },
     {
@@ -421,7 +424,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">135</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">101</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">35</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">23</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1306</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">129</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">100</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">40</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">28</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1333</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Jueves",

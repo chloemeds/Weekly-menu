@@ -73,7 +73,7 @@
         {
           "id": "arandano",
           "name": "Arándanos",
-          "qty": "<em>90 g</em>",
+          "qty": "<em>130 g</em>",
           "price": 2.2,
           "out": false,
           "buy": "Arándanos, tarrina de 125 g. Precio aproximado (no lo he comprobado en la web de Mercadona)"
@@ -81,7 +81,7 @@
         {
           "id": "platano",
           "name": "Plátano",
-          "qty": "<em>1</em> · medio el miércoles y medio el domingo",
+          "qty": "<em>1 pequeño</em> · el domingo",
           "price": 0.3,
           "out": false,
           "buy": "Plátano de Canarias suelto. Precio aproximado (no lo he comprobado en la web de Mercadona)"
@@ -243,15 +243,15 @@
         {
           "id": "leched",
           "name": "Leche desnatada",
-          "qty": "<em>850 ml</em> · matcha y porridge",
+          "qty": "<em>750 ml</em> · para el matcha",
           "price": 0.81,
           "out": false,
           "buy": "Leche desnatada Hacendado, brick de 1 L"
         },
         {
           "id": "almendra",
-          "name": "Bebida de almendra sin azúcar",
-          "qty": "<em>300 ml</em> · para el matcha",
+          "name": "Leche de almendras Ametller",
+          "qty": "<em>400 ml</em> · matcha y merienda del miércoles",
           "price": 1.1,
           "out": false,
           "buy": "Bebida de almendras 0% azúcar Hacendado, brick de 1 L"
@@ -296,7 +296,7 @@
         {
           "id": "avena",
           "name": "Copos de avena",
-          "qty": "<em>25 g</em> · para el porridge del miércoles",
+          "qty": "<em>30 g</em> · para la merienda del miércoles",
           "price": 1.1,
           "out": false,
           "buy": "Copos de avena Hacendado, 500 g"
@@ -320,7 +320,7 @@
         {
           "id": "chia",
           "name": "Chía",
-          "qty": "<em>70 g</em>",
+          "qty": "<em>80 g</em>",
           "price": 1.5,
           "out": false,
           "buy": "Semillas de chía Hacendado, 250 g; si te queda, no hace falta"
@@ -328,7 +328,7 @@
         {
           "id": "cremaave",
           "name": "Crema de avellana y cacao Ametller",
-          "qty": "<em>30 g</em> · la que tienes",
+          "qty": "<em>40 g</em> · la que tienes",
           "price": 0,
           "out": false,
           "buy": "Ya la tienes en casa"
