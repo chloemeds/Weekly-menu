@@ -44,7 +44,7 @@
      "meal": "Comida",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Pechuga de pollo a la plancha con arroz y judías verdes + yogur con crema de avellana y bombón Lindt de postre (tomado)</p><ul><li><span>Pechuga de pollo</span><span class=\"q\">150 g</span></li><li><span>Arroz redondo Nomen (vasito microondas)</span><span class=\"q\">1 vasito (125 g)</span></li><li><span>Judías verdes</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li><li><span>Yogur griego light Mercadona (postre)</span><span class=\"q\">1 ud (125 g)</span></li><li><span>Crema de avellana y cacao Ametller</span><span class=\"q\">8 g</span></li><li><span>Bombón Lindt con envoltorio dorado (postre, calendario, estimado)</span><span class=\"q\">1 ud (~10 g)</span></li></ul><div class=\"mac\"><span><b>77</b> HC netos</span><span><b>50</b> P</span><span><b>21</b> G</span><span><b>8</b> Fib</span><span><b>709</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Pechuga de pollo a la plancha con arroz y judías verdes + yogur con crema de avellana y Lindt Pyrénéens de postre (tomado)</p><ul><li><span>Pechuga de pollo</span><span class=\"q\">150 g</span></li><li><span>Arroz redondo Nomen (vasito microondas)</span><span class=\"q\">1 vasito (125 g)</span></li><li><span>Judías verdes</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li><li><span>Yogur griego light Mercadona (postre)</span><span class=\"q\">1 ud (125 g)</span></li><li><span>Crema de avellana y cacao Ametller</span><span class=\"q\">8 g</span></li><li><span>Lindt Les Pyrénéens con leche (postre, calendario)</span><span class=\"q\">1 ud (7,3 g)</span></li></ul><div class=\"mac\"><span><b>74</b> HC netos</span><span><b>50</b> P</span><span><b>21</b> G</span><span><b>8</b> Fib</span><span><b>703</b> kcal</span></div>",
      "src": [
       [
        "pollo",
@@ -79,12 +79,12 @@
       [
        "custom",
        [
-        5.3,
-        0.6,
-        3.5,
+        2.5,
+        0.3,
+        4.2,
         0
        ],
-       "Bombón Lindt con envoltorio dorado (postre, calendario, estimado)"
+       "Lindt Les Pyrénéens con leche (postre, calendario)"
       ]
      ],
      "recipe": [
@@ -139,7 +139,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">125</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">105</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">44</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">16</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1344</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">122</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">105</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">44</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">16</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1338</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Martes",
