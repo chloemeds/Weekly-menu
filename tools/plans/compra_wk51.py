@@ -1,4 +1,4 @@
-"""Lista de la compra WK51 (7 a 13 dic) -> data/compra-wk50.json (ids estables, sin matcha ni aceite)."""
+"""Lista de la compra WK51 (7 a 13 dic) -> data/compra-wk51.json (ids estables, sin matcha ni aceite)."""
 import json, os
 A = ' Precio aproximado (no lo he comprobado en la web de Mercadona)'
 G = [
@@ -18,7 +18,7 @@ G = [
  ]),
  ('Carne y pescado', [
   ('burgerame', 'Hamburguesa de ternera Ametller Origen', '<em>1</em>', 0, 'De Ametller Origen', True),
-  ('pollo', 'Pechuga de pollo', '<em>360 g</em>', 4.5, 'Filetes pechuga de pollo, bandeja de unos 400 g.' + A),
+  ('pollo', 'Pechuga de pollo', '<em>380 g</em>', 4.5, 'Filetes pechuga de pollo, bandeja de unos 400 g.' + A),
   ('pavo', 'Filetes de pechuga de pavo', '<em>130 g</em>', 2.5, 'Filetes de pechuga de pavo, bandeja pequeña.' + A),
   ('lomo', 'Lomo de cerdo en filetes', '<em>120 g</em>', 3.5, 'Filetes de lomo de cerdo, bandeja pequeña.' + A),
   ('solomillo', 'Solomillo de cerdo', '<em>150 g</em>', 3.0, 'Solomillo de cerdo, 1 pieza pequeña.' + A),
@@ -35,7 +35,7 @@ G = [
   ('jabugo', 'Jamón de Jabugo', '<em>40 g</em> · el que tienes', 0, 'Ya lo tienes en casa'),
   ('queso', 'Queso en lonchas cremoso light Hacendado', '<em>2 lonchas</em>', 2.9, 'Queso lonchas cremoso light Hacendado, 300 g (12 lonchas)'),
   ('cadi', 'Queso Cadí', '<em>unos 45 g</em> · el que tienes', 0, 'Ya lo tienes en casa'),
-  ('leched', 'Leche desnatada', '<em>750 ml</em> · para el matcha', 0.81, 'Leche desnatada Hacendado, brick de 1 L'),
+  ('leched', 'Leche desnatada', '<em>850 ml</em> · matcha y porridge', 0.81, 'Leche desnatada Hacendado, brick de 1 L'),
   ('almendra', 'Bebida de almendra sin azúcar', '<em>300 ml</em> · para el matcha', 1.1, 'Bebida de almendras 0% azúcar Hacendado, brick de 1 L'),
  ]),
  ('Despensa', [
@@ -43,13 +43,14 @@ G = [
   ('nomen', 'Arroz redondo Nomen (vasito)', '<em>1</em> · el lunes', 0, 'Ya lo tienes en casa'),
   ('pasta', 'Pasta', '<em>90 g</em>', 0.9, 'Macarrones o espaguetis Hacendado, 500 g.' + A),
   ('tortillas', 'Tortillas de trigo integrales', '<em>3</em> · para las quesadillas', 1.6, 'Tortillas de trigo integrales Hacendado, paquete de 8.' + A),
+  ('avena', 'Copos de avena', '<em>25 g</em> · para el porridge del miércoles', 1.1, 'Copos de avena Hacendado, 500 g'),
   ('granola', 'Granola sin azúcar', '<em>25 g</em>', 1.9, 'Muesli Crunchy Hacendado sin azúcares añadidos, 500 g'),
   ('nueces', 'Nueces', '<em>2 ud</em> (8 g) · el jueves', 0, 'Las que tienes'),
   ('chia', 'Chía', '<em>70 g</em>', 1.5, 'Semillas de chía Hacendado, 250 g; si te queda, no hace falta'),
   ('cremaave', 'Crema de avellana y cacao Ametller', '<em>30 g</em> · la que tienes', 0, 'Ya la tienes en casa'),
  ]),
  ('Yogures', [
-  ('fage5', 'Fage 5%', '<em>4 de 150 g</em> · mar, mié, jue y sáb', 0, 'Si no te quedan, Koukakis griego', True),
+  ('fage5', 'Fage 5%', '<em>3 de 150 g</em> · mar, jue y sáb', 0, 'Si no te quedan, Koukakis griego', True),
   ('danonegr', 'Danone griego natural', '<em>2 de 150 g</em> · vie y dom', 0, 'Danone griego natural', True),
  ]),
 ]
@@ -57,5 +58,5 @@ out = {'week': 'WK51', 'title': 'Lista de la compra · WK51 · 14 al 20 dic',
        'note': 'Todo lo del menú WK51 (el viernes cenas fuera), sin matcha ni aceite. Precios de Mercadona (tienda de Madrid); los marcados como aproximados no los he podido comprobar. Marca lo que ya tienes en casa y te queda a la vista lo que falta.',
        'groups': [{'name': n, 'items': [{'id': i[0], 'name': i[1], 'qty': i[2], 'price': i[3], 'out': len(i) > 5 and i[5], 'buy': i[4]} for i in its]} for n, its in G]}
 root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
-json.dump(out, open(os.path.join(root, 'data', 'compra-wk50.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
+json.dump(out, open(os.path.join(root, 'data', 'compra-wk51.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
 print(round(sum(i['price'] for g in out['groups'] for i in g['items']), 2))
