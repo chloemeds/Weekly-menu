@@ -48,7 +48,7 @@ G = [
   ('cremaave', 'Crema de avellana y cacao Ametller', '<em>20 g</em> · la que tienes', 0, 'Ya la tienes en casa'),
  ]),
  ('Yogures', [
-  ('fage5', 'Fage 5%', '<em>5 de 150 g</em> · lun, mar, mié, jue y sáb', 0, 'Si no te quedan, Koukakis griego', True),
+  ('fage5', 'Fage 5%', '<em>4 de 150 g</em> · mar, mié, jue y sáb', 0, 'Si no te quedan, Koukakis griego', True),
   ('danonegr', 'Danone griego natural', '<em>2 de 150 g</em> · vie y dom', 0, 'Danone griego natural', True),
  ]),
 ]
