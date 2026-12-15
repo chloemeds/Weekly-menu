@@ -341,18 +341,18 @@
         {
           "id": "fage5",
           "name": "Fage 5%",
-          "qty": "<em>3 de 150 g</em> · mar, jue y sáb",
+          "qty": "<em>0</em>",
           "price": 0,
           "out": true,
-          "buy": "Si no te quedan, Koukakis griego"
+          "buy": "Ya no hace falta: usas Danone griego"
         },
         {
           "id": "danonegr",
           "name": "Danone griego natural",
-          "qty": "<em>2 de 150 g</em> · vie y dom",
+          "qty": "<em>750 g</em> · 150 g mar, jue, vie, sáb y dom",
           "price": 0,
           "out": true,
-          "buy": "Danone griego natural"
+          "buy": "El que tienes en casa; si no te llega, compra más"
         }
       ]
     }

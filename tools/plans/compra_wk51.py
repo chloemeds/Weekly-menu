@@ -50,8 +50,8 @@ G = [
   ('cremaave', 'Crema de avellana y cacao Ametller', '<em>40 g</em> · la que tienes', 0, 'Ya la tienes en casa'),
  ]),
  ('Yogures', [
-  ('fage5', 'Fage 5%', '<em>3 de 150 g</em> · mar, jue y sáb', 0, 'Si no te quedan, Koukakis griego', True),
-  ('danonegr', 'Danone griego natural', '<em>2 de 150 g</em> · vie y dom', 0, 'Danone griego natural', True),
+  ('fage5', 'Fage 5%', '<em>0</em>', 0, 'Ya no hace falta: usas Danone griego', True),
+  ('danonegr', 'Danone griego natural', '<em>750 g</em> · 150 g mar, jue, vie, sáb y dom', 0, 'El que tienes en casa; si no te llega, compra más', True),
  ]),
 ]
 out = {'week': 'WK51', 'title': 'Lista de la compra · WK51 · 14 al 20 dic',
