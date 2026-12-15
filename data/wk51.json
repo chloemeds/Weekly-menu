@@ -240,7 +240,7 @@
      "meal": "Merienda",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Reset Matcha Cinnamon Cloud + medio plátano</p><ul><li><span>Matcha Cinnamon Cloud (Alpro Barista Almond + espuma de canela)</span><span class=\"q\">1 vaso (~155 ml + espuma)</span></li><li><span>Plátano</span><span class=\"q\">½ plátano (60 g)</span></li></ul><div class=\"mac\"><span><b>18</b> HC netos</span><span><b>2</b> P</span><span><b>3</b> G</span><span><b>2</b> Fib</span><span><b>108</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Reset Matcha Cinnamon Cloud + medio plátano, almendras y nueces (tomado)</p><ul><li><span>Matcha Cinnamon Cloud (Alpro Barista Almond + espuma de canela)</span><span class=\"q\">1 vaso (~155 ml + espuma)</span></li><li><span>Plátano</span><span class=\"q\">½ plátano (60 g)</span></li><li><span>Almendras</span><span class=\"q\">5 ud (6 g)</span></li><li><span>Nueces</span><span class=\"q\">2 ud (8 g)</span></li></ul><div class=\"mac\"><span><b>19</b> HC netos</span><span><b>4</b> P</span><span><b>11</b> G</span><span><b>3</b> Fib</span><span><b>198</b> kcal</span></div>",
      "src": [
       [
        "custom",
@@ -255,6 +255,14 @@
       [
        "platano",
        60
+      ],
+      [
+       "almendras",
+       6
+      ],
+      [
+       "nueces",
+       8
       ]
      ]
     },
@@ -284,7 +292,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">38</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">84</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">59</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">11</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1041</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">39</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">86</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">68</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">12</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1132</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Miércoles",
