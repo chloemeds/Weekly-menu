@@ -191,36 +191,56 @@
      "meal": "Comida",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Salmón al horno con limón, brócoli y aguacate</p><ul><li><span>Salmón</span><span class=\"q\">150 g</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aguacate</span><span class=\"q\">½ ud (100 g)</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>8</b> HC netos</span><span><b>36</b> P</span><span><b>40</b> G</span><span><b>11</b> Fib</span><span><b>561</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Muslos de pollo con judías verdes + jamón ibérico, Lindt Pyrénéens y onza de chocolate negro (tomado)</p><ul><li><span>Muslos de pollo</span><span class=\"q\">2 muslos (~150 g sin hueso)</span></li><li><span>Judías verdes</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li><li><span>Jamón ibérico de Jabugo</span><span class=\"q\">10 g</span></li><li><span>Lindt Les Pyrénéens (postre, calendario)</span><span class=\"q\">1 ud (7,3 g)</span></li><li><span>Chocolate negro 72% (1 onza)</span><span class=\"q\">8 g</span></li></ul><div class=\"mac\"><span><b>12</b> HC netos</span><span><b>35</b> P</span><span><b>25</b> G</span><span><b>5</b> Fib</span><span><b>419</b> kcal</span></div>",
      "src": [
       [
-       "salmon",
+       "muslo",
        150
       ],
       [
-       "brocoli",
+       "judias",
        150
-      ],
-      [
-       "aguacate",
-       100
       ],
       [
        "aceite",
        5
+      ],
+      [
+       "custom",
+       [
+        0,
+        3.1,
+        2.7,
+        0
+       ],
+       "Jamón ibérico de Jabugo"
+      ],
+      [
+       "custom",
+       [
+        2.5,
+        0.3,
+        4.2,
+        0
+       ],
+       "Lindt Les Pyrénéens (postre, calendario)"
+      ],
+      [
+       "choco",
+       8
       ]
      ],
      "recipe": [
-      "Horno a 200 °C. Salmón con sal, pimienta, la cucharadita de aceite y rodajas de limón, 12–14 min.",
-      "Brócoli en ramilletes al vapor en el microondas, bol tapado con 2 cdas de agua, 4–5 min.",
-      "Sirve con el aguacate en láminas, sal y limón."
+      "Muslos con sal y pimienta en airfryer a 200 °C, 18–20 min, dándoles la vuelta a mitad.",
+      "Judías verdes al vapor en el microondas, bol tapado con 2 cdas de agua, 6 min, con la cucharadita de aceite.",
+      "Sirve juntos."
      ]
     },
     {
      "meal": "Merienda",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Danone griego natural con arándanos, chía y crema de avellana</p><ul><li><span>Danone griego natural</span><span class=\"q\">150 g</span></li><li><span>Arándanos</span><span class=\"q\">30 g</span></li><li><span>Chía</span><span class=\"q\">10 g</span></li><li><span>Crema de avellana y cacao Ametller</span><span class=\"q\">10 g</span></li></ul><div class=\"mac\"><span><b>12</b> HC netos</span><span><b>8</b> P</span><span><b>17</b> G</span><span><b>8</b> Fib</span><span><b>249</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Danone griego natural con arándanos, chía y crema de avellana</p><ul><li><span>Danone griego natural</span><span class=\"q\">150 g</span></li><li><span>Arándanos</span><span class=\"q\">30 g</span></li><li><span>Chía</span><span class=\"q\">15 g</span></li><li><span>Crema de avellana y cacao Ametller</span><span class=\"q\">15 g</span></li></ul><div class=\"mac\"><span><b>12</b> HC netos</span><span><b>9</b> P</span><span><b>20</b> G</span><span><b>12</b> Fib</span><span><b>294</b> kcal</span></div>",
      "src": [
       [
        "custom",
@@ -238,11 +258,11 @@
       ],
       [
        "chia",
-       10
+       15
       ],
       [
        "crema_ave",
-       10
+       15
       ]
      ]
     },
@@ -250,7 +270,7 @@
      "meal": "Cena",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Tortilla de calabacín con pechuga de pavo</p><ul><li><span>Huevos</span><span class=\"q\">2 ud</span></li><li><span>Calabacín</span><span class=\"q\">150 g</span></li><li><span>Pechuga de pavo en lonchas</span><span class=\"q\">100 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>5</b> HC netos</span><span><b>35</b> P</span><span><b>18</b> G</span><span><b>2</b> Fib</span><span><b>324</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Tortilla de calabacín con pechuga de pavo y aguacate</p><ul><li><span>Huevos</span><span class=\"q\">2 ud</span></li><li><span>Calabacín</span><span class=\"q\">150 g</span></li><li><span>Pechuga de pavo en lonchas</span><span class=\"q\">100 g</span></li><li><span>Aguacate</span><span class=\"q\">¼ de aguacate (50 g)</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>6</b> HC netos</span><span><b>36</b> P</span><span><b>25</b> G</span><span><b>5</b> Fib</span><span><b>406</b> kcal</span></div>",
      "src": [
       [
        "huevo",
@@ -265,6 +285,10 @@
        100
       ],
       [
+       "aguacate",
+       50
+      ],
+      [
        "aceite",
        5
       ]
@@ -272,11 +296,11 @@
      "recipe": [
       "Calabacín en dados finos en sartén con la cucharadita de aceite y sal, 6 min.",
       "Añade los huevos batidos con sal y el pavo en tiras, a fuego bajo con tapa, 3–4 min.",
-      "Dale la vuelta con un plato y 1–2 min más."
+      "Dale la vuelta con un plato y 1–2 min más. Sirve con el aguacate en láminas."
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">27</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">91</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">82</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">21</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1251</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">32</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">93</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">77</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">22</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1237</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Miércoles",
