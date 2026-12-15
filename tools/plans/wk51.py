@@ -64,11 +64,11 @@ day('Martes', '15 dic', 'low',
       'Sirve juntos.']),
     ('Merienda', 'Danone griego natural con arándanos, chía y crema de avellana',
      [danone(), ('arandanos', 30), ('chia', 15), ('crema_ave', 15)]),
-    ('Cena', 'Tortilla de calabacín con pechuga de pavo y aguacate',
-     [('huevo', 110, '2 ud'), ('calabacin', 150), ('pavo_l', 100), ('aguacate', 50, '¼ de aguacate (50 g)'), OIL],
-     ['Calabacín en dados finos en sartén con la cucharadita de aceite y sal, 6 min.',
-      'Añade los huevos batidos con sal y el pavo en tiras, a fuego bajo con tapa, 3–4 min.',
-      'Dale la vuelta con un plato y 1–2 min más. Sirve con el aguacate en láminas.']),
+    ('Cena', 'Salmón a la plancha con limón y brócoli',
+     [('salmon', 150), ('brocoli', 150), OIL],
+     ['Brócoli en ramilletes al vapor en el microondas, bol tapado con 2 cdas de agua, 4–5 min.',
+      'Salmón con sal en sartén con la cucharadita de aceite, 3–4 min por lado (o airfryer 200 °C, 10 min).',
+      'Sirve con el brócoli y un buen chorro de limón.']),
     )
 
 # ---------------- Miércoles: regular
