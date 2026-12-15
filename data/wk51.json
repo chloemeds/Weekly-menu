@@ -167,35 +167,23 @@
      "meal": "Desayuno",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Tostada integral fina con jamón de Jabugo y queso Cadí + matcha latte</p><ul><li><span>Pan integral</span><span class=\"q\">1 rebanada fina (25 g)</span></li><li><span>Jamón ibérico de Jabugo</span><span class=\"q\">20 g</span></li><li><span>Queso Cadí</span><span class=\"q\">15 g (un trocito)</span></li><li><span>Matcha con bebida de almendra</span><span class=\"q\">150 ml</span></li></ul><div class=\"mac\"><span><b>10</b> HC netos</span><span><b>13</b> P</span><span><b>13</b> G</span><span><b>2</b> Fib</span><span><b>212</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Queso light y jamón york + matcha latte (tomado)</p><ul><li><span>Queso en lonchas light</span><span class=\"q\">1 loncha</span></li><li><span>Jamón york extra</span><span class=\"q\">25 g</span></li><li><span>Matcha con bebida de almendra</span><span class=\"q\">150 ml</span></li><li><span>Leche desnatada (en el matcha)</span><span class=\"q\">20 ml</span></li></ul><div class=\"mac\"><span><b>2</b> HC netos</span><span><b>13</b> P</span><span><b>7</b> G</span><span><b>0</b> Fib</span><span><b>118</b> kcal</span></div>",
      "src": [
       [
-       "pan_int",
+       "queso_l",
        25
       ],
       [
-       "custom",
-       [
-        0,
-        6.2,
-        5.4,
-        0
-       ],
-       "Jamón ibérico de Jabugo"
-      ],
-      [
-       "custom",
-       [
-        0,
-        3.8,
-        5.0,
-        0
-       ],
-       "Queso Cadí"
+       "york",
+       25
       ],
       [
        "leche_a",
        150
+      ],
+      [
+       "leche_d",
+       20
       ]
      ]
     },
@@ -203,7 +191,7 @@
      "meal": "Comida",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Salmón al horno con limón, brócoli y aguacate</p><ul><li><span>Salmón</span><span class=\"q\">150 g</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aguacate</span><span class=\"q\">80 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>8</b> HC netos</span><span><b>36</b> P</span><span><b>37</b> G</span><span><b>9</b> Fib</span><span><b>528</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Salmón al horno con limón, brócoli y aguacate</p><ul><li><span>Salmón</span><span class=\"q\">150 g</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aguacate</span><span class=\"q\">½ ud (100 g)</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>8</b> HC netos</span><span><b>36</b> P</span><span><b>40</b> G</span><span><b>11</b> Fib</span><span><b>561</b> kcal</span></div>",
      "src": [
       [
        "salmon",
@@ -215,7 +203,7 @@
       ],
       [
        "aguacate",
-       80
+       100
       ],
       [
        "aceite",
@@ -232,7 +220,7 @@
      "meal": "Merienda",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Fage 5% con arándanos, chía y crema de avellana</p><ul><li><span>Fage 5%</span><span class=\"q\">150 g</span></li><li><span>Arándanos</span><span class=\"q\">30 g</span></li><li><span>Chía</span><span class=\"q\">10 g</span></li><li><span>Crema de avellana y cacao Ametller</span><span class=\"q\">10 g</span></li></ul><div class=\"mac\"><span><b>10</b> HC netos</span><span><b>16</b> P</span><span><b>14</b> G</span><span><b>8</b> Fib</span><span><b>247</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Fage 5% con arándanos, chía y crema de avellana</p><ul><li><span>Fage 5%</span><span class=\"q\">150 g</span></li><li><span>Arándanos</span><span class=\"q\">30 g</span></li><li><span>Chía</span><span class=\"q\">10 g</span></li><li><span>Crema de avellana y cacao Ametller</span><span class=\"q\">15 g</span></li></ul><div class=\"mac\"><span><b>10</b> HC netos</span><span><b>17</b> P</span><span><b>16</b> G</span><span><b>10</b> Fib</span><span><b>270</b> kcal</span></div>",
      "src": [
       [
        "custom",
@@ -254,7 +242,7 @@
       ],
       [
        "crema_ave",
-       10
+       15
       ]
      ]
     },
@@ -262,7 +250,7 @@
      "meal": "Cena",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Tortilla de calabacín con pechuga de pavo</p><ul><li><span>Huevos</span><span class=\"q\">2 ud</span></li><li><span>Calabacín</span><span class=\"q\">150 g</span></li><li><span>Pechuga de pavo en lonchas</span><span class=\"q\">50 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>5</b> HC netos</span><span><b>25</b> P</span><span><b>17</b> G</span><span><b>2</b> Fib</span><span><b>277</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Tortilla de calabacín con pechuga de pavo</p><ul><li><span>Huevos</span><span class=\"q\">2 ud</span></li><li><span>Calabacín</span><span class=\"q\">150 g</span></li><li><span>Pechuga de pavo en lonchas</span><span class=\"q\">70 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>5</b> HC netos</span><span><b>29</b> P</span><span><b>18</b> G</span><span><b>2</b> Fib</span><span><b>296</b> kcal</span></div>",
      "src": [
       [
        "huevo",
@@ -274,7 +262,7 @@
       ],
       [
        "pavo_l",
-       50
+       70
       ],
       [
        "aceite",
@@ -288,7 +276,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">32</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">91</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">81</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">21</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1264</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">25</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">95</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">80</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">23</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1244</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Miércoles",
