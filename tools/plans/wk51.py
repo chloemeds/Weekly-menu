@@ -85,11 +85,11 @@ day('Miércoles', '16 dic', 'reg',
      ['La noche antes, mezcla en un tarro la avena, la leche de almendras, la chía y la canela.',
       'Tápalo y déjalo en la nevera toda la noche (mínimo 4 h).',
       'Por la tarde, remueve y pon por encima los arándanos y la crema de avellana.']),
-    ('Cena', 'Pollo al limón con brócoli',
-     [('pollo', 130), ('brocoli', 150), OIL],
-     ['Brócoli en ramilletes al vapor en el microondas, bol tapado con 2 cdas de agua, 4–5 min.',
-      'Pechuga en tiras con sal y pimienta en sartén con la cucharadita de aceite, 5–6 min.',
-      'Añade el zumo de medio limón, 1 min, y sirve con el brócoli.']),
+    ('Cena', 'Lubina a la plancha con calabacín salteado (tomado)',
+     [('lubina', 130, '1 lomo (~130 g)'), ('calabacin', 200, '200 g (1 calabacín pequeño)'), OIL],
+     ['Calabacín en rodajas finas salteado en sartén con la cucharadita de aceite, sal y pimienta, 6–7 min.',
+      'Lubina con sal y pimienta a la plancha, primero por la piel 3 min y 1–2 min por el otro lado.',
+      'Sirve juntos.']),
     )
 
 # ---------------- Jueves: carbs reducidos

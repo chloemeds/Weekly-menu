@@ -448,15 +448,15 @@
      "meal": "Cena",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Pollo al limón con brócoli</p><ul><li><span>Pechuga de pollo</span><span class=\"q\">130 g</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>7</b> HC netos</span><span><b>34</b> P</span><span><b>8</b> G</span><span><b>4</b> Fib</span><span><b>239</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Lubina a la plancha con calabacín salteado (tomado)</p><ul><li><span>Lubina</span><span class=\"q\">1 lomo (~130 g)</span></li><li><span>Calabacín</span><span class=\"q\">200 g (1 calabacín pequeño)</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>4</b> HC netos</span><span><b>27</b> P</span><span><b>12</b> G</span><span><b>2</b> Fib</span><span><b>238</b> kcal</span></div>",
      "src": [
       [
-       "pollo",
+       "lubina",
        130
       ],
       [
-       "brocoli",
-       150
+       "calabacin",
+       200
       ],
       [
        "aceite",
@@ -464,13 +464,13 @@
       ]
      ],
      "recipe": [
-      "Brócoli en ramilletes al vapor en el microondas, bol tapado con 2 cdas de agua, 4–5 min.",
-      "Pechuga en tiras con sal y pimienta en sartén con la cucharadita de aceite, 5–6 min.",
-      "Añade el zumo de medio limón, 1 min, y sirve con el brócoli."
+      "Calabacín en rodajas finas salteado en sartén con la cucharadita de aceite, sal y pimienta, 6–7 min.",
+      "Lubina con sal y pimienta a la plancha, primero por la piel 3 min y 1–2 min por el otro lado.",
+      "Sirve juntos."
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">107</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">98</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">65</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">26</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1455</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">105</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">91</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">69</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">24</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1455</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Jueves",
