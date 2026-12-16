@@ -73,8 +73,8 @@ day('Martes', '15 dic', 'low',
 
 # ---------------- Miércoles: regular
 day('Miércoles', '16 dic', 'reg',
-    ('Desayuno', 'Tostada integral con jamón york y queso light + matcha latte',
-     [('pan_int', 60), ('york', 30), ('queso_l', 12.5), MATCHA_D]),
+    ('Desayuno', 'Tostada de pan de pagès con jamón york y queso light + matcha latte (tomado)',
+     [('custom', [22.0, 3.8, 0.5, 1.3], 'Pan de pagès', '45 g'), ('york', 35), ('queso_l', 25, '1 loncha'), MATCHA_D]),
     ('Comida', 'Pasta con gambas y calabacín',
      [('pasta', 90), ('gambas', 120), ('calabacin', 150), OIL],
      ['Pasta en agua con sal según el paquete (9–10 min) y escurre.',
