@@ -33,10 +33,10 @@
         {
           "id": "champi",
           "name": "Champiñones",
-          "qty": "<em>14 champiñones</em> (280 g)",
-          "price": 1.56,
+          "qty": "<em>22 champiñones</em> (440 g) · mié, jue y sáb",
+          "price": 3.12,
           "out": false,
-          "buy": "Champiñones blancos, bandeja de 300 g"
+          "buy": "Champiñones blancos, 2 bandejas de 300 g"
         },
         {
           "id": "alcachofa",
@@ -134,8 +134,8 @@
         {
           "id": "lomo",
           "name": "Lomo de cerdo en filetes",
-          "qty": "<em>120 g</em>",
-          "price": 3.5,
+          "qty": "<em>230 g</em> · mié y vie",
+          "price": 6.5,
           "out": false,
           "buy": "Filetes de lomo de cerdo, bandeja pequeña. Precio aproximado (no lo he comprobado en la web de Mercadona)"
         },
@@ -182,10 +182,10 @@
         {
           "id": "gambas",
           "name": "Gambas peladas",
-          "qty": "<em>130 g</em>",
-          "price": 4.5,
-          "out": false,
-          "buy": "Gamba pelada Hacendado ultracongelada. Precio aproximado (no lo he comprobado en la web de Mercadona)"
+          "qty": "<em>0</em>",
+          "price": 0,
+          "out": true,
+          "buy": "Ya no hacen falta: el miércoles comes lomo con ñoquis"
         }
       ]
     },
@@ -280,10 +280,18 @@
         {
           "id": "pasta",
           "name": "Pasta",
-          "qty": "<em>90 g</em>",
-          "price": 0.9,
+          "qty": "<em>0</em>",
+          "price": 0,
+          "out": true,
+          "buy": "Ya no hace falta"
+        },
+        {
+          "id": "gnocchi",
+          "name": "Ñoquis de patata",
+          "qty": "<em>26 ñoquis</em> (170 g) · el miércoles",
+          "price": 1.6,
           "out": false,
-          "buy": "Macarrones o espaguetis Hacendado, 500 g. Precio aproximado (no lo he comprobado en la web de Mercadona)"
+          "buy": "Ñoquis de patata Hacendado, 500 g. Precio aproximado"
         },
         {
           "id": "tortillas",
