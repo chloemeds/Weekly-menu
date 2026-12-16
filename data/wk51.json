@@ -336,19 +336,45 @@
      "meal": "Comida",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Lomo a la plancha con ñoquis salteados y champiñones</p><ul><li><span>Lomo de cerdo</span><span class=\"q\">110 g</span></li><li><span>Ñoquis de patata Hacendado</span><span class=\"q\">26 ñoquis (170 g)</span></li><li><span>Champiñones</span><span class=\"q\">8 champiñones medianos</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>68</b> HC netos</span><span><b>36</b> P</span><span><b>13</b> G</span><span><b>3</b> Fib</span><span><b>537</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Chuletas de paletilla de cordero con raviolis de carrillera, judías verdes, champiñones y jamón ibérico (tomado)</p><ul><li><span>Paletilla de cordero</span><span class=\"q\">2 chuletas (~80 g sin hueso)</span></li><li><span>Raviolis de carrillera Hacendado</span><span class=\"q\">4 raviolis (100 g)</span></li><li><span>Judías verdes</span><span class=\"q\">100 g</span></li><li><span>Champiñones</span><span class=\"q\">4 champiñones medianos</span></li><li><span>Jamón ibérico de Jabugo</span><span class=\"q\">15 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>34</b> HC netos</span><span><b>32</b> P</span><span><b>31</b> G</span><span><b>6</b> Fib</span><span><b>557</b> kcal</span></div>",
      "src": [
       [
-       "lomo",
-       110
+       "custom",
+       [
+        0,
+        14.0,
+        12.0,
+        0
+       ],
+       "Paletilla de cordero"
       ],
       [
-       "gnocchi",
-       170
+       "custom",
+       [
+        28.0,
+        9.1,
+        9.6,
+        2.8
+       ],
+       "Raviolis de carrillera Hacendado"
+      ],
+      [
+       "judias",
+       100
       ],
       [
        "champis",
-       160
+       80
+      ],
+      [
+       "custom",
+       [
+        0,
+        4.7,
+        4.1,
+        0
+       ],
+       "Jamón ibérico de Jabugo"
       ],
       [
        "aceite",
@@ -356,20 +382,20 @@
       ]
      ],
      "recipe": [
-      "Champiñones laminados en sartén con la cucharadita de aceite y sal, 5 min, y reserva.",
-      "Ñoquis en agua hirviendo hasta que suban (2 min), escúrrelos y saltéalos 3 min en la misma sartén con los champiñones.",
-      "Lomo con sal y pimienta a la plancha, 2–3 min por lado, y sirve todo junto."
+      "Raviolis en agua hirviendo a fuego medio, 5 min, y escúrrelos.",
+      "Judías verdes y champiñones laminados en sartén con la cucharadita de aceite, 6–7 min.",
+      "Chuletas de cordero con sal a la plancha, 3 min por lado, y sirve con el jamón."
      ]
     },
     {
      "meal": "Merienda",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Overnight oats con arándanos, chía y crema de avellana</p><ul><li><span>Copos de avena</span><span class=\"q\">30 g (3 cucharadas)</span></li><li><span>Leche de almendras Ametller</span><span class=\"q\">100 ml</span></li><li><span>Chía</span><span class=\"q\">10 g</span></li><li><span>Arándanos</span><span class=\"q\">40 g</span></li><li><span>Crema de avellana y cacao Ametller</span><span class=\"q\">10 g</span></li><li><span>Canela</span><span class=\"q\">una pizca</span></li></ul><div class=\"mac\"><span><b>24</b> HC netos</span><span><b>7</b> P</span><span><b>10</b> G</span><span><b>12</b> Fib</span><span><b>236</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Overnight oats con arándanos, chía y crema de avellana</p><ul><li><span>Copos de avena</span><span class=\"q\">40 g (4 cucharadas)</span></li><li><span>Leche de almendras Ametller</span><span class=\"q\">100 ml</span></li><li><span>Chía</span><span class=\"q\">10 g</span></li><li><span>Arándanos</span><span class=\"q\">40 g</span></li><li><span>Crema de avellana y cacao Ametller</span><span class=\"q\">10 g</span></li><li><span>Canela</span><span class=\"q\">una pizca</span></li></ul><div class=\"mac\"><span><b>29</b> HC netos</span><span><b>9</b> P</span><span><b>11</b> G</span><span><b>13</b> Fib</span><span><b>273</b> kcal</span></div>",
      "src": [
       [
        "avena",
-       30
+       40
       ],
       [
        "leche_a",
@@ -408,7 +434,7 @@
      "meal": "Cena",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Pollo al limón con brócoli y aguacate</p><ul><li><span>Pechuga de pollo</span><span class=\"q\">130 g</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aguacate</span><span class=\"q\">40 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>7</b> HC netos</span><span><b>35</b> P</span><span><b>14</b> G</span><span><b>7</b> Fib</span><span><b>304</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Pollo al limón con brócoli</p><ul><li><span>Pechuga de pollo</span><span class=\"q\">130 g</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>7</b> HC netos</span><span><b>34</b> P</span><span><b>8</b> G</span><span><b>4</b> Fib</span><span><b>239</b> kcal</span></div>",
      "src": [
       [
        "pollo",
@@ -419,10 +445,6 @@
        150
       ],
       [
-       "aguacate",
-       40
-      ],
-      [
        "aceite",
        5
       ]
@@ -430,11 +452,11 @@
      "recipe": [
       "Brócoli en ramilletes al vapor en el microondas, bol tapado con 2 cdas de agua, 4–5 min.",
       "Pechuga en tiras con sal y pimienta en sartén con la cucharadita de aceite, 5–6 min.",
-      "Añade el zumo de medio limón, 1 min, y sirve con el brócoli y el aguacate en láminas."
+      "Añade el zumo de medio limón, 1 min, y sirve con el brócoli."
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">129</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">101</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">42</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">23</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1342</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">100</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">97</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">55</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">24</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1333</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Jueves",
