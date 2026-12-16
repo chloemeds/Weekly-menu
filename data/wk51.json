@@ -518,7 +518,7 @@
      "meal": "Comida",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Hamburguesa de ternera Ametller sin pan con champiñones y aguacate</p><ul><li><span>Hamburguesa de ternera ecológica Ametller Origen</span><span class=\"q\">1 ud (120 g)</span></li><li><span>Champiñones</span><span class=\"q\">8 champiñones medianos</span></li><li><span>Aguacate</span><span class=\"q\">½ aguacate (100 g)</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>7</b> HC netos</span><span><b>29</b> P</span><span><b>32</b> G</span><span><b>8</b> Fib</span><span><b>448</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Hamburguesa de ternera Ametller con boniato, champiñones y aguacate</p><ul><li><span>Hamburguesa de ternera ecológica Ametller Origen</span><span class=\"q\">1 ud (120 g)</span></li><li><span>Boniato</span><span class=\"q\">100 g</span></li><li><span>Champiñones</span><span class=\"q\">8 champiñones medianos</span></li><li><span>Aguacate</span><span class=\"q\">½ aguacate (100 g)</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>25</b> HC netos</span><span><b>31</b> P</span><span><b>32</b> G</span><span><b>11</b> Fib</span><span><b>532</b> kcal</span></div>",
      "src": [
       [
        "custom",
@@ -529,6 +529,10 @@
         0
        ],
        "Hamburguesa de ternera ecológica Ametller Origen"
+      ],
+      [
+       "boniato",
+       100
       ],
       [
        "champis",
@@ -544,9 +548,10 @@
       ]
      ],
      "recipe": [
+      "Boniato pinchado al microondas, 5 min; luego en dados a la airfryer a 200 °C, 5 min.",
       "Champiñones laminados en sartén con la cucharadita de aceite y sal, 5 min, y reserva.",
       "Hamburguesa con sal en la misma sartén muy caliente, 3–4 min por lado.",
-      "Sirve con los champiñones y el aguacate en láminas con sal y limón."
+      "Sirve con el boniato, los champiñones y el aguacate en láminas con sal y limón."
      ]
     },
     {
@@ -605,7 +610,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">27</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">95</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">81</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">22</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1262</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">44</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">96</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">81</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">25</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1345</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Viernes",
