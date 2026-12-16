@@ -448,7 +448,7 @@
      "meal": "Cena",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Lubina a la plancha con calabacín salteado (tomado)</p><ul><li><span>Lubina</span><span class=\"q\">1 lomo (~130 g)</span></li><li><span>Calabacín</span><span class=\"q\">200 g (1 calabacín pequeño)</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>4</b> HC netos</span><span><b>27</b> P</span><span><b>12</b> G</span><span><b>2</b> Fib</span><span><b>238</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Lubina a la plancha con calabacín salteado + natilla proteína de chocolate (tomado)</p><ul><li><span>Lubina</span><span class=\"q\">1 lomo (~130 g)</span></li><li><span>Calabacín</span><span class=\"q\">200 g (1 calabacín pequeño)</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li><li><span>Natilla de chocolate proteína Danone</span><span class=\"q\">1 ud (120 g)</span></li></ul><div class=\"mac\"><span><b>16</b> HC netos</span><span><b>33</b> P</span><span><b>14</b> G</span><span><b>2</b> Fib</span><span><b>328</b> kcal</span></div>",
      "src": [
       [
        "lubina",
@@ -461,6 +461,16 @@
       [
        "aceite",
        5
+      ],
+      [
+       "custom",
+       [
+        12.1,
+        6.0,
+        1.9,
+        0
+       ],
+       "Natilla de chocolate proteína Danone"
       ]
      ],
      "recipe": [
@@ -470,7 +480,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">105</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">91</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">69</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">24</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1455</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">117</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">97</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">71</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">24</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1544</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Jueves",
