@@ -494,33 +494,23 @@
      "meal": "Desayuno",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Huevo revuelto con jamón de Jabugo y pavo + matcha latte</p><ul><li><span>Huevos</span><span class=\"q\">1 ud</span></li><li><span>Jamón ibérico de Jabugo</span><span class=\"q\">20 g</span></li><li><span>Pechuga de pavo en lonchas</span><span class=\"q\">30 g</span></li><li><span>Nueces</span><span class=\"q\">2 ud (8 g)</span></li><li><span>Matcha con bebida de almendra</span><span class=\"q\">150 ml</span></li></ul><div class=\"mac\"><span><b>1</b> HC netos</span><span><b>21</b> P</span><span><b>18</b> G</span><span><b>1</b> Fib</span><span><b>254</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Huevo revuelto con pavo y queso light + matcha latte (tomado)</p><ul><li><span>Huevos</span><span class=\"q\">1 ud</span></li><li><span>Pechuga de pavo en lonchas</span><span class=\"q\">30 g</span></li><li><span>Queso en lonchas light</span><span class=\"q\">½ loncha</span></li><li><span>Matcha con bebida de almendra</span><span class=\"q\">170 ml</span></li></ul><div class=\"mac\"><span><b>1</b> HC netos</span><span><b>17</b> P</span><span><b>10</b> G</span><span><b>1</b> Fib</span><span><b>162</b> kcal</span></div>",
      "src": [
       [
        "huevo",
        55
       ],
       [
-       "custom",
-       [
-        0,
-        6.2,
-        5.4,
-        0
-       ],
-       "Jamón ibérico de Jabugo"
-      ],
-      [
        "pavo_l",
        30
       ],
       [
-       "nueces",
-       8
+       "queso_l",
+       12.5
       ],
       [
        "leche_a",
-       150
+       170
       ]
      ]
     },
@@ -528,17 +518,11 @@
      "meal": "Comida",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Hamburguesa de ternera Ametller con boniato, champiñones y aguacate</p><ul><li><span>Hamburguesa de ternera ecológica Ametller Origen</span><span class=\"q\">1 ud (120 g)</span></li><li><span>Boniato</span><span class=\"q\">100 g</span></li><li><span>Champiñones</span><span class=\"q\">8 champiñones medianos</span></li><li><span>Aguacate</span><span class=\"q\">½ aguacate (100 g)</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>25</b> HC netos</span><span><b>31</b> P</span><span><b>32</b> G</span><span><b>11</b> Fib</span><span><b>532</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Filete de ternera con boniato, champiñones y aguacate</p><ul><li><span>Ternera (filete magro)</span><span class=\"q\">1 filete (~120 g)</span></li><li><span>Boniato</span><span class=\"q\">100 g</span></li><li><span>Champiñones</span><span class=\"q\">8 champiñones medianos</span></li><li><span>Aguacate</span><span class=\"q\">½ aguacate (100 g)</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>23</b> HC netos</span><span><b>34</b> P</span><span><b>27</b> G</span><span><b>11</b> Fib</span><span><b>489</b> kcal</span></div>",
      "src": [
       [
-       "custom",
-       [
-        1.9,
-        22.3,
-        11.2,
-        0
-       ],
-       "Hamburguesa de ternera ecológica Ametller Origen"
+       "ternera",
+       120
       ],
       [
        "boniato",
@@ -560,7 +544,7 @@
      "recipe": [
       "Boniato pinchado al microondas, 5 min; luego en dados a la airfryer a 200 °C, 5 min.",
       "Champiñones laminados en sartén con la cucharadita de aceite y sal, 5 min, y reserva.",
-      "Hamburguesa con sal en la misma sartén muy caliente, 3–4 min por lado.",
+      "Filete con sal y pimienta en la misma sartén muy caliente, 1–2 min por lado.",
       "Sirve con el boniato, los champiñones y el aguacate en láminas con sal y limón."
      ]
     },
@@ -620,7 +604,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">44</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">96</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">81</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">25</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1345</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">42</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">95</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">68</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">24</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1210</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Viernes",
