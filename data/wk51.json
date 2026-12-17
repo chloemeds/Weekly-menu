@@ -518,11 +518,11 @@
      "meal": "Comida",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Filete de ternera con boniato, brócoli y aguacate</p><ul><li><span>Ternera (filete magro)</span><span class=\"q\">1 filete (~120 g)</span></li><li><span>Boniato</span><span class=\"q\">100 g</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aguacate</span><span class=\"q\">½ aguacate (100 g)</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>26</b> HC netos</span><span><b>33</b> P</span><span><b>27</b> G</span><span><b>14</b> Fib</span><span><b>503</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Filete de ternera con boniato, brócoli y aguacate</p><ul><li><span>Ternera (filete magro)</span><span class=\"q\">1 filete (135 g)</span></li><li><span>Boniato</span><span class=\"q\">100 g</span></li><li><span>Brócoli</span><span class=\"q\">150 g</span></li><li><span>Aguacate</span><span class=\"q\">½ aguacate (100 g)</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>26</b> HC netos</span><span><b>36</b> P</span><span><b>27</b> G</span><span><b>14</b> Fib</span><span><b>522</b> kcal</span></div>",
      "src": [
       [
        "ternera",
-       120
+       135
       ],
       [
        "boniato",
@@ -598,7 +598,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">44</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">101</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">58</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">26</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1154</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">44</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">105</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">58</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">26</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1173</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Viernes",
