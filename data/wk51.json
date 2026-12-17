@@ -552,17 +552,11 @@
      "meal": "Merienda",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Danone griego natural con crema de avellana, chía y arándanos</p><ul><li><span>Danone griego natural</span><span class=\"q\">150 g</span></li><li><span>Crema de avellana y cacao Ametller</span><span class=\"q\">10 g</span></li><li><span>Chía</span><span class=\"q\">10 g</span></li><li><span>Arándanos</span><span class=\"q\">30 g</span></li></ul><div class=\"mac\"><span><b>12</b> HC netos</span><span><b>8</b> P</span><span><b>17</b> G</span><span><b>8</b> Fib</span><span><b>249</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Koukakis 0% con crema de avellana, chía y arándanos</p><ul><li><span>Yogur griego Koukakis 0%</span><span class=\"q\">150 g</span></li><li><span>Crema de avellana y cacao Ametller</span><span class=\"q\">10 g</span></li><li><span>Chía</span><span class=\"q\">10 g</span></li><li><span>Arándanos</span><span class=\"q\">30 g</span></li></ul><div class=\"mac\"><span><b>11</b> HC netos</span><span><b>15</b> P</span><span><b>7</b> G</span><span><b>8</b> Fib</span><span><b>179</b> kcal</span></div>",
      "src": [
       [
-       "custom",
-       [
-        6.6,
-        5.1,
-        10.5,
-        0
-       ],
-       "Danone griego natural"
+       "koukakis0",
+       150
       ],
       [
        "crema_ave",
@@ -604,7 +598,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">42</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">95</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">68</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">24</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1210</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">42</span><span class=\"tg\">/ 50 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">102</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">57</span><span class=\"tg\">/ 85 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">24</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1140</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Viernes",
