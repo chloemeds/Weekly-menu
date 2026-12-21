@@ -28,7 +28,7 @@ G = [
   ('jabugo', 'Jamón de Jabugo', '<em>40 g</em> · el que tienes', 0, 'Ya lo tienes en casa'),
   ('queso', 'Queso en lonchas cremoso light Hacendado', '<em>1 loncha</em> · el viernes', 0, 'Ya lo tienes en casa'),
   ('cadi', 'Queso Cadí', '<em>unos 65 g</em> · el que tienes', 0, 'Ya lo tienes en casa'),
-  ('mantequilla', 'Mantequilla', '<em>35 g</em>', 1.9, 'Mantequilla Hacendado, 250 g; si tienes, no hace falta'),
+  ('mantequilla', 'Mantequilla', '<em>0</em>', 0, 'Ya no hace falta', True),
   ('leched', 'Leche desnatada', '<em>450 ml</em> · para el matcha', 0.81, 'Leche desnatada Hacendado, brick de 1 L'),
   ('almendra', 'Leche de almendras Ametller', '<em>600 ml</em> · para el matcha', 1.1, 'Bebida de almendras 0% azúcar Ametller, brick de 1 L'),
  ]),

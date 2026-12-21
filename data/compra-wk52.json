@@ -187,10 +187,10 @@
         {
           "id": "mantequilla",
           "name": "Mantequilla",
-          "qty": "<em>35 g</em>",
-          "price": 1.9,
-          "out": false,
-          "buy": "Mantequilla Hacendado, 250 g; si tienes, no hace falta"
+          "qty": "<em>0</em>",
+          "price": 0,
+          "out": true,
+          "buy": "Ya no hace falta"
         },
         {
           "id": "leched",
