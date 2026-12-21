@@ -240,10 +240,18 @@
         {
           "id": "nueces",
           "name": "Nueces",
-          "qty": "<em>22 g</em> · lun y mié",
+          "qty": "<em>62 g</em> · lun, mié, jue y dom",
           "price": 0,
           "out": false,
-          "buy": "Las que tienes"
+          "buy": "Las que tienes; si no te llegan, nueces peladas Hacendado 200 g"
+        },
+        {
+          "id": "granola",
+          "name": "Granola sin azúcar",
+          "qty": "<em>15 g</em> · el martes",
+          "price": 0,
+          "out": false,
+          "buy": "La que tienes"
         },
         {
           "id": "chia",
@@ -256,7 +264,7 @@
         {
           "id": "cremaave",
           "name": "Crema de avellana y cacao Ametller",
-          "qty": "<em>60 g</em> · la que tienes",
+          "qty": "<em>70 g</em> · la que tienes",
           "price": 0,
           "out": false,
           "buy": "Ya la tienes en casa"
@@ -269,10 +277,18 @@
         {
           "id": "kouk10",
           "name": "Koukakis griego 10%",
-          "qty": "<em>6</em> · 150 g en cada merienda",
+          "qty": "<em>1</em> · solo el lunes",
           "price": 0,
           "out": false,
-          "buy": "Fuera de Mercadona; si tienes otro yogur, dímelo y lo cambio"
+          "buy": "El que tienes en casa"
+        },
+        {
+          "id": "skyr",
+          "name": "Skyr",
+          "qty": "<em>750 g</em> · 150 g de martes a domingo (sin el viernes)",
+          "price": 0,
+          "out": false,
+          "buy": "El que tienes en casa; si no te llega, compra más"
         }
       ]
     }

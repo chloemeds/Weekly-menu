@@ -36,12 +36,14 @@ G = [
   ('pan', 'Pan integral', '<em>170 g</em> · unas 4 rebanadas', 0.9, 'Pan de molde 100% integral Hacendado, 460 g'),
   ('lentejas', 'Lentejas de casa', '<em>1 plato</em> · el martes', 0, 'Las de la receta de casa'),
   ('canelones', 'Canelones', '<em>3</em> · el sábado', 0, 'Los de Navidad'),
-  ('nueces', 'Nueces', '<em>22 g</em> · lun y mié', 0, 'Las que tienes'),
+  ('nueces', 'Nueces', '<em>62 g</em> · lun, mié, jue y dom', 0, 'Las que tienes; si no te llegan, nueces peladas Hacendado 200 g'),
+  ('granola', 'Granola sin azúcar', '<em>15 g</em> · el martes', 0, 'La que tienes'),
   ('chia', 'Chía', '<em>40 g</em>', 0, 'La que tienes; si se te acaba, chía Hacendado 250 g'),
-  ('cremaave', 'Crema de avellana y cacao Ametller', '<em>60 g</em> · la que tienes', 0, 'Ya la tienes en casa'),
+  ('cremaave', 'Crema de avellana y cacao Ametller', '<em>70 g</em> · la que tienes', 0, 'Ya la tienes en casa'),
  ]),
  ('Yogures', [
-  ('kouk10', 'Koukakis griego 10%', '<em>6</em> · 150 g en cada merienda', 0, 'Fuera de Mercadona; si tienes otro yogur, dímelo y lo cambio', False),
+  ('kouk10', 'Koukakis griego 10%', '<em>1</em> · solo el lunes', 0, 'El que tienes en casa'),
+  ('skyr', 'Skyr', '<em>750 g</em> · 150 g de martes a domingo (sin el viernes)', 0, 'El que tienes en casa; si no te llega, compra más'),
  ]),
 ]
 out = {'week': 'WK52', 'title': 'Lista de la compra · WK52 · 21 al 27 dic',

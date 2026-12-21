@@ -18,6 +18,7 @@ def day(name, date, tipo, *meals):
 MATCHA_D = ('leche_d', 150, '', 'Matcha con leche desnatada')
 MATCHA_A = ('leche_a', 150, '', 'Matcha con bebida de almendra')
 KOU = ('koukakis', 150, '150 g', 'Yogur griego Koukakis 10%')
+SKY = ('skyr', 150, '150 g', 'Skyr')
 FUERA = ('custom', [0, 0, 0, 0], 'Lo que tomes', '—')
 
 
@@ -60,8 +61,8 @@ day('Martes', '22 dic', 'reg',
      ['Calienta un plato normal de lentejas (unos 260 g), con solo 2 trocitos de chorizo.',
       'Pechuga en filetes con sal y pimienta en sartén con la cucharadita de aceite, 3–4 min por lado.',
       'Primero las lentejas y de segundo el pollo.']),
-    ('Merienda', 'Koukakis con kiwi y crema de avellana',
-     [KOU, ('kiwi', 75, '1 ud'), ('crema_ave', 10)]),
+    ('Merienda', 'Skyr con kiwi, granola y crema de avellana',
+     [SKY, ('kiwi', 75, '1 ud'), ('granola', 15), ('crema_ave', 10)]),
     ('Cena', 'Cena fuera (dime lo que tomes y lo apunto)', [FUERA]),
     )
 
@@ -74,8 +75,8 @@ day('Miércoles', '23 dic', 'low',
      ['Brócoli en ramilletes al vapor en el microondas, bol tapado con 2 cdas de agua, 4–5 min.',
       'Hamburguesa con sal en sartén caliente con la cucharadita de aceite, 3–4 min por lado.',
       'Pon el queso encima el último minuto y tapa para que se funda.']),
-    ('Merienda', 'Koukakis con crema de avellana, nueces y arándanos',
-     [KOU, ('crema_ave', 10), ('nueces', 10), ('arandanos', 30)]),
+    ('Merienda', 'Skyr con crema de avellana, nueces y arándanos',
+     [SKY, ('crema_ave', 12), ('nueces', 20), ('arandanos', 30)]),
     ('Cena', 'Pollo al limón con alcachofas',
      [('pollo', 150), ('alcachofa', 150), mantequilla(5), OIL],
      ['Corazones de alcachofa partidos en dos a la airfryer a 200 °C con sal y la cucharadita de aceite, 10 min.',
@@ -92,8 +93,8 @@ day('Jueves', '24 dic', 'low',
      ['Calabacín en medias lunas con sal en sartén con la mantequilla, 5–6 min.',
       'Lubina en lomos con sal, primero por la piel en sartén con la cucharadita de aceite, 3 min, y 1–2 min por el otro lado.',
       'Sirve con limón.']),
-    ('Merienda', 'Koukakis con crema de avellana, chía y arándanos',
-     [KOU, ('crema_ave', 10), ('chia', 10), ('arandanos', 30)]),
+    ('Merienda', 'Skyr con crema de avellana, chía, nueces y arándanos',
+     [SKY, ('crema_ave', 12), ('chia', 10), ('nueces', 15), ('arandanos', 30)]),
     ('Cena', 'Cena de Navidad (dime lo que tomes y lo apunto)', [FUERA]),
     )
 
@@ -112,8 +113,8 @@ day('Sábado', '26 dic', 'reg',
      [('custom', [36, 24, 24, 1.5], 'Canelones de carne con bechamel', '3 ud')],
      ['Calienta los canelones en el horno a 180 °C, 12–15 min (o 3 min al microondas).',
       'Gratina 2 min al final si te gusta.']),
-    ('Merienda', 'Koukakis con kiwi, chía y crema de avellana',
-     [KOU, ('kiwi', 75, '1 ud'), ('chia', 10), ('crema_ave', 5)]),
+    ('Merienda', 'Skyr con kiwi, chía y crema de avellana',
+     [SKY, ('kiwi', 75, '1 ud'), ('chia', 10), ('crema_ave', 10)]),
     ('Cena', 'Revuelto de setas y gambas',
      [('huevo', 110, '2 ud'), ('setas', 150), ('gambas', 100), OIL],
      ['Setas troceadas con sal en sartén con la cucharadita de aceite, 5 min.',
@@ -130,8 +131,8 @@ day('Domingo', '27 dic', 'low',
      ['Champiñones laminados con sal en sartén con la mantequilla, 6–7 min.',
       'Lomo en filetes con sal y pimienta en otra sartén con la cucharadita de aceite, 2–3 min por lado.',
       'Sirve el lomo con los champiñones por encima.']),
-    ('Merienda', 'Koukakis con crema de avellana, chía y arándanos',
-     [KOU, ('crema_ave', 12), ('chia', 10), ('arandanos', 30)]),
+    ('Merienda', 'Skyr con crema de avellana, chía, nueces y arándanos',
+     [SKY, ('crema_ave', 12), ('chia', 10), ('nueces', 15), ('arandanos', 30)]),
     ('Cena', 'Dorada al horno con brócoli',
      [('dorada', 150), ('brocoli', 150), OIL],
      ['Horno a 200 °C. Brócoli en ramilletes con sal y la cucharadita de aceite en la bandeja, 8 min.',
