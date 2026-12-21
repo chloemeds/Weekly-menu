@@ -1,0 +1,280 @@
+{
+  "week": "WK52",
+  "title": "Lista de la compra · WK52 · 21 al 27 dic",
+  "note": "Todo lo del menú WK52 (martes cena fuera, cena del 24 y comida del 25 de Navidad), sin matcha ni aceite. Precios de Mercadona (tienda de Madrid); los marcados como aproximados no los he podido comprobar. Marca lo que ya tienes en casa y te queda a la vista lo que falta.",
+  "groups": [
+    {
+      "name": "Fruta y verdura",
+      "items": [
+        {
+          "id": "brocoli",
+          "name": "Brócoli",
+          "qty": "<em>300 g</em> · mié y dom",
+          "price": 0.7,
+          "out": false,
+          "buy": "Brócoli a granel, 2,30 €/kg"
+        },
+        {
+          "id": "judias",
+          "name": "Judías verdes",
+          "qty": "<em>150 g</em> · el lunes",
+          "price": 1.3,
+          "out": false,
+          "buy": "Judía verde redonda Hacendado ultracongelada, bolsa de 1 kg; si te quedan, no hace falta"
+        },
+        {
+          "id": "calabacin",
+          "name": "Calabacín",
+          "qty": "<em>1</em> (150 g) · el jueves",
+          "price": 0.25,
+          "out": false,
+          "buy": "Calabacín verde a granel, 1,40 €/kg"
+        },
+        {
+          "id": "champi",
+          "name": "Champiñones",
+          "qty": "<em>8 champiñones</em> (160 g) · el domingo",
+          "price": 1.56,
+          "out": false,
+          "buy": "Champiñones blancos, bandeja de 300 g"
+        },
+        {
+          "id": "setas",
+          "name": "Setas",
+          "qty": "<em>150 g</em> · el sábado",
+          "price": 2.0,
+          "out": false,
+          "buy": "Setas variadas, bandeja. Precio aproximado (no lo he comprobado en la web de Mercadona)"
+        },
+        {
+          "id": "alcachofa",
+          "name": "Corazones de alcachofa",
+          "qty": "<em>300 g</em> · lun y mié",
+          "price": 3.2,
+          "out": false,
+          "buy": "Corazones de alcachofa Hacendado ultracongelados. Precio aproximado (no lo he comprobado en la web de Mercadona)"
+        },
+        {
+          "id": "arandano",
+          "name": "Arándanos",
+          "qty": "<em>120 g</em>",
+          "price": 2.2,
+          "out": false,
+          "buy": "Arándanos, tarrina de 125 g. Precio aproximado (no lo he comprobado en la web de Mercadona)"
+        },
+        {
+          "id": "kiwi",
+          "name": "Kiwi",
+          "qty": "<em>2</em> · mar y sáb",
+          "price": 0.7,
+          "out": false,
+          "buy": "2 kiwis verdes sueltos"
+        },
+        {
+          "id": "limon",
+          "name": "Limón",
+          "qty": "<em>2</em>",
+          "price": 0.72,
+          "out": false,
+          "buy": "2 limones"
+        }
+      ]
+    },
+    {
+      "name": "Carne y pescado",
+      "items": [
+        {
+          "id": "burgerame",
+          "name": "Hamburguesa de ternera Ametller Origen",
+          "qty": "<em>1</em> · el miércoles",
+          "price": 0,
+          "out": false,
+          "buy": "De Ametller Origen"
+        },
+        {
+          "id": "pollo",
+          "name": "Pechuga de pollo",
+          "qty": "<em>480 g</em> · lun, mar y mié",
+          "price": 5.5,
+          "out": false,
+          "buy": "Filetes pechuga de pollo, bandeja de unos 500 g. Precio aproximado (no lo he comprobado en la web de Mercadona)"
+        },
+        {
+          "id": "lomo",
+          "name": "Lomo de cerdo en filetes",
+          "qty": "<em>200 g</em> · el domingo",
+          "price": 3.0,
+          "out": false,
+          "buy": "Filetes de lomo de cerdo, bandeja pequeña. Precio aproximado (no lo he comprobado en la web de Mercadona)"
+        },
+        {
+          "id": "salmon",
+          "name": "Salmón",
+          "qty": "<em>125 g</em> · 1 lomo",
+          "price": 5.95,
+          "out": false,
+          "buy": "Lomos de salmón sin piel Hacendado congelados, 250 g (2 lomos)"
+        },
+        {
+          "id": "lubina",
+          "name": "Lubina",
+          "qty": "<em>1 en lomos</em> · unos 200 g limpios",
+          "price": 5.5,
+          "out": false,
+          "buy": "Lubina limpia, 1 pieza. Precio aproximado (no lo he comprobado en la web de Mercadona)"
+        },
+        {
+          "id": "dorada",
+          "name": "Dorada",
+          "qty": "<em>1 en lomos</em> · unos 150 g limpios",
+          "price": 4.5,
+          "out": false,
+          "buy": "Dorada limpia, 1 pieza (que te la abran en lomos). Precio aproximado (no lo he comprobado en la web de Mercadona)"
+        },
+        {
+          "id": "gambas",
+          "name": "Gambas peladas",
+          "qty": "<em>100 g</em> · el sábado",
+          "price": 3.0,
+          "out": false,
+          "buy": "Gambas peladas Hacendado ultracongeladas. Precio aproximado (no lo he comprobado en la web de Mercadona)"
+        }
+      ]
+    },
+    {
+      "name": "Huevos, charcutería y lácteos",
+      "items": [
+        {
+          "id": "huevos",
+          "name": "Huevos",
+          "qty": "<em>3</em>",
+          "price": 1.8,
+          "out": false,
+          "buy": "Huevos grandes L, media docena"
+        },
+        {
+          "id": "york",
+          "name": "Jamón york",
+          "qty": "<em>100 g</em> · mié, sáb y dom",
+          "price": 2.0,
+          "out": false,
+          "buy": "Jamón cocido extra Hacendado finas lonchas, 200 g"
+        },
+        {
+          "id": "jabugo",
+          "name": "Jamón de Jabugo",
+          "qty": "<em>40 g</em> · el que tienes",
+          "price": 0,
+          "out": false,
+          "buy": "Ya lo tienes en casa"
+        },
+        {
+          "id": "queso",
+          "name": "Queso en lonchas cremoso light Hacendado",
+          "qty": "<em>1 loncha</em> · el viernes",
+          "price": 0,
+          "out": false,
+          "buy": "Ya lo tienes en casa"
+        },
+        {
+          "id": "cadi",
+          "name": "Queso Cadí",
+          "qty": "<em>unos 65 g</em> · el que tienes",
+          "price": 0,
+          "out": false,
+          "buy": "Ya lo tienes en casa"
+        },
+        {
+          "id": "mantequilla",
+          "name": "Mantequilla",
+          "qty": "<em>35 g</em>",
+          "price": 1.9,
+          "out": false,
+          "buy": "Mantequilla Hacendado, 250 g; si tienes, no hace falta"
+        },
+        {
+          "id": "leched",
+          "name": "Leche desnatada",
+          "qty": "<em>450 ml</em> · para el matcha",
+          "price": 0.81,
+          "out": false,
+          "buy": "Leche desnatada Hacendado, brick de 1 L"
+        },
+        {
+          "id": "almendra",
+          "name": "Leche de almendras Ametller",
+          "qty": "<em>600 ml</em> · para el matcha",
+          "price": 1.1,
+          "out": false,
+          "buy": "Bebida de almendras 0% azúcar Ametller, brick de 1 L"
+        }
+      ]
+    },
+    {
+      "name": "Despensa",
+      "items": [
+        {
+          "id": "pan",
+          "name": "Pan integral",
+          "qty": "<em>170 g</em> · unas 4 rebanadas",
+          "price": 0.9,
+          "out": false,
+          "buy": "Pan de molde 100% integral Hacendado, 460 g"
+        },
+        {
+          "id": "lentejas",
+          "name": "Lentejas de casa",
+          "qty": "<em>1 plato</em> · el martes",
+          "price": 0,
+          "out": false,
+          "buy": "Las de la receta de casa"
+        },
+        {
+          "id": "canelones",
+          "name": "Canelones",
+          "qty": "<em>3</em> · el sábado",
+          "price": 0,
+          "out": false,
+          "buy": "Los de Navidad"
+        },
+        {
+          "id": "nueces",
+          "name": "Nueces",
+          "qty": "<em>22 g</em> · lun y mié",
+          "price": 0,
+          "out": false,
+          "buy": "Las que tienes"
+        },
+        {
+          "id": "chia",
+          "name": "Chía",
+          "qty": "<em>40 g</em>",
+          "price": 0,
+          "out": false,
+          "buy": "La que tienes; si se te acaba, chía Hacendado 250 g"
+        },
+        {
+          "id": "cremaave",
+          "name": "Crema de avellana y cacao Ametller",
+          "qty": "<em>60 g</em> · la que tienes",
+          "price": 0,
+          "out": false,
+          "buy": "Ya la tienes en casa"
+        }
+      ]
+    },
+    {
+      "name": "Yogures",
+      "items": [
+        {
+          "id": "kouk10",
+          "name": "Koukakis griego 10%",
+          "qty": "<em>6</em> · 150 g en cada merienda",
+          "price": 0,
+          "out": false,
+          "buy": "Fuera de Mercadona; si tienes otro yogur, dímelo y lo cambio"
+        }
+      ]
+    }
+  ]
+}
