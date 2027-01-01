@@ -77,7 +77,7 @@ textarea{width:100%;margin-top:14px;font:500 16px "Plus Jakarta Sans",sans-serif
 .cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;background:var(--card);border-radius:22px;padding:14px}
 .cal span{font-size:11px;color:var(--mute);text-align:center}
 .cal i{aspect-ratio:1;border-radius:9px;background:var(--bg);display:grid;place-content:center;font-size:11px;font-style:normal;color:var(--mute)}
-.cal i.g{background:var(--ink);color:#fff}.cal i.p{background:var(--glass);color:var(--ink)}.cal i.t{outline:2px solid var(--ink)}
+.cal i.g{background:#4f9a6a;color:#fff}.cal i.r{background:#d2574f;color:#fff}.cal i.t{outline:2px solid var(--ink)}
 /* plan */
 .ph{background:var(--card);border-radius:22px;padding:16px;margin-top:10px}
 .ph.now{background:var(--ink);color:#fff}.ph.now p,.ph.now small{color:#bdb8b0}
@@ -113,12 +113,8 @@ nav button.on{background:#fff;color:var(--ink)}
   <div class="h2"><h2>Hábitos</h2><span id="score">0 de 6</span></div>
   <div class="tiles" id="tiles"></div>
 
-  <div class="h2"><h2>Cómo me siento</h2></div>
-  <div class="feel">
-    <div class="row"><div class="lab">Energía <span>1 sin fuerzas · 5 a tope</span></div><div class="seg" id="energia"></div></div>
-    <div class="row"><div class="lab">Hinchazón <span>1 nada · 5 mucha</span></div><div class="seg" id="hinch"></div></div>
-    <textarea id="nota" placeholder="Nota: regla, antojos, sueño…"></textarea>
-  </div>
+  <div class="h2"><h2>Nota del día</h2></div>
+  <div class="feel"><textarea id="nota" style="margin:0" placeholder="Regla, antojos, cómo me he sentido…"></textarea></div>
 </section>
 
 <section class="view" id="v-prog">
@@ -126,10 +122,10 @@ nav button.on{background:#fff;color:var(--ink)}
   <div class="big"><b id="pl">–</b><p id="plp">días para el 8 de marzo</p><div class="bar"><i id="pbar"></i></div></div>
   <div class="grid3">
     <div><b id="s1">0</b><span>días buenos</span></div>
-    <div><b id="s2">–</b><span>energía media 7 días</span></div>
-    <div><b id="s3">–</b><span>hinchazón media 7 días</span></div>
+    <div><b id="s2">0</b><span>piedras en el bote bueno</span></div>
+    <div><b id="s3">0</b><span>piedras en el bote malo</span></div>
   </div>
-  <div class="h2"><h2>Calendario</h2><span>negro = día bueno</span></div>
+  <div class="h2"><h2>Calendario</h2><span>verde bueno · rojo flojo</span></div>
   <div class="cal" id="cal"></div>
 </section>
 
@@ -225,18 +221,16 @@ function tiles(){
 }
 function feel(){
   const v=data[sel]||{};
-  for(const k of['energia','hinch'])$(k).innerHTML=[1,2,3,4,5].map(n=>`<button data-n="${n}" class="${v[k]===n?'on':''}" aria-pressed="${v[k]===n}">${n}</button>`).join('');
   if(document.activeElement!==$('nota'))$('nota').value=v.nota||'';
 }
 function prog(){
   const left=Math.max(0,diff(today,BDAY)),total=diff(START,BDAY);
   $('pl').textContent=left;$('pbar').style.width=Math.min(100,Math.max(0,(total-left)/total*100))+'%';
   $('s1').textContent=Object.entries(data).filter(([k,v])=>k>=START&&good(v)).length;
-  const last=[...Array(7)].map((_,i)=>data[add(today,-i)]).filter(Boolean);
-  const avg=k=>{const a=last.map(v=>v[k]).filter(Boolean);return a.length?(a.reduce((x,y)=>x+y,0)/a.length).toFixed(1).replace('.',','):'–'};
-  $('s2').textContent=avg('energia');$('s3').textContent=avg('hinch');
+  let nb=0,nm=0;for(const v of Object.values(data))for(const f of['pc','pm']){if(v[f]==='b')nb++;if(v[f]==='m')nm++}
+  $('s2').textContent=nb;$('s3').textContent=nm;
   const first=add(START,-((parse(START).getDay()+6)%7));let o='LMXJVSD'.split('').map(c=>`<span>${c}</span>`).join('');
-  for(let s=first;s<=BDAY;s=add(s,1)){const v=data[s];o+=s<START?'<i></i>':`<i class="${good(v)?'g':cnt(v)?'p':''}${s===today?' t':''}">${parse(s).getDate()}</i>`}
+  for(let s=first;s<=BDAY;s=add(s,1)){const v=data[s];o+=s<START?'<i></i>':`<i class="${good(v)?'g':(s<today&&v&&(cnt(v)||v.pc||v.pm))?'r':''}${s===today?' t':''}">${parse(s).getDate()}</i>`}
   $('cal').innerHTML=o;
   $('phases').innerHTML=PH.map((p,i)=>{const a=parse(p[0]),b=parse(p[1]),now=today>=p[0]&&today<=p[1];
     return `<div class="ph ${now?'now':''}"><small>Fase ${i+1} · ${a.getDate()} ${MES[a.getMonth()]} – ${b.getDate()} ${MES[b.getMonth()]}</small><b>${p[2]}</b><p>${p[3]}</p></div>`}).join('');
@@ -246,7 +240,6 @@ function upd(f){const v={...(data[sel]||{})};v.h={...(v.h||{})};f(v);data[sel]=v
 
 $('week').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;sel=b.dataset.d;pick=null;all()});
 $('tiles').addEventListener('click',e=>{const b=e.target.closest('.tile');if(!b)return;const k=b.dataset.h;upd(v=>v.h[k]=!v.h[k]);tiles();prog();if(navigator.vibrate)navigator.vibrate(8)});
-for(const k of['energia','hinch'])$(k).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const n=+b.dataset.n;upd(v=>v[k]=v[k]===n?0:n);feel();prog()});
 $('nota').addEventListener('input',()=>{const t=$('nota').value;clearTimeout(window._n);window._n=setTimeout(()=>upd(v=>v.nota=t),500)});
 $('stones').addEventListener('click',e=>{const b=e.target.closest('.stone');if(!b)return;const k=b.dataset.s;if((data[sel]||{})[k])upd(v=>v[k]='');pick=k;stones();jars();header()});
 for(const j of['jb','jm'])$(j).addEventListener('click',()=>{if(!pick)return;const k=pick,val=$(j).dataset.j;upd(v=>v[k]=val);pick=null;jars();stones();header();
