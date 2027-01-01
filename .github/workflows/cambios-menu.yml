@@ -16,7 +16,7 @@ concurrency:
 jobs:
   aplicar:
     # Solo las peticiones de Chloe (el repositorio es público)
-    if: github.event.issue.user.login == 'chloemeds'
+    if: github.event.issue.user.login == 'chloemeds' && !startsWith(github.event.issue.title, 'Avisos')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

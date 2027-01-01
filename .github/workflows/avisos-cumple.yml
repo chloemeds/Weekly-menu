@@ -1,0 +1,71 @@
+name: Avisos 8 de marzo
+
+on:
+  schedule:
+    # Invierno (Madrid = UTC+1): 14:00 y 21:00 UTC. Verano (UTC+2): 13:00 y 20:00 UTC.
+    # El script espera hasta las 15:30 / 22:30 de Madrid y descarta la franja que no toca.
+    - cron: '0 13,14,20,21 * * *'
+  issues:
+    types: [opened]
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: 'Prueba: 15 o 22'
+        default: '15'
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: avisos-${{ github.event_name }}
+  cancel-in-progress: false
+
+jobs:
+  alta:
+    if: github.event_name == 'issues' && github.event.issue.user.login == 'chloemeds' && startsWith(github.event.issue.title, 'Avisos')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Guardar suscripción
+        env:
+          BODY: ${{ github.event.issue.body }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re
+          m = re.search(r'\{.*\}', os.environ['BODY'], re.S)
+          sub = json.loads(m.group(0))
+          assert sub['endpoint'].startswith('https://') and 'keys' in sub
+          p = 'cumple/subs.json'
+          subs = json.load(open(p))
+          subs = [s for s in subs if s['endpoint'] != sub['endpoint']] + [{'endpoint': sub['endpoint'], 'keys': sub['keys']}]
+          json.dump(subs, open(p, 'w'), indent=1)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cumple/subs.json
+          git commit -m "Avisos: nuevo dispositivo" || true
+          git pull --rebase origin main && git push
+      - name: Cerrar
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue comment ${{ github.event.issue.number }} -R ${{ github.repository }} --body "Avisos activados: te llegarán a las 15:30 y a las 22:30."
+          gh issue close ${{ github.event.issue.number }} -R ${{ github.repository }}
+
+  enviar:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: cumple
+      - run: npm i --no-save web-push@3.6.7
+        working-directory: cumple
+      - run: node send.js
+        working-directory: cumple
+        env:
+          VAPID_PUBLIC: BFcpu_KobL1Lw_3MT3QKotntCdQ4ji7Aan6prAIegLFcJ_sWwaUgn3RgGzkO9lzySkJW8Xcwhu5tzs9CcXgsLQQ
+          VAPID_PRIVATE: ${{ secrets.VAPID_PRIVATE }}
+          FORCE_SLOT: ${{ github.event_name == 'workflow_dispatch' && inputs.slot || '' }}
