@@ -263,12 +263,13 @@ let reg=null;
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').then(r=>{reg=r;refresh()}).catch(()=>{});
 function refresh(){
   const m=$('nmsg'),b=$('nbtn');
-  if(!standalone){m.textContent='Para recibir avisos, añádela a la pantalla de inicio (Compartir › Añadir a pantalla de inicio) y ábrela desde ahí.';b.style.display='none';return}
+  if(!standalone){m.textContent='Los avisos solo funcionan con la app instalada. En Safari: botón Compartir › «Añadir a pantalla de inicio». Luego ábrela desde el icono «8 marzo» y vuelve aquí.';b.textContent='Cómo instalarla';b.onclick=()=>{m.scrollIntoView({block:'center'});m.style.color='var(--ink)'};return}
   if(!ok){m.textContent='Este iPhone necesita iOS 16.4 o posterior para los avisos.';b.style.display='none';return}
   if(Notification.permission==='granted'&&localStorage.getItem('cumple-avisos')==='ok'){m.textContent='Avisos activados: 15:30 y 22:30.';b.textContent='Volver a activar'}
   else if(Notification.permission==='denied'){m.textContent='Avisos bloqueados. Actívalos en Ajustes › Notificaciones › 8 marzo.';b.style.display='none'}
 }
 $('nbtn').addEventListener('click',async()=>{
+  if(!standalone)return;
   try{
     if(!reg)reg=await navigator.serviceWorker.ready;
     const p=await Notification.requestPermission();if(p!=='granted'){refresh();return}
