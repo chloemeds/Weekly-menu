@@ -1,0 +1,216 @@
+{
+  "week": "WK53",
+  "title": "Lista de la compra · WK53 · 1 al 3 ene",
+  "note": "Lo que falta para la cena del viernes y el fin de semana, sin matcha ni aceite. Precios de Mercadona (tienda de Madrid); los marcados como aproximados no los he podido comprobar. Marca lo que ya tienes en casa y te queda a la vista lo que falta.",
+  "groups": [
+    {
+      "name": "Fruta y verdura",
+      "items": [
+        {
+          "id": "brocoli",
+          "name": "Brócoli",
+          "qty": "<em>300 g</em> · vie y dom",
+          "price": 0.7,
+          "out": false,
+          "buy": "Brócoli a granel, 2,30 €/kg"
+        },
+        {
+          "id": "judias",
+          "name": "Judías verdes",
+          "qty": "<em>150 g</em> · el sábado",
+          "price": 1.3,
+          "out": false,
+          "buy": "Judía verde redonda Hacendado ultracongelada, bolsa de 1 kg"
+        },
+        {
+          "id": "calabacin",
+          "name": "Calabacín",
+          "qty": "<em>1</em> (150 g) · el sábado",
+          "price": 0.25,
+          "out": false,
+          "buy": "Calabacín verde a granel, 1,40 €/kg"
+        },
+        {
+          "id": "alcachofa",
+          "name": "Corazones de alcachofa",
+          "qty": "<em>150 g</em> · el domingo",
+          "price": 3.2,
+          "out": false,
+          "buy": "Corazones de alcachofa Hacendado ultracongelados. Precio aproximado (no lo he comprobado en la web de Mercadona)"
+        },
+        {
+          "id": "patata",
+          "name": "Patata",
+          "qty": "<em>250 g</em> · 2 medianas",
+          "price": 0.48,
+          "out": false,
+          "buy": "Patata a granel, 1,90 €/kg"
+        },
+        {
+          "id": "aguacate",
+          "name": "Aguacate",
+          "qty": "<em>1</em> · sáb y dom",
+          "price": 1.0,
+          "out": false,
+          "buy": "Aguacate suelto. Precio aproximado (no lo he comprobado en la web de Mercadona)"
+        },
+        {
+          "id": "arandano",
+          "name": "Arándanos",
+          "qty": "<em>60 g</em>",
+          "price": 2.2,
+          "out": false,
+          "buy": "Arándanos, tarrina de 125 g. Precio aproximado (no lo he comprobado en la web de Mercadona)"
+        },
+        {
+          "id": "kiwi",
+          "name": "Kiwi",
+          "qty": "<em>1</em> · el sábado",
+          "price": 0.35,
+          "out": false,
+          "buy": "Kiwi verde suelto"
+        },
+        {
+          "id": "limon",
+          "name": "Limón",
+          "qty": "<em>2</em>",
+          "price": 0.72,
+          "out": false,
+          "buy": "2 limones"
+        }
+      ]
+    },
+    {
+      "name": "Carne y pescado",
+      "items": [
+        {
+          "id": "pollo",
+          "name": "Pechuga de pollo",
+          "qty": "<em>260 g</em> · sáb y dom",
+          "price": 3.2,
+          "out": false,
+          "buy": "Filetes pechuga de pollo, bandeja pequeña. Precio aproximado (no lo he comprobado en la web de Mercadona)"
+        },
+        {
+          "id": "lomo",
+          "name": "Lomo de cerdo en filetes",
+          "qty": "<em>120 g</em> · el domingo",
+          "price": 2.0,
+          "out": false,
+          "buy": "Filetes de lomo de cerdo, bandeja pequeña. Precio aproximado (no lo he comprobado en la web de Mercadona)"
+        },
+        {
+          "id": "salmon",
+          "name": "Salmón",
+          "qty": "<em>130 g</em> · 1 lomo",
+          "price": 5.95,
+          "out": false,
+          "buy": "Lomos de salmón sin piel Hacendado congelados, 250 g (2 lomos)"
+        },
+        {
+          "id": "dorada",
+          "name": "Dorada",
+          "qty": "<em>1 en lomos</em> · unos 150 g limpios",
+          "price": 4.5,
+          "out": false,
+          "buy": "Dorada limpia, 1 pieza (que te la abran en lomos). Precio aproximado (no lo he comprobado en la web de Mercadona)"
+        }
+      ]
+    },
+    {
+      "name": "Huevos, charcutería y lácteos",
+      "items": [
+        {
+          "id": "huevos",
+          "name": "Huevos",
+          "qty": "<em>1</em> · el domingo",
+          "price": 0,
+          "out": false,
+          "buy": "Los que tienes"
+        },
+        {
+          "id": "york",
+          "name": "Jamón york",
+          "qty": "<em>30 g</em> · el sábado",
+          "price": 0,
+          "out": false,
+          "buy": "El que tienes"
+        },
+        {
+          "id": "leched",
+          "name": "Leche desnatada",
+          "qty": "<em>300 ml</em> · para el matcha",
+          "price": 0,
+          "out": false,
+          "buy": "La que tienes"
+        }
+      ]
+    },
+    {
+      "name": "Despensa",
+      "items": [
+        {
+          "id": "pan",
+          "name": "Pan integral",
+          "qty": "<em>120 g</em> · unas 3 rebanadas",
+          "price": 0.9,
+          "out": false,
+          "buy": "Pan de molde 100% integral Hacendado, 460 g"
+        },
+        {
+          "id": "nomen",
+          "name": "Arroz redondo Nomen (vasito)",
+          "qty": "<em>1</em> · el sábado",
+          "price": 0,
+          "out": false,
+          "buy": "Ya lo tienes en casa"
+        },
+        {
+          "id": "granola",
+          "name": "Granola sin azúcar",
+          "qty": "<em>30 g</em>",
+          "price": 0,
+          "out": false,
+          "buy": "La que tienes"
+        },
+        {
+          "id": "nueces",
+          "name": "Nueces",
+          "qty": "<em>10 g</em> · el domingo",
+          "price": 0,
+          "out": false,
+          "buy": "Las que tienes"
+        },
+        {
+          "id": "chia",
+          "name": "Chía",
+          "qty": "<em>30 g</em>",
+          "price": 0,
+          "out": false,
+          "buy": "La que tienes"
+        },
+        {
+          "id": "cremaave",
+          "name": "Crema de avellana y cacao Ametller",
+          "qty": "<em>20 g</em> · la que tienes",
+          "price": 0,
+          "out": false,
+          "buy": "Ya la tienes en casa"
+        }
+      ]
+    },
+    {
+      "name": "Yogures",
+      "items": [
+        {
+          "id": "skyr",
+          "name": "Skyr o yogur griego",
+          "qty": "<em>3</em> · 150 g cada merienda",
+          "price": 0,
+          "out": false,
+          "buy": "El que tengas en casa"
+        }
+      ]
+    }
+  ]
+}
