@@ -173,15 +173,21 @@
      "meal": "Comida",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Hamburguesa Angus con arroz y judías verdes</p><ul><li><span>Burger meat Angus Miguel Vergara</span><span class=\"q\">1 ud (160 g)</span></li><li><span>Arroz (crudo)</span><span class=\"q\">100 g cocido (33 g crudo)</span></li><li><span>Judías verdes</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>35</b> HC netos</span><span><b>31</b> P</span><span><b>36</b> G</span><span><b>4</b> Fib</span><span><b>595</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Hamburguesa Angus con arroz y judías verdes</p><ul><li><span>Burger meat Angus Miguel Vergara</span><span class=\"q\">1 ud (160 g)</span></li><li><span>Arroz redondo Nomen (vasito microondas)</span><span class=\"q\">1 vasito (125 g)</span></li><li><span>Judías verdes</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>68</b> HC netos</span><span><b>33</b> P</span><span><b>40</b> G</span><span><b>5</b> Fib</span><span><b>773</b> kcal</span></div>",
      "src": [
       [
        "burger_angus",
        160
       ],
       [
-       "arroz",
-       33
+       "custom",
+       [
+        58.6,
+        4.6,
+        4.2,
+        0.6
+       ],
+       "Arroz redondo Nomen (vasito microondas)"
       ],
       [
        "judias",
@@ -194,7 +200,7 @@
      ],
      "recipe": [
       "Judías verdes al vapor en el microondas, bol tapado con 2 cdas de agua, 6 min.",
-      "Arroz en agua hirviendo con sal, 15–17 min; escúrrelo.",
+      "Vasito de arroz Nomen al microondas, 1 min (abre una esquina de la tapa).",
       "Hamburguesa con sal en sartén caliente con la cucharadita de aceite, 3–4 min por lado."
      ]
     },
@@ -248,7 +254,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">70</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">80</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">64</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">13</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1199</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">103</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">82</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">68</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">13</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1378</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Domingo",
