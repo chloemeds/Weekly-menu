@@ -173,11 +173,11 @@
      "meal": "Comida",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Pechuga de pollo a la plancha con arroz y judías verdes</p><ul><li><span>Pechuga de pollo</span><span class=\"q\">170 g</span></li><li><span>Arroz (crudo)</span><span class=\"q\">100 g cocido (33 g crudo)</span></li><li><span>Judías verdes</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>32</b> HC netos</span><span><b>44</b> P</span><span><b>8</b> G</span><span><b>4</b> Fib</span><span><b>385</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Hamburguesa Angus con arroz y judías verdes</p><ul><li><span>Burger meat Angus Miguel Vergara</span><span class=\"q\">1 ud (160 g)</span></li><li><span>Arroz (crudo)</span><span class=\"q\">100 g cocido (33 g crudo)</span></li><li><span>Judías verdes</span><span class=\"q\">150 g</span></li><li><span>Aceite de oliva</span><span class=\"q\">1 cucharadita</span></li></ul><div class=\"mac\"><span><b>35</b> HC netos</span><span><b>31</b> P</span><span><b>36</b> G</span><span><b>4</b> Fib</span><span><b>595</b> kcal</span></div>",
      "src": [
       [
-       "pollo",
-       170
+       "burger_angus",
+       160
       ],
       [
        "arroz",
@@ -195,17 +195,17 @@
      "recipe": [
       "Judías verdes al vapor en el microondas, bol tapado con 2 cdas de agua, 6 min.",
       "Arroz en agua hirviendo con sal, 15–17 min; escúrrelo.",
-      "Pechuga en filetes con sal y pimienta en sartén caliente con la cucharadita de aceite, 3–4 min por lado."
+      "Hamburguesa con sal en sartén caliente con la cucharadita de aceite, 3–4 min por lado."
      ]
     },
     {
      "meal": "Merienda",
      "span": 1,
      "cls": [],
-     "html": "<p class=\"dish\">Koukakis 10% con kiwi y granola</p><ul><li><span>Yogur griego Koukakis 10%</span><span class=\"q\">150 g</span></li><li><span>Kiwi</span><span class=\"q\">1 ud</span></li><li><span>Granola sin azúcar</span><span class=\"q\">15 g</span></li></ul><div class=\"mac\"><span><b>22</b> HC netos</span><span><b>12</b> P</span><span><b>18</b> G</span><span><b>4</b> Fib</span><span><b>303</b> kcal</span></div>",
+     "html": "<p class=\"dish\">Koukakis 0% con kiwi y granola</p><ul><li><span>Yogur griego Koukakis 0%</span><span class=\"q\">150 g</span></li><li><span>Kiwi</span><span class=\"q\">1 ud</span></li><li><span>Granola sin azúcar</span><span class=\"q\">15 g</span></li></ul><div class=\"mac\"><span><b>23</b> HC netos</span><span><b>14</b> P</span><span><b>3</b> G</span><span><b>4</b> Fib</span><span><b>179</b> kcal</span></div>",
      "src": [
       [
-       "koukakis",
+       "koukakis0",
        150
       ],
       [
@@ -248,7 +248,7 @@
      ]
     }
    ],
-   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">66</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">91</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">51</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">13</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1113</span><span class=\"tg\">kcal</span></div>"
+   "total": "<div class=\"tr\"><span class=\"tl\">HC netos</span><span class=\"tv\">70</span><span class=\"tg\">/ 138 g</span></div><div class=\"tr\"><span class=\"tl\">Proteína</span><span class=\"tv\">80</span><span class=\"tg\">/ 103 g</span></div><div class=\"tr\"><span class=\"tl\">Grasa</span><span class=\"tv\">64</span><span class=\"tg\">/ 46 g</span></div><div class=\"tr\"><span class=\"tl\">Fibra</span><span class=\"tv\">13</span><span class=\"tg\">/ 25 g</span></div><div class=\"tr\"><span class=\"tl\">Calorías</span><span class=\"tv\">1199</span><span class=\"tg\">kcal</span></div>"
   },
   {
    "name": "Domingo",
